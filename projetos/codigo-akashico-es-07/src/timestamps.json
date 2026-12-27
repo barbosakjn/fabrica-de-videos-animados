@@ -1,0 +1,950 @@
+{
+  "duration": 52.421,
+  "language": "es",
+  "wordCount": 157,
+  "source": "edge-tts WordBoundary do es-MX-DaliaNeural, mapeado pelas mesmas pausas cortadas por tighten_pauses.py (keep=0.42). faster-whisper+difflib (align_robust.py) ficou abaixo de 0.95 e deslocou trechos; os limites do TTS conferem com as pausas detectadas.",
+  "words": [
+    {
+      "index": 0,
+      "word": "¿Sientes",
+      "start": 0.095,
+      "end": 0.482
+    },
+    {
+      "index": 1,
+      "word": "que",
+      "start": 0.493,
+      "end": 0.595
+    },
+    {
+      "index": 2,
+      "word": "te",
+      "start": 0.607,
+      "end": 0.698
+    },
+    {
+      "index": 3,
+      "word": "falta",
+      "start": 0.709,
+      "end": 0.993
+    },
+    {
+      "index": 4,
+      "word": "dirección",
+      "start": 1.005,
+      "end": 1.516
+    },
+    {
+      "index": 5,
+      "word": "y",
+      "start": 1.527,
+      "end": 1.573
+    },
+    {
+      "index": 6,
+      "word": "no",
+      "start": 1.584,
+      "end": 1.72
+    },
+    {
+      "index": 7,
+      "word": "sabes",
+      "start": 1.732,
+      "end": 2.039
+    },
+    {
+      "index": 8,
+      "word": "qué",
+      "start": 2.05,
+      "end": 2.141
+    },
+    {
+      "index": 9,
+      "word": "preguntar",
+      "start": 2.152,
+      "end": 2.561
+    },
+    {
+      "index": 10,
+      "word": "en",
+      "start": 2.573,
+      "end": 2.664
+    },
+    {
+      "index": 11,
+      "word": "tus",
+      "start": 2.675,
+      "end": 2.811
+    },
+    {
+      "index": 12,
+      "word": "Registros",
+      "start": 2.823,
+      "end": 3.289
+    },
+    {
+      "index": 13,
+      "word": "Akáshicos",
+      "start": 3.3,
+      "end": 3.845
+    },
+    {
+      "index": 14,
+      "word": "para",
+      "start": 3.857,
+      "end": 3.993
+    },
+    {
+      "index": 15,
+      "word": "descubrir",
+      "start": 4.005,
+      "end": 4.516
+    },
+    {
+      "index": 16,
+      "word": "tu",
+      "start": 4.527,
+      "end": 4.618
+    },
+    {
+      "index": 17,
+      "word": "propósito?",
+      "start": 4.63,
+      "end": 5.277
+    },
+    {
+      "index": 18,
+      "word": "No",
+      "start": 5.6,
+      "end": 5.725
+    },
+    {
+      "index": 19,
+      "word": "busques",
+      "start": 5.736,
+      "end": 6.043
+    },
+    {
+      "index": 20,
+      "word": "una",
+      "start": 6.054,
+      "end": 6.202
+    },
+    {
+      "index": 21,
+      "word": "predicción",
+      "start": 6.214,
+      "end": 6.702
+    },
+    {
+      "index": 22,
+      "word": "lista",
+      "start": 6.714,
+      "end": 7.032
+    },
+    {
+      "index": 23,
+      "word": "ni",
+      "start": 7.043,
+      "end": 7.202
+    },
+    {
+      "index": 24,
+      "word": "una",
+      "start": 7.214,
+      "end": 7.395
+    },
+    {
+      "index": 25,
+      "word": "respuesta",
+      "start": 7.407,
+      "end": 7.861
+    },
+    {
+      "index": 26,
+      "word": "mágica.",
+      "start": 7.873,
+      "end": 8.361
+    },
+    {
+      "index": 27,
+      "word": "El",
+      "start": 8.718,
+      "end": 8.832
+    },
+    {
+      "index": 28,
+      "word": "propósito",
+      "start": 8.843,
+      "end": 9.355
+    },
+    {
+      "index": 29,
+      "word": "rara",
+      "start": 9.366,
+      "end": 9.639
+    },
+    {
+      "index": 30,
+      "word": "vez",
+      "start": 9.65,
+      "end": 9.855
+    },
+    {
+      "index": 31,
+      "word": "llega",
+      "start": 9.866,
+      "end": 10.139
+    },
+    {
+      "index": 32,
+      "word": "como",
+      "start": 10.15,
+      "end": 10.377
+    },
+    {
+      "index": 33,
+      "word": "un",
+      "start": 10.389,
+      "end": 10.593
+    },
+    {
+      "index": 34,
+      "word": "mapa",
+      "start": 10.605,
+      "end": 10.889
+    },
+    {
+      "index": 35,
+      "word": "cerrado.",
+      "start": 10.9,
+      "end": 11.389
+    },
+    {
+      "index": 36,
+      "word": "Se",
+      "start": 11.747,
+      "end": 11.918
+    },
+    {
+      "index": 37,
+      "word": "revela",
+      "start": 11.929,
+      "end": 12.27
+    },
+    {
+      "index": 38,
+      "word": "cuando",
+      "start": 12.281,
+      "end": 12.52
+    },
+    {
+      "index": 39,
+      "word": "preguntas",
+      "start": 12.531,
+      "end": 12.997
+    },
+    {
+      "index": 40,
+      "word": "con",
+      "start": 13.008,
+      "end": 13.145
+    },
+    {
+      "index": 41,
+      "word": "respeto.",
+      "start": 13.156,
+      "end": 13.611
+    },
+    {
+      "index": 42,
+      "word": "Prueba",
+      "start": 13.983,
+      "end": 14.256
+    },
+    {
+      "index": 43,
+      "word": "con",
+      "start": 14.267,
+      "end": 14.426
+    },
+    {
+      "index": 44,
+      "word": "preguntas",
+      "start": 14.437,
+      "end": 14.937
+    },
+    {
+      "index": 45,
+      "word": "abiertas.",
+      "start": 14.949,
+      "end": 15.608
+    },
+    {
+      "index": 46,
+      "word": "Por",
+      "start": 15.932,
+      "end": 16.08
+    },
+    {
+      "index": 47,
+      "word": "ejemplo:",
+      "start": 16.091,
+      "end": 16.568
+    },
+    {
+      "index": 48,
+      "word": "¿qué",
+      "start": 16.864,
+      "end": 16.966
+    },
+    {
+      "index": 49,
+      "word": "dones",
+      "start": 16.978,
+      "end": 17.307
+    },
+    {
+      "index": 50,
+      "word": "ya",
+      "start": 17.318,
+      "end": 17.432
+    },
+    {
+      "index": 51,
+      "word": "viven",
+      "start": 17.443,
+      "end": 17.705
+    },
+    {
+      "index": 52,
+      "word": "en",
+      "start": 17.716,
+      "end": 17.818
+    },
+    {
+      "index": 53,
+      "word": "mí?",
+      "start": 17.83,
+      "end": 18.034
+    },
+    {
+      "index": 54,
+      "word": "¿Qué",
+      "start": 18.396,
+      "end": 18.521
+    },
+    {
+      "index": 55,
+      "word": "me",
+      "start": 18.532,
+      "end": 18.623
+    },
+    {
+      "index": 56,
+      "word": "da",
+      "start": 18.635,
+      "end": 18.748
+    },
+    {
+      "index": 57,
+      "word": "paz",
+      "start": 18.76,
+      "end": 18.987
+    },
+    {
+      "index": 58,
+      "word": "cuando",
+      "start": 18.998,
+      "end": 19.226
+    },
+    {
+      "index": 59,
+      "word": "sirvo",
+      "start": 19.237,
+      "end": 19.555
+    },
+    {
+      "index": 60,
+      "word": "a",
+      "start": 19.567,
+      "end": 19.657
+    },
+    {
+      "index": 61,
+      "word": "otros?",
+      "start": 19.669,
+      "end": 20.146
+    },
+    {
+      "index": 62,
+      "word": "¿Cuál",
+      "start": 20.471,
+      "end": 20.687
+    },
+    {
+      "index": 63,
+      "word": "es",
+      "start": 20.698,
+      "end": 20.823
+    },
+    {
+      "index": 64,
+      "word": "el",
+      "start": 20.834,
+      "end": 20.937
+    },
+    {
+      "index": 65,
+      "word": "siguiente",
+      "start": 20.948,
+      "end": 21.391
+    },
+    {
+      "index": 66,
+      "word": "paso",
+      "start": 21.402,
+      "end": 21.687
+    },
+    {
+      "index": 67,
+      "word": "que",
+      "start": 21.698,
+      "end": 21.8
+    },
+    {
+      "index": 68,
+      "word": "puedo",
+      "start": 21.812,
+      "end": 22.062
+    },
+    {
+      "index": 69,
+      "word": "dar?",
+      "start": 22.073,
+      "end": 22.368
+    },
+    {
+      "index": 70,
+      "word": "No",
+      "start": 22.731,
+      "end": 22.856
+    },
+    {
+      "index": 71,
+      "word": "preguntes",
+      "start": 22.867,
+      "end": 23.333
+    },
+    {
+      "index": 72,
+      "word": "qué",
+      "start": 23.344,
+      "end": 23.435
+    },
+    {
+      "index": 73,
+      "word": "va",
+      "start": 23.447,
+      "end": 23.549
+    },
+    {
+      "index": 74,
+      "word": "a",
+      "start": 23.56,
+      "end": 23.606
+    },
+    {
+      "index": 75,
+      "word": "pasar",
+      "start": 23.617,
+      "end": 23.981
+    },
+    {
+      "index": 76,
+      "word": "ni",
+      "start": 23.992,
+      "end": 24.14
+    },
+    {
+      "index": 77,
+      "word": "tu",
+      "start": 24.151,
+      "end": 24.276
+    },
+    {
+      "index": 78,
+      "word": "destino",
+      "start": 24.287,
+      "end": 24.674
+    },
+    {
+      "index": 79,
+      "word": "exacto.",
+      "start": 24.685,
+      "end": 25.151
+    },
+    {
+      "index": 80,
+      "word": "Buscar",
+      "start": 25.535,
+      "end": 25.876
+    },
+    {
+      "index": 81,
+      "word": "certezas",
+      "start": 25.887,
+      "end": 26.421
+    },
+    {
+      "index": 82,
+      "word": "puede",
+      "start": 26.433,
+      "end": 26.66
+    },
+    {
+      "index": 83,
+      "word": "cerrar",
+      "start": 26.671,
+      "end": 27.035
+    },
+    {
+      "index": 84,
+      "word": "la",
+      "start": 27.046,
+      "end": 27.103
+    },
+    {
+      "index": 85,
+      "word": "escucha.",
+      "start": 27.114,
+      "end": 27.558
+    },
+    {
+      "index": 86,
+      "word": "Mejor",
+      "start": 27.922,
+      "end": 28.241
+    },
+    {
+      "index": 87,
+      "word": "entra",
+      "start": 28.252,
+      "end": 28.434
+    },
+    {
+      "index": 88,
+      "word": "en",
+      "start": 28.445,
+      "end": 28.525
+    },
+    {
+      "index": 89,
+      "word": "silencio",
+      "start": 28.536,
+      "end": 29.104
+    },
+    {
+      "index": 90,
+      "word": "y",
+      "start": 29.116,
+      "end": 29.229
+    },
+    {
+      "index": 91,
+      "word": "haz",
+      "start": 29.241,
+      "end": 29.388
+    },
+    {
+      "index": 92,
+      "word": "una",
+      "start": 29.4,
+      "end": 29.57
+    },
+    {
+      "index": 93,
+      "word": "oración",
+      "start": 29.582,
+      "end": 29.991
+    },
+    {
+      "index": 94,
+      "word": "sencilla.",
+      "start": 30.002,
+      "end": 30.536
+    },
+    {
+      "index": 95,
+      "word": "Pide",
+      "start": 30.884,
+      "end": 31.111
+    },
+    {
+      "index": 96,
+      "word": "claridad,",
+      "start": 31.123,
+      "end": 31.611
+    },
+    {
+      "index": 97,
+      "word": "no",
+      "start": 31.861,
+      "end": 32.02
+    },
+    {
+      "index": 98,
+      "word": "control.",
+      "start": 32.032,
+      "end": 32.475
+    },
+    {
+      "index": 99,
+      "word": "Luego",
+      "start": 32.817,
+      "end": 33.112
+    },
+    {
+      "index": 100,
+      "word": "anota",
+      "start": 33.123,
+      "end": 33.43
+    },
+    {
+      "index": 101,
+      "word": "lo",
+      "start": 33.442,
+      "end": 33.521
+    },
+    {
+      "index": 102,
+      "word": "que",
+      "start": 33.533,
+      "end": 33.623
+    },
+    {
+      "index": 103,
+      "word": "surja,",
+      "start": 33.635,
+      "end": 34.021
+    },
+    {
+      "index": 104,
+      "word": "aunque",
+      "start": 34.271,
+      "end": 34.521
+    },
+    {
+      "index": 105,
+      "word": "sea",
+      "start": 34.533,
+      "end": 34.748
+    },
+    {
+      "index": 106,
+      "word": "breve.",
+      "start": 34.76,
+      "end": 35.089
+    },
+    {
+      "index": 107,
+      "word": "El",
+      "start": 35.426,
+      "end": 35.551
+    },
+    {
+      "index": 108,
+      "word": "discernimiento",
+      "start": 35.563,
+      "end": 36.233
+    },
+    {
+      "index": 109,
+      "word": "llega",
+      "start": 36.245,
+      "end": 36.552
+    },
+    {
+      "index": 110,
+      "word": "al",
+      "start": 36.563,
+      "end": 36.654
+    },
+    {
+      "index": 111,
+      "word": "revisar",
+      "start": 36.665,
+      "end": 37.063
+    },
+    {
+      "index": 112,
+      "word": "esas",
+      "start": 37.074,
+      "end": 37.313
+    },
+    {
+      "index": 113,
+      "word": "notas",
+      "start": 37.324,
+      "end": 37.654
+    },
+    {
+      "index": 114,
+      "word": "en",
+      "start": 37.665,
+      "end": 37.756
+    },
+    {
+      "index": 115,
+      "word": "oración.",
+      "start": 37.767,
+      "end": 38.211
+    },
+    {
+      "index": 116,
+      "word": "El",
+      "start": 38.558,
+      "end": 38.671
+    },
+    {
+      "index": 117,
+      "word": "propósito",
+      "start": 38.683,
+      "end": 39.16
+    },
+    {
+      "index": 118,
+      "word": "se",
+      "start": 39.171,
+      "end": 39.285
+    },
+    {
+      "index": 119,
+      "word": "confirma",
+      "start": 39.296,
+      "end": 39.842
+    },
+    {
+      "index": 120,
+      "word": "en",
+      "start": 39.853,
+      "end": 39.967
+    },
+    {
+      "index": 121,
+      "word": "pasos",
+      "start": 39.978,
+      "end": 40.285
+    },
+    {
+      "index": 122,
+      "word": "concretos:",
+      "start": 40.296,
+      "end": 40.864
+    },
+    {
+      "index": 123,
+      "word": "una",
+      "start": 41.114,
+      "end": 41.262
+    },
+    {
+      "index": 124,
+      "word": "conversación",
+      "start": 41.273,
+      "end": 41.853
+    },
+    {
+      "index": 125,
+      "word": "sincera,",
+      "start": 41.864,
+      "end": 42.251
+    },
+    {
+      "index": 126,
+      "word": "un",
+      "start": 42.558,
+      "end": 42.66
+    },
+    {
+      "index": 127,
+      "word": "gesto",
+      "start": 42.671,
+      "end": 42.967
+    },
+    {
+      "index": 128,
+      "word": "de",
+      "start": 42.978,
+      "end": 43.069
+    },
+    {
+      "index": 129,
+      "word": "servicio,",
+      "start": 43.08,
+      "end": 43.558
+    },
+    {
+      "index": 130,
+      "word": "una",
+      "start": 43.808,
+      "end": 43.978
+    },
+    {
+      "index": 131,
+      "word": "decisión",
+      "start": 43.989,
+      "end": 44.467
+    },
+    {
+      "index": 132,
+      "word": "fiel.",
+      "start": 44.478,
+      "end": 44.773
+    },
+    {
+      "index": 133,
+      "word": "No",
+      "start": 45.108,
+      "end": 45.37
+    },
+    {
+      "index": 134,
+      "word": "hace",
+      "start": 45.381,
+      "end": 45.597
+    },
+    {
+      "index": 135,
+      "word": "falta",
+      "start": 45.608,
+      "end": 45.938
+    },
+    {
+      "index": 136,
+      "word": "ver",
+      "start": 45.949,
+      "end": 46.108
+    },
+    {
+      "index": 137,
+      "word": "el",
+      "start": 46.12,
+      "end": 46.211
+    },
+    {
+      "index": 138,
+      "word": "camino",
+      "start": 46.222,
+      "end": 46.552
+    },
+    {
+      "index": 139,
+      "word": "entero.",
+      "start": 46.563,
+      "end": 46.949
+    },
+    {
+      "index": 140,
+      "word": "Basta",
+      "start": 47.293,
+      "end": 47.645
+    },
+    {
+      "index": 141,
+      "word": "con",
+      "start": 47.656,
+      "end": 47.804
+    },
+    {
+      "index": 142,
+      "word": "atender",
+      "start": 47.815,
+      "end": 48.213
+    },
+    {
+      "index": 143,
+      "word": "la",
+      "start": 48.224,
+      "end": 48.315
+    },
+    {
+      "index": 144,
+      "word": "luz",
+      "start": 48.327,
+      "end": 48.52
+    },
+    {
+      "index": 145,
+      "word": "del",
+      "start": 48.531,
+      "end": 48.645
+    },
+    {
+      "index": 146,
+      "word": "siguiente",
+      "start": 48.656,
+      "end": 49.088
+    },
+    {
+      "index": 147,
+      "word": "paso.",
+      "start": 49.099,
+      "end": 49.463
+    },
+    {
+      "index": 148,
+      "word": "Quizá",
+      "start": 49.798,
+      "end": 50.059
+    },
+    {
+      "index": 149,
+      "word": "tu",
+      "start": 50.07,
+      "end": 50.173
+    },
+    {
+      "index": 150,
+      "word": "propósito",
+      "start": 50.184,
+      "end": 50.707
+    },
+    {
+      "index": 151,
+      "word": "ya",
+      "start": 50.718,
+      "end": 50.877
+    },
+    {
+      "index": 152,
+      "word": "te",
+      "start": 50.889,
+      "end": 50.957
+    },
+    {
+      "index": 153,
+      "word": "hablaba",
+      "start": 50.968,
+      "end": 51.32
+    },
+    {
+      "index": 154,
+      "word": "en",
+      "start": 51.332,
+      "end": 51.423
+    },
+    {
+      "index": 155,
+      "word": "voz",
+      "start": 51.434,
+      "end": 51.639
+    },
+    {
+      "index": 156,
+      "word": "baja.",
+      "start": 51.65,
+      "end": 52.002
+    }
+  ]
+}
