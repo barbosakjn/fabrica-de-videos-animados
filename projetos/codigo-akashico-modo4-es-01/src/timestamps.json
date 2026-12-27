@@ -1,0 +1,1056 @@
+{
+ "language": "es",
+ "voice": "es-MX-DaliaNeural",
+ "rate": "+8%",
+ "pitch": "-2Hz",
+ "audio_duration": 54.716,
+ "sources": {
+  "whisper": 145,
+  "edge": 4
+ },
+ "words": [
+  {
+   "index": 0,
+   "word": "¿Intentaste",
+   "start": 0.0,
+   "end": 0.6,
+   "source": "whisper"
+  },
+  {
+   "index": 1,
+   "word": "abrir",
+   "start": 0.6,
+   "end": 0.88,
+   "source": "whisper"
+  },
+  {
+   "index": 2,
+   "word": "tus",
+   "start": 0.88,
+   "end": 1.06,
+   "source": "whisper"
+  },
+  {
+   "index": 3,
+   "word": "Registros",
+   "start": 1.06,
+   "end": 1.52,
+   "source": "whisper"
+  },
+  {
+   "index": 4,
+   "word": "Akáshicos",
+   "start": 1.566,
+   "end": 2.11,
+   "source": "edge-tts"
+  },
+  {
+   "index": 5,
+   "word": "y",
+   "start": 2.122,
+   "end": 2.168,
+   "source": "edge-tts"
+  },
+  {
+   "index": 6,
+   "word": "no",
+   "start": 2.26,
+   "end": 2.34,
+   "source": "whisper"
+  },
+  {
+   "index": 7,
+   "word": "viste",
+   "start": 2.34,
+   "end": 2.62,
+   "source": "whisper"
+  },
+  {
+   "index": 8,
+   "word": "ni",
+   "start": 2.62,
+   "end": 2.8,
+   "source": "whisper"
+  },
+  {
+   "index": 9,
+   "word": "sentiste",
+   "start": 2.8,
+   "end": 3.14,
+   "source": "whisper"
+  },
+  {
+   "index": 10,
+   "word": "nada?",
+   "start": 3.14,
+   "end": 3.48,
+   "source": "whisper"
+  },
+  {
+   "index": 11,
+   "word": "No",
+   "start": 4.02,
+   "end": 4.26,
+   "source": "whisper"
+  },
+  {
+   "index": 12,
+   "word": "te",
+   "start": 4.26,
+   "end": 4.42,
+   "source": "whisper"
+  },
+  {
+   "index": 13,
+   "word": "frustres.",
+   "start": 4.42,
+   "end": 4.84,
+   "source": "whisper"
+  },
+  {
+   "index": 14,
+   "word": "Suele",
+   "start": 5.42,
+   "end": 5.7,
+   "source": "whisper"
+  },
+  {
+   "index": 15,
+   "word": "pasar",
+   "start": 5.7,
+   "end": 5.92,
+   "source": "whisper"
+  },
+  {
+   "index": 16,
+   "word": "cuando",
+   "start": 5.92,
+   "end": 6.18,
+   "source": "whisper"
+  },
+  {
+   "index": 17,
+   "word": "esperas",
+   "start": 6.18,
+   "end": 6.58,
+   "source": "whisper"
+  },
+  {
+   "index": 18,
+   "word": "una",
+   "start": 6.58,
+   "end": 6.74,
+   "source": "whisper"
+  },
+  {
+   "index": 19,
+   "word": "visión",
+   "start": 6.74,
+   "end": 7.1,
+   "source": "whisper"
+  },
+  {
+   "index": 20,
+   "word": "enorme,",
+   "start": 7.1,
+   "end": 7.44,
+   "source": "whisper"
+  },
+  {
+   "index": 21,
+   "word": "y",
+   "start": 7.44,
+   "end": 7.82,
+   "source": "whisper"
+  },
+  {
+   "index": 22,
+   "word": "lo",
+   "start": 7.82,
+   "end": 7.94,
+   "source": "whisper"
+  },
+  {
+   "index": 23,
+   "word": "que",
+   "start": 7.94,
+   "end": 8.04,
+   "source": "whisper"
+  },
+  {
+   "index": 24,
+   "word": "llega",
+   "start": 8.04,
+   "end": 8.3,
+   "source": "whisper"
+  },
+  {
+   "index": 25,
+   "word": "es",
+   "start": 8.3,
+   "end": 8.52,
+   "source": "whisper"
+  },
+  {
+   "index": 26,
+   "word": "mucho",
+   "start": 8.52,
+   "end": 8.78,
+   "source": "whisper"
+  },
+  {
+   "index": 27,
+   "word": "más",
+   "start": 8.78,
+   "end": 8.98,
+   "source": "whisper"
+  },
+  {
+   "index": 28,
+   "word": "sutil.",
+   "start": 8.98,
+   "end": 9.28,
+   "source": "whisper"
+  },
+  {
+   "index": 29,
+   "word": "A",
+   "start": 9.78,
+   "end": 9.88,
+   "source": "whisper"
+  },
+  {
+   "index": 30,
+   "word": "veces",
+   "start": 9.88,
+   "end": 10.06,
+   "source": "whisper"
+  },
+  {
+   "index": 31,
+   "word": "la",
+   "start": 10.06,
+   "end": 10.28,
+   "source": "whisper"
+  },
+  {
+   "index": 32,
+   "word": "mente",
+   "start": 10.28,
+   "end": 10.44,
+   "source": "whisper"
+  },
+  {
+   "index": 33,
+   "word": "analiza",
+   "start": 10.44,
+   "end": 10.9,
+   "source": "whisper"
+  },
+  {
+   "index": 34,
+   "word": "demasiado",
+   "start": 10.9,
+   "end": 11.28,
+   "source": "whisper"
+  },
+  {
+   "index": 35,
+   "word": "y",
+   "start": 11.28,
+   "end": 11.66,
+   "source": "whisper"
+  },
+  {
+   "index": 36,
+   "word": "quiere",
+   "start": 11.66,
+   "end": 11.88,
+   "source": "whisper"
+  },
+  {
+   "index": 37,
+   "word": "controlar",
+   "start": 11.88,
+   "end": 12.32,
+   "source": "whisper"
+  },
+  {
+   "index": 38,
+   "word": "cada",
+   "start": 12.32,
+   "end": 12.66,
+   "source": "whisper"
+  },
+  {
+   "index": 39,
+   "word": "sensación.",
+   "start": 12.66,
+   "end": 13.24,
+   "source": "whisper"
+  },
+  {
+   "index": 40,
+   "word": "Ese",
+   "start": 13.74,
+   "end": 13.94,
+   "source": "whisper"
+  },
+  {
+   "index": 41,
+   "word": "ruido",
+   "start": 13.94,
+   "end": 14.24,
+   "source": "whisper"
+  },
+  {
+   "index": 42,
+   "word": "apaga",
+   "start": 14.24,
+   "end": 14.56,
+   "source": "whisper"
+  },
+  {
+   "index": 43,
+   "word": "la",
+   "start": 14.56,
+   "end": 14.72,
+   "source": "whisper"
+  },
+  {
+   "index": 44,
+   "word": "calma,",
+   "start": 14.72,
+   "end": 15.06,
+   "source": "whisper"
+  },
+  {
+   "index": 45,
+   "word": "y",
+   "start": 15.06,
+   "end": 15.44,
+   "source": "whisper"
+  },
+  {
+   "index": 46,
+   "word": "parece",
+   "start": 15.44,
+   "end": 15.72,
+   "source": "whisper"
+  },
+  {
+   "index": 47,
+   "word": "que",
+   "start": 15.72,
+   "end": 15.96,
+   "source": "whisper"
+  },
+  {
+   "index": 48,
+   "word": "no",
+   "start": 15.96,
+   "end": 16.12,
+   "source": "whisper"
+  },
+  {
+   "index": 49,
+   "word": "hay",
+   "start": 16.12,
+   "end": 16.28,
+   "source": "whisper"
+  },
+  {
+   "index": 50,
+   "word": "nada.",
+   "start": 16.28,
+   "end": 16.56,
+   "source": "whisper"
+  },
+  {
+   "index": 51,
+   "word": "Pero",
+   "start": 17.08,
+   "end": 17.22,
+   "source": "whisper"
+  },
+  {
+   "index": 52,
+   "word": "no",
+   "start": 17.22,
+   "end": 17.4,
+   "source": "whisper"
+  },
+  {
+   "index": 53,
+   "word": "ver",
+   "start": 17.4,
+   "end": 17.58,
+   "source": "whisper"
+  },
+  {
+   "index": 54,
+   "word": "no",
+   "start": 17.58,
+   "end": 17.74,
+   "source": "whisper"
+  },
+  {
+   "index": 55,
+   "word": "significa",
+   "start": 17.74,
+   "end": 18.16,
+   "source": "whisper"
+  },
+  {
+   "index": 56,
+   "word": "que",
+   "start": 18.16,
+   "end": 18.48,
+   "source": "whisper"
+  },
+  {
+   "index": 57,
+   "word": "estés",
+   "start": 18.434,
+   "end": 18.677,
+   "source": "edge-tts"
+  },
+  {
+   "index": 58,
+   "word": "cerrado.",
+   "start": 18.64,
+   "end": 19.08,
+   "source": "whisper"
+  },
+  {
+   "index": 59,
+   "word": "Significa",
+   "start": 19.64,
+   "end": 20.2,
+   "source": "whisper"
+  },
+  {
+   "index": 60,
+   "word": "que",
+   "start": 20.2,
+   "end": 20.36,
+   "source": "whisper"
+  },
+  {
+   "index": 61,
+   "word": "buscas",
+   "start": 20.36,
+   "end": 20.7,
+   "source": "whisper"
+  },
+  {
+   "index": 62,
+   "word": "con",
+   "start": 20.7,
+   "end": 20.94,
+   "source": "whisper"
+  },
+  {
+   "index": 63,
+   "word": "prisa.",
+   "start": 20.94,
+   "end": 21.22,
+   "source": "whisper"
+  },
+  {
+   "index": 64,
+   "word": "Empieza",
+   "start": 21.76,
+   "end": 22.14,
+   "source": "whisper"
+  },
+  {
+   "index": 65,
+   "word": "con",
+   "start": 22.14,
+   "end": 22.38,
+   "source": "whisper"
+  },
+  {
+   "index": 66,
+   "word": "calma,",
+   "start": 22.38,
+   "end": 22.78,
+   "source": "whisper"
+  },
+  {
+   "index": 67,
+   "word": "en",
+   "start": 22.78,
+   "end": 23.12,
+   "source": "whisper"
+  },
+  {
+   "index": 68,
+   "word": "tres",
+   "start": 23.12,
+   "end": 23.32,
+   "source": "whisper"
+  },
+  {
+   "index": 69,
+   "word": "pasos.",
+   "start": 23.32,
+   "end": 23.76,
+   "source": "whisper"
+  },
+  {
+   "index": 70,
+   "word": "Primero,",
+   "start": 24.32,
+   "end": 24.72,
+   "source": "whisper"
+  },
+  {
+   "index": 71,
+   "word": "respira",
+   "start": 25.2,
+   "end": 25.42,
+   "source": "whisper"
+  },
+  {
+   "index": 72,
+   "word": "hondo",
+   "start": 25.42,
+   "end": 25.74,
+   "source": "whisper"
+  },
+  {
+   "index": 73,
+   "word": "y",
+   "start": 25.74,
+   "end": 25.98,
+   "source": "whisper"
+  },
+  {
+   "index": 74,
+   "word": "baja",
+   "start": 25.98,
+   "end": 26.16,
+   "source": "whisper"
+  },
+  {
+   "index": 75,
+   "word": "el",
+   "start": 26.16,
+   "end": 26.36,
+   "source": "whisper"
+  },
+  {
+   "index": 76,
+   "word": "ritmo.",
+   "start": 26.36,
+   "end": 26.66,
+   "source": "whisper"
+  },
+  {
+   "index": 77,
+   "word": "Deja",
+   "start": 27.112,
+   "end": 27.413,
+   "source": "edge-tts"
+  },
+  {
+   "index": 78,
+   "word": "que",
+   "start": 27.44,
+   "end": 27.56,
+   "source": "whisper"
+  },
+  {
+   "index": 79,
+   "word": "los",
+   "start": 27.56,
+   "end": 27.68,
+   "source": "whisper"
+  },
+  {
+   "index": 80,
+   "word": "pensamientos",
+   "start": 27.68,
+   "end": 28.2,
+   "source": "whisper"
+  },
+  {
+   "index": 81,
+   "word": "pasen,",
+   "start": 28.2,
+   "end": 28.68,
+   "source": "whisper"
+  },
+  {
+   "index": 82,
+   "word": "sin",
+   "start": 28.68,
+   "end": 29.16,
+   "source": "whisper"
+  },
+  {
+   "index": 83,
+   "word": "pelear",
+   "start": 29.16,
+   "end": 29.46,
+   "source": "whisper"
+  },
+  {
+   "index": 84,
+   "word": "con",
+   "start": 29.46,
+   "end": 29.7,
+   "source": "whisper"
+  },
+  {
+   "index": 85,
+   "word": "ellos.",
+   "start": 29.7,
+   "end": 29.94,
+   "source": "whisper"
+  },
+  {
+   "index": 86,
+   "word": "Segundo,",
+   "start": 30.52,
+   "end": 31.08,
+   "source": "whisper"
+  },
+  {
+   "index": 87,
+   "word": "haz",
+   "start": 31.5,
+   "end": 31.56,
+   "source": "whisper"
+  },
+  {
+   "index": 88,
+   "word": "una",
+   "start": 31.56,
+   "end": 31.74,
+   "source": "whisper"
+  },
+  {
+   "index": 89,
+   "word": "sola",
+   "start": 31.74,
+   "end": 31.92,
+   "source": "whisper"
+  },
+  {
+   "index": 90,
+   "word": "pregunta",
+   "start": 31.92,
+   "end": 32.26,
+   "source": "whisper"
+  },
+  {
+   "index": 91,
+   "word": "clara,",
+   "start": 32.26,
+   "end": 32.66,
+   "source": "whisper"
+  },
+  {
+   "index": 92,
+   "word": "sincera",
+   "start": 32.66,
+   "end": 33.46,
+   "source": "whisper"
+  },
+  {
+   "index": 93,
+   "word": "y",
+   "start": 33.46,
+   "end": 33.62,
+   "source": "whisper"
+  },
+  {
+   "index": 94,
+   "word": "abierta.",
+   "start": 33.62,
+   "end": 34.06,
+   "source": "whisper"
+  },
+  {
+   "index": 95,
+   "word": "Tercero,",
+   "start": 34.56,
+   "end": 35.16,
+   "source": "whisper"
+  },
+  {
+   "index": 96,
+   "word": "anota",
+   "start": 35.38,
+   "end": 35.6,
+   "source": "whisper"
+  },
+  {
+   "index": 97,
+   "word": "la",
+   "start": 35.6,
+   "end": 35.76,
+   "source": "whisper"
+  },
+  {
+   "index": 98,
+   "word": "primera",
+   "start": 35.76,
+   "end": 36.0,
+   "source": "whisper"
+  },
+  {
+   "index": 99,
+   "word": "idea",
+   "start": 36.0,
+   "end": 36.32,
+   "source": "whisper"
+  },
+  {
+   "index": 100,
+   "word": "que",
+   "start": 36.32,
+   "end": 36.52,
+   "source": "whisper"
+  },
+  {
+   "index": 101,
+   "word": "llegue,",
+   "start": 36.52,
+   "end": 36.9,
+   "source": "whisper"
+  },
+  {
+   "index": 102,
+   "word": "sin",
+   "start": 36.9,
+   "end": 37.28,
+   "source": "whisper"
+  },
+  {
+   "index": 103,
+   "word": "juzgarla.",
+   "start": 37.28,
+   "end": 37.92,
+   "source": "whisper"
+  },
+  {
+   "index": 104,
+   "word": "Puede",
+   "start": 38.42,
+   "end": 38.56,
+   "source": "whisper"
+  },
+  {
+   "index": 105,
+   "word": "ser",
+   "start": 38.56,
+   "end": 38.74,
+   "source": "whisper"
+  },
+  {
+   "index": 106,
+   "word": "una",
+   "start": 38.74,
+   "end": 38.94,
+   "source": "whisper"
+  },
+  {
+   "index": 107,
+   "word": "palabra,",
+   "start": 38.94,
+   "end": 39.28,
+   "source": "whisper"
+  },
+  {
+   "index": 108,
+   "word": "una",
+   "start": 39.66,
+   "end": 39.74,
+   "source": "whisper"
+  },
+  {
+   "index": 109,
+   "word": "sensación",
+   "start": 39.74,
+   "end": 40.26,
+   "source": "whisper"
+  },
+  {
+   "index": 110,
+   "word": "o",
+   "start": 40.26,
+   "end": 40.44,
+   "source": "whisper"
+  },
+  {
+   "index": 111,
+   "word": "una",
+   "start": 40.44,
+   "end": 40.64,
+   "source": "whisper"
+  },
+  {
+   "index": 112,
+   "word": "imagen",
+   "start": 40.64,
+   "end": 41.0,
+   "source": "whisper"
+  },
+  {
+   "index": 113,
+   "word": "suave.",
+   "start": 41.0,
+   "end": 41.42,
+   "source": "whisper"
+  },
+  {
+   "index": 114,
+   "word": "No",
+   "start": 41.9,
+   "end": 42.08,
+   "source": "whisper"
+  },
+  {
+   "index": 115,
+   "word": "la",
+   "start": 42.08,
+   "end": 42.18,
+   "source": "whisper"
+  },
+  {
+   "index": 116,
+   "word": "descartes",
+   "start": 42.18,
+   "end": 42.7,
+   "source": "whisper"
+  },
+  {
+   "index": 117,
+   "word": "porque",
+   "start": 42.7,
+   "end": 42.92,
+   "source": "whisper"
+  },
+  {
+   "index": 118,
+   "word": "no",
+   "start": 42.92,
+   "end": 43.14,
+   "source": "whisper"
+  },
+  {
+   "index": 119,
+   "word": "fue",
+   "start": 43.14,
+   "end": 43.32,
+   "source": "whisper"
+  },
+  {
+   "index": 120,
+   "word": "espectacular.",
+   "start": 43.32,
+   "end": 43.94,
+   "source": "whisper"
+  },
+  {
+   "index": 121,
+   "word": "La",
+   "start": 44.44,
+   "end": 44.62,
+   "source": "whisper"
+  },
+  {
+   "index": 122,
+   "word": "claridad",
+   "start": 44.62,
+   "end": 45.02,
+   "source": "whisper"
+  },
+  {
+   "index": 123,
+   "word": "no",
+   "start": 45.02,
+   "end": 45.26,
+   "source": "whisper"
+  },
+  {
+   "index": 124,
+   "word": "siempre",
+   "start": 45.26,
+   "end": 45.56,
+   "source": "whisper"
+  },
+  {
+   "index": 125,
+   "word": "llega",
+   "start": 45.56,
+   "end": 45.86,
+   "source": "whisper"
+  },
+  {
+   "index": 126,
+   "word": "como",
+   "start": 45.86,
+   "end": 46.12,
+   "source": "whisper"
+  },
+  {
+   "index": 127,
+   "word": "un",
+   "start": 46.12,
+   "end": 46.34,
+   "source": "whisper"
+  },
+  {
+   "index": 128,
+   "word": "destello.",
+   "start": 46.34,
+   "end": 46.74,
+   "source": "whisper"
+  },
+  {
+   "index": 129,
+   "word": "A",
+   "start": 47.24,
+   "end": 47.36,
+   "source": "whisper"
+  },
+  {
+   "index": 130,
+   "word": "veces",
+   "start": 47.36,
+   "end": 47.54,
+   "source": "whisper"
+  },
+  {
+   "index": 131,
+   "word": "llega",
+   "start": 47.54,
+   "end": 47.82,
+   "source": "whisper"
+  },
+  {
+   "index": 132,
+   "word": "bajito,",
+   "start": 47.82,
+   "end": 48.3,
+   "source": "whisper"
+  },
+  {
+   "index": 133,
+   "word": "como",
+   "start": 48.3,
+   "end": 48.8,
+   "source": "whisper"
+  },
+  {
+   "index": 134,
+   "word": "una",
+   "start": 48.8,
+   "end": 49.02,
+   "source": "whisper"
+  },
+  {
+   "index": 135,
+   "word": "certeza",
+   "start": 49.02,
+   "end": 49.42,
+   "source": "whisper"
+  },
+  {
+   "index": 136,
+   "word": "tranquila.",
+   "start": 49.42,
+   "end": 50.08,
+   "source": "whisper"
+  },
+  {
+   "index": 137,
+   "word": "Y",
+   "start": 50.56,
+   "end": 50.7,
+   "source": "whisper"
+  },
+  {
+   "index": 138,
+   "word": "quizá",
+   "start": 50.7,
+   "end": 50.98,
+   "source": "whisper"
+  },
+  {
+   "index": 139,
+   "word": "descubras",
+   "start": 50.98,
+   "end": 51.36,
+   "source": "whisper"
+  },
+  {
+   "index": 140,
+   "word": "que",
+   "start": 51.36,
+   "end": 51.5,
+   "source": "whisper"
+  },
+  {
+   "index": 141,
+   "word": "la",
+   "start": 51.5,
+   "end": 51.6,
+   "source": "whisper"
+  },
+  {
+   "index": 142,
+   "word": "respuesta",
+   "start": 51.6,
+   "end": 51.96,
+   "source": "whisper"
+  },
+  {
+   "index": 143,
+   "word": "ya",
+   "start": 51.96,
+   "end": 52.26,
+   "source": "whisper"
+  },
+  {
+   "index": 144,
+   "word": "estaba",
+   "start": 52.26,
+   "end": 52.54,
+   "source": "whisper"
+  },
+  {
+   "index": 145,
+   "word": "ahí,",
+   "start": 52.54,
+   "end": 52.84,
+   "source": "whisper"
+  },
+  {
+   "index": 146,
+   "word": "esperando",
+   "start": 52.84,
+   "end": 53.46,
+   "source": "whisper"
+  },
+  {
+   "index": 147,
+   "word": "en",
+   "start": 53.46,
+   "end": 53.72,
+   "source": "whisper"
+  },
+  {
+   "index": 148,
+   "word": "silencio.",
+   "start": 53.72,
+   "end": 54.16,
+   "source": "whisper"
+  }
+ ]
+}

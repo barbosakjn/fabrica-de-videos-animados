@@ -1,0 +1,747 @@
+[
+ {
+  "text": "Intentaste",
+  "start": 0.096291,
+  "end": 0.605541
+ },
+ {
+  "text": "abrir",
+  "start": 0.617125,
+  "end": 0.906458
+ },
+ {
+  "text": "tus",
+  "start": 0.918041,
+  "end": 1.068499
+ },
+ {
+  "text": "Registros",
+  "start": 1.080083,
+  "end": 1.554624
+ },
+ {
+  "text": "Akáshicos",
+  "start": 1.566208,
+  "end": 2.110208
+ },
+ {
+  "text": "y",
+  "start": 2.12175,
+  "end": 2.1680409
+ },
+ {
+  "text": "no",
+  "start": 2.179625,
+  "end": 2.3185
+ },
+ {
+  "text": "viste",
+  "start": 2.330083,
+  "end": 2.619416
+ },
+ {
+  "text": "ni",
+  "start": 2.631,
+  "end": 2.74675
+ },
+ {
+  "text": "sentiste",
+  "start": 2.758333,
+  "end": 3.209708
+ },
+ {
+  "text": "nada",
+  "start": 3.221291,
+  "end": 3.580082
+ },
+ {
+  "text": "No",
+  "start": 4.375,
+  "end": 4.6065
+ },
+ {
+  "text": "te",
+  "start": 4.618041,
+  "end": 4.756916
+ },
+ {
+  "text": "frustres",
+  "start": 4.7685,
+  "end": 5.381916
+ },
+ {
+  "text": "Suele",
+  "start": 6.192125,
+  "end": 6.458333
+ },
+ {
+  "text": "pasar",
+  "start": 6.469916,
+  "end": 6.770832
+ },
+ {
+  "text": "cuando",
+  "start": 6.782416,
+  "end": 6.956041
+ },
+ {
+  "text": "esperas",
+  "start": 6.967583,
+  "end": 7.337958
+ },
+ {
+  "text": "una",
+  "start": 7.349541,
+  "end": 7.499999
+ },
+ {
+  "text": "visión",
+  "start": 7.511583,
+  "end": 7.847249
+ },
+ {
+  "text": "enorme",
+  "start": 7.858791,
+  "end": 8.217582
+ },
+ {
+  "text": "y",
+  "start": 8.483791,
+  "end": 8.553249
+ },
+ {
+  "text": "lo",
+  "start": 8.564833,
+  "end": 8.657416
+ },
+ {
+  "text": "que",
+  "start": 8.669,
+  "end": 8.761583
+ },
+ {
+  "text": "llega",
+  "start": 8.773166,
+  "end": 9.120374
+ },
+ {
+  "text": "es",
+  "start": 9.131958,
+  "end": 9.247708
+ },
+ {
+  "text": "mucho",
+  "start": 9.25925,
+  "end": 9.548583
+ },
+ {
+  "text": "más",
+  "start": 9.560166,
+  "end": 9.733791
+ },
+ {
+  "text": "sutil",
+  "start": 9.745375,
+  "end": 10.081041
+ },
+ {
+  "text": "A",
+  "start": 10.891208,
+  "end": 10.983791
+ },
+ {
+  "text": "veces",
+  "start": 10.995375,
+  "end": 11.273166
+ },
+ {
+  "text": "la",
+  "start": 11.284708,
+  "end": 11.377291
+ },
+ {
+  "text": "mente",
+  "start": 11.388875,
+  "end": 11.6435
+ },
+ {
+  "text": "analiza",
+  "start": 11.655083,
+  "end": 12.060166
+ },
+ {
+  "text": "demasiado",
+  "start": 12.07175,
+  "end": 12.673583
+ },
+ {
+  "text": "y",
+  "start": 12.685166,
+  "end": 12.812499
+ },
+ {
+  "text": "quiere",
+  "start": 12.824083,
+  "end": 13.032416
+ },
+ {
+  "text": "controlar",
+  "start": 13.044,
+  "end": 13.588
+ },
+ {
+  "text": "cada",
+  "start": 13.599541,
+  "end": 13.854166
+ },
+ {
+  "text": "sensación",
+  "start": 13.86575,
+  "end": 14.467583
+ },
+ {
+  "text": "Ese",
+  "start": 15.277791,
+  "end": 15.497707
+ },
+ {
+  "text": "ruido",
+  "start": 15.50925,
+  "end": 15.787041
+ },
+ {
+  "text": "apaga",
+  "start": 15.798625,
+  "end": 16.134291
+ },
+ {
+  "text": "la",
+  "start": 16.145833,
+  "end": 16.249999
+ },
+ {
+  "text": "calma",
+  "start": 16.261583,
+  "end": 16.597249
+ },
+ {
+  "text": "y",
+  "start": 16.875,
+  "end": 16.944458
+ },
+ {
+  "text": "parece",
+  "start": 16.956,
+  "end": 17.3495
+ },
+ {
+  "text": "que",
+  "start": 17.361125,
+  "end": 17.476875
+ },
+ {
+  "text": "no",
+  "start": 17.488416,
+  "end": 17.662041
+ },
+ {
+  "text": "hay",
+  "start": 17.673625,
+  "end": 17.8125
+ },
+ {
+  "text": "nada",
+  "start": 17.824083,
+  "end": 18.171291
+ },
+ {
+  "text": "Pero",
+  "start": 18.9815,
+  "end": 19.155125
+ },
+ {
+  "text": "no",
+  "start": 19.166666,
+  "end": 19.317124
+ },
+ {
+  "text": "ver",
+  "start": 19.328708,
+  "end": 19.513874
+ },
+ {
+  "text": "no",
+  "start": 19.525458,
+  "end": 19.641208
+ },
+ {
+  "text": "significa",
+  "start": 19.652791,
+  "end": 20.243082
+ },
+ {
+  "text": "que",
+  "start": 20.254625,
+  "end": 20.358791
+ },
+ {
+  "text": "estés",
+  "start": 20.370375,
+  "end": 20.613416
+ },
+ {
+  "text": "cerrado",
+  "start": 20.625,
+  "end": 21.05325
+ },
+ {
+  "text": "Significa",
+  "start": 21.851833,
+  "end": 22.499999
+ },
+ {
+  "text": "que",
+  "start": 22.511583,
+  "end": 22.627333
+ },
+ {
+  "text": "buscas",
+  "start": 22.638875,
+  "end": 23.032375
+ },
+ {
+  "text": "con",
+  "start": 23.044,
+  "end": 23.194458
+ },
+ {
+  "text": "prisa",
+  "start": 23.206,
+  "end": 23.587958
+ },
+ {
+  "text": "Empieza",
+  "start": 24.398166,
+  "end": 24.861124
+ },
+ {
+  "text": "con",
+  "start": 24.872666,
+  "end": 25.046291
+ },
+ {
+  "text": "calma",
+  "start": 25.057875,
+  "end": 25.416666
+ },
+ {
+  "text": "en",
+  "start": 25.590291,
+  "end": 25.763916
+ },
+ {
+  "text": "tres",
+  "start": 25.775458,
+  "end": 26.041666
+ },
+ {
+  "text": "pasos",
+  "start": 26.05325,
+  "end": 26.5625
+ },
+ {
+  "text": "Primero",
+  "start": 27.372666,
+  "end": 27.777749
+ },
+ {
+  "text": "respira",
+  "start": 28.078708,
+  "end": 28.530083
+ },
+ {
+  "text": "hondo",
+  "start": 28.541666,
+  "end": 28.865749
+ },
+ {
+  "text": "y",
+  "start": 28.877333,
+  "end": 28.981499
+ },
+ {
+  "text": "baja",
+  "start": 28.993041,
+  "end": 29.282374
+ },
+ {
+  "text": "el",
+  "start": 29.294,
+  "end": 29.375
+ },
+ {
+  "text": "ritmo",
+  "start": 29.386583,
+  "end": 29.733791
+ },
+ {
+  "text": "Deja",
+  "start": 30.544,
+  "end": 30.844916
+ },
+ {
+  "text": "que",
+  "start": 30.8565,
+  "end": 30.949083
+ },
+ {
+  "text": "los",
+  "start": 30.960666,
+  "end": 31.099541
+ },
+ {
+  "text": "pensamientos",
+  "start": 31.111125,
+  "end": 31.736125
+ },
+ {
+  "text": "pasen",
+  "start": 31.747666,
+  "end": 32.094874
+ },
+ {
+  "text": "sin",
+  "start": 32.395833,
+  "end": 32.557874
+ },
+ {
+  "text": "pelear",
+  "start": 32.569458,
+  "end": 32.928249
+ },
+ {
+  "text": "con",
+  "start": 32.939833,
+  "end": 33.090291
+ },
+ {
+  "text": "ellos",
+  "start": 33.101833,
+  "end": 33.576374
+ },
+ {
+  "text": "Segundo",
+  "start": 34.386583,
+  "end": 34.884249
+ },
+ {
+  "text": "haz",
+  "start": 35.162041,
+  "end": 35.312499
+ },
+ {
+  "text": "una",
+  "start": 35.324083,
+  "end": 35.486124
+ },
+ {
+  "text": "sola",
+  "start": 35.497666,
+  "end": 35.752291
+ },
+ {
+  "text": "pregunta",
+  "start": 35.763875,
+  "end": 36.145833
+ },
+ {
+  "text": "clara",
+  "start": 36.157416,
+  "end": 36.458332
+ },
+ {
+  "text": "sincera",
+  "start": 36.75925,
+  "end": 37.256916
+ },
+ {
+  "text": "y",
+  "start": 37.2685,
+  "end": 37.3495
+ },
+ {
+  "text": "abierta",
+  "start": 37.361125,
+  "end": 37.858791
+ },
+ {
+  "text": "Tercero",
+  "start": 38.669,
+  "end": 39.155125
+ },
+ {
+  "text": "anota",
+  "start": 39.421291,
+  "end": 39.780082
+ },
+ {
+  "text": "la",
+  "start": 39.791666,
+  "end": 39.895832
+ },
+ {
+  "text": "primera",
+  "start": 39.907416,
+  "end": 40.219916
+ },
+ {
+  "text": "idea",
+  "start": 40.2315,
+  "end": 40.520833
+ },
+ {
+  "text": "que",
+  "start": 40.532416,
+  "end": 40.648166
+ },
+ {
+  "text": "llegue",
+  "start": 40.659708,
+  "end": 40.995374
+ },
+ {
+  "text": "sin",
+  "start": 41.284708,
+  "end": 41.469874
+ },
+ {
+  "text": "juzgarla",
+  "start": 41.4815,
+  "end": 42.060208
+ },
+ {
+  "text": "Puede",
+  "start": 42.858791,
+  "end": 43.067124
+ },
+ {
+  "text": "ser",
+  "start": 43.078708,
+  "end": 43.252333
+ },
+ {
+  "text": "una",
+  "start": 43.263875,
+  "end": 43.4375
+ },
+ {
+  "text": "palabra",
+  "start": 43.449083,
+  "end": 43.784749
+ },
+ {
+  "text": "una",
+  "start": 44.097208,
+  "end": 44.236083
+ },
+ {
+  "text": "sensación",
+  "start": 44.247666,
+  "end": 44.803207
+ },
+ {
+  "text": "o",
+  "start": 44.814833,
+  "end": 44.872708
+ },
+ {
+  "text": "una",
+  "start": 44.88425,
+  "end": 45.11575
+ },
+ {
+  "text": "imagen",
+  "start": 45.127333,
+  "end": 45.578708
+ },
+ {
+  "text": "suave",
+  "start": 45.590291,
+  "end": 45.972249
+ },
+ {
+  "text": "No",
+  "start": 46.770833,
+  "end": 46.932874
+ },
+ {
+  "text": "la",
+  "start": 46.944458,
+  "end": 47.025458
+ },
+ {
+  "text": "descartes",
+  "start": 47.037041,
+  "end": 47.592582
+ },
+ {
+  "text": "porque",
+  "start": 47.604166,
+  "end": 47.835666
+ },
+ {
+  "text": "no",
+  "start": 47.847208,
+  "end": 48.009249
+ },
+ {
+  "text": "fue",
+  "start": 48.020833,
+  "end": 48.171291
+ },
+ {
+  "text": "espectacular",
+  "start": 48.182875,
+  "end": 48.923625
+ },
+ {
+  "text": "La",
+  "start": 49.722208,
+  "end": 49.837958
+ },
+ {
+  "text": "claridad",
+  "start": 49.849541,
+  "end": 50.347207
+ },
+ {
+  "text": "no",
+  "start": 50.358791,
+  "end": 50.474541
+ },
+ {
+  "text": "siempre",
+  "start": 50.486125,
+  "end": 50.821791
+ },
+ {
+  "text": "llega",
+  "start": 50.833333,
+  "end": 51.134249
+ },
+ {
+  "text": "como",
+  "start": 51.145833,
+  "end": 51.377333
+ },
+ {
+  "text": "un",
+  "start": 51.388875,
+  "end": 51.539333
+ },
+ {
+  "text": "destello",
+  "start": 51.550916,
+  "end": 52.048582
+ },
+ {
+  "text": "A",
+  "start": 52.858791,
+  "end": 52.951374
+ },
+ {
+  "text": "veces",
+  "start": 52.962958,
+  "end": 53.275458
+ },
+ {
+  "text": "llega",
+  "start": 53.287041,
+  "end": 53.483791
+ },
+ {
+  "text": "bajito",
+  "start": 53.495375,
+  "end": 53.958333
+ },
+ {
+  "text": "como",
+  "start": 54.236125,
+  "end": 54.432875
+ },
+ {
+  "text": "una",
+  "start": 54.444458,
+  "end": 54.664374
+ },
+ {
+  "text": "certeza",
+  "start": 54.675916,
+  "end": 55.173582
+ },
+ {
+  "text": "tranquila",
+  "start": 55.185166,
+  "end": 55.752291
+ },
+ {
+  "text": "Y",
+  "start": 56.550916,
+  "end": 56.643499
+ },
+ {
+  "text": "quizá",
+  "start": 56.655083,
+  "end": 56.909708
+ },
+ {
+  "text": "descubras",
+  "start": 56.921291,
+  "end": 57.372666
+ },
+ {
+  "text": "que",
+  "start": 57.38425,
+  "end": 57.476833
+ },
+ {
+  "text": "la",
+  "start": 57.488416,
+  "end": 57.592582
+ },
+ {
+  "text": "respuesta",
+  "start": 57.604166,
+  "end": 58.101832
+ },
+ {
+  "text": "ya",
+  "start": 58.113416,
+  "end": 58.240749
+ },
+ {
+  "text": "estaba",
+  "start": 58.252333,
+  "end": 58.576416
+ },
+ {
+  "text": "ahí",
+  "start": 58.587958,
+  "end": 58.819458
+ },
+ {
+  "text": "esperando",
+  "start": 59.131958,
+  "end": 59.571791
+ },
+ {
+  "text": "en",
+  "start": 59.583333,
+  "end": 59.664333
+ },
+ {
+  "text": "silencio",
+  "start": 59.675916,
+  "end": 60.219916
+ }
+]

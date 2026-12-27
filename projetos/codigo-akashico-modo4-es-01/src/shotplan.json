@@ -1,0 +1,267 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-espera-vision.jpg",
+      "fromWord": 0,
+      "plan": "médio (espera)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.695
+      },
+      "rays": {
+        "x": 0.74,
+        "y": 0
+      },
+      "label": "REGISTROS AKÁSHICOS",
+      "color": "white"
+    },
+    {
+      "src": "il02-decepcion.jpg",
+      "fromWord": 11,
+      "plan": "close médio (decepção)",
+      "candle": {
+        "x": 0.935,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.85,
+        "y": 0
+      },
+      "label": "NO VISTE NADA",
+      "color": "white"
+    },
+    {
+      "src": "il03-vision-enorme.jpg",
+      "fromWord": 21,
+      "plan": "aberto (visão enorme)",
+      "candle": null,
+      "rays": {
+        "x": 0.47,
+        "y": 0
+      },
+      "label": "UNA VISIÓN ENORME",
+      "color": "white"
+    },
+    {
+      "src": "il04-mente-analiza.jpg",
+      "fromWord": 35,
+      "plan": "close (mente analisa)",
+      "candle": null,
+      "rays": {
+        "x": 0.86,
+        "y": 0
+      },
+      "label": "LA MENTE ANALIZA",
+      "color": "red"
+    },
+    {
+      "src": "il05-ruido-calma.jpg",
+      "fromWord": 45,
+      "plan": "médio (ruído → porta entreaberta no corte seguinte)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": null,
+      "label": "NO ESTÁS CERRADO",
+      "color": "white"
+    },
+    {
+      "src": "il07-prisa.jpg",
+      "fromWord": 59,
+      "plan": "aberto (pressa)",
+      "candle": null,
+      "rays": {
+        "x": 0.22,
+        "y": 0.0
+      },
+      "label": "BUSCAS CON PRISA",
+      "color": "red",
+      "punch": true
+    },
+    {
+      "src": "il08-respirar.jpg",
+      "fromWord": 64,
+      "plan": "médio (três passos)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.12,
+        "y": 0
+      },
+      "label": "EMPIEZA CON CALMA",
+      "color": "white"
+    },
+    {
+      "src": "il06-no-cerrado.jpg",
+      "fromWord": 70,
+      "plan": "médio (respiração) — porta reenquadrada",
+      "candle": null,
+      "rays": {
+        "x": 0.93,
+        "y": 0.05
+      },
+      "label": "RESPIRA HONDO",
+      "color": "white",
+      "reframe": {
+        "dx": 60,
+        "dy": -40,
+        "zoom": 0.06
+      }
+    },
+    {
+      "src": "il09-pensamientos-pasan.jpg",
+      "fromWord": 77,
+      "plan": "perfil (pensamentos passam)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "DEJA PASAR",
+      "color": "white"
+    },
+    {
+      "src": "il10-pregunta.jpg",
+      "fromWord": 86,
+      "plan": "sobre o ombro (pergunta)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "UNA SOLA PREGUNTA",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il11-anotar-idea.jpg",
+      "fromWord": 95,
+      "plan": "detalhe (anotar)",
+      "candle": null,
+      "rays": null,
+      "label": "ANOTA LA PRIMERA IDEA",
+      "color": "white"
+    },
+    {
+      "src": "il12-imagen-suave.jpg",
+      "fromWord": 104,
+      "plan": "médio (imagem suave)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.575
+      },
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "ALGO SUTIL",
+      "color": "white"
+    },
+    {
+      "src": "il03-vision-enorme.jpg",
+      "fromWord": 114,
+      "plan": "aberto (sem espetáculo) — reenquadrada",
+      "candle": null,
+      "rays": {
+        "x": 0.47,
+        "y": 0
+      },
+      "label": "NO FUE ESPECTACULAR",
+      "color": "red",
+      "reframe": {
+        "dx": -40,
+        "dy": 30
+      }
+    },
+    {
+      "src": "il13-certeza-tranquila.jpg",
+      "fromWord": 121,
+      "plan": "close (certeza tranquila)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "LA CLARIDAD",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il05-ruido-calma.jpg",
+      "fromWord": 129,
+      "plan": "médio (certeza) — reenquadrada",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": null,
+      "label": "CERTEZA TRANQUILA",
+      "color": "white",
+      "reframe": {
+        "dx": -70,
+        "dy": 20,
+        "zoom": 0.05
+      }
+    },
+    {
+      "src": "il14-respuesta-silencio.jpg",
+      "fromWord": 137,
+      "plan": "aberto de costas (silêncio)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.675
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ESPERANDO EN SILENCIO",
+      "color": "white"
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 51,
+      "note": "virada: 'Pero no ver no significa que estés cerrado.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 64,
+      "toWord": 70,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Respira, pregunta\ny anota la primera idea.",
+      "highlight": "primera idea"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "visión",
+    "sutil",
+    "mente",
+    "calma",
+    "prisa",
+    "respira",
+    "pregunta",
+    "idea",
+    "claridad",
+    "certeza",
+    "silencio",
+    "respuesta"
+  ]
+}

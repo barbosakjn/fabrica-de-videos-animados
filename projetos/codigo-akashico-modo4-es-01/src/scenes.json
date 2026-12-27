@@ -1,0 +1,617 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1644,
+  "durationSeconds": 54.8,
+  "audioSeconds": 54.768,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-espera-vision.jpg",
+      "startFrame": 0,
+      "endFrame": 117,
+      "start": 0.0,
+      "end": 3.9,
+      "plan": "médio (espera)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.695
+      },
+      "rays": {
+        "x": 0.74,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-decepcion.jpg",
+      "startFrame": 117,
+      "endFrame": 223,
+      "start": 3.9,
+      "end": 7.4333,
+      "plan": "close médio (decepção)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.935,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.85,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 11,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-vision-enorme.jpg",
+      "startFrame": 223,
+      "endFrame": 338,
+      "start": 7.4333,
+      "end": 11.2667,
+      "plan": "aberto (visão enorme)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.47,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 21,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-mente-analiza.jpg",
+      "startFrame": 338,
+      "endFrame": 452,
+      "start": 11.2667,
+      "end": 15.0667,
+      "plan": "close (mente analisa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.86,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 35,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-ruido-calma.jpg",
+      "startFrame": 452,
+      "endFrame": 586,
+      "start": 15.0667,
+      "end": 19.5333,
+      "plan": "médio (ruído → porta entreaberta no corte seguinte)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": null,
+      "transitionIn": "corte seco",
+      "fromWord": 45,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il07-prisa.jpg",
+      "startFrame": 586,
+      "endFrame": 649,
+      "start": 19.5333,
+      "end": 21.6333,
+      "plan": "aberto (pressa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.22,
+        "y": 0.0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 59,
+      "punch": true
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il08-respirar.jpg",
+      "startFrame": 649,
+      "endFrame": 726,
+      "start": 21.6333,
+      "end": 24.2,
+      "plan": "médio (três passos)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.12,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 64,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il06-no-cerrado.jpg",
+      "startFrame": 726,
+      "endFrame": 810,
+      "start": 24.2,
+      "end": 27.0,
+      "plan": "médio (respiração) — porta reenquadrada",
+      "kenBurns": {
+        "scaleFrom": 1.28,
+        "scaleTo": 1.09,
+        "xFrom": 10,
+        "xTo": 110,
+        "yFrom": -2,
+        "yTo": -78
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.93,
+        "y": 0.05
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 70,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-pensamientos-pasan.jpg",
+      "startFrame": 810,
+      "endFrame": 912,
+      "start": 27.0,
+      "end": 30.4,
+      "plan": "perfil (pensamentos passam)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 77,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-pregunta.jpg",
+      "startFrame": 912,
+      "endFrame": 1033,
+      "start": 30.4,
+      "end": 34.4333,
+      "plan": "sobre o ombro (pergunta)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 86,
+      "punch": true
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-anotar-idea.jpg",
+      "startFrame": 1033,
+      "endFrame": 1149,
+      "start": 34.4333,
+      "end": 38.3,
+      "plan": "detalhe (anotar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": null,
+      "transitionIn": "corte seco",
+      "fromWord": 95,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-imagen-suave.jpg",
+      "startFrame": 1149,
+      "endFrame": 1253,
+      "start": 38.3,
+      "end": 41.7667,
+      "plan": "médio (imagem suave)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.575
+      },
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 104,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il03-vision-enorme.jpg",
+      "startFrame": 1253,
+      "endFrame": 1330,
+      "start": 41.7667,
+      "end": 44.3333,
+      "plan": "aberto (sem espetáculo) — reenquadrada",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -92,
+        "xTo": 12,
+        "yFrom": -4,
+        "yTo": 66
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.47,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 114,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il13-certeza-tranquila.jpg",
+      "startFrame": 1330,
+      "endFrame": 1414,
+      "start": 44.3333,
+      "end": 47.1333,
+      "plan": "close (certeza tranquila)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 121,
+      "punch": true
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il05-ruido-calma.jpg",
+      "startFrame": 1414,
+      "endFrame": 1513,
+      "start": 47.1333,
+      "end": 50.4333,
+      "plan": "médio (certeza) — reenquadrada",
+      "kenBurns": {
+        "scaleFrom": 1.05,
+        "scaleTo": 1.25,
+        "xFrom": -120,
+        "xTo": -20,
+        "yFrom": 58,
+        "yTo": -18
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": null,
+      "transitionIn": "corte seco",
+      "fromWord": 129,
+      "punch": false
+    },
+    {
+      "id": 16,
+      "type": "illustration",
+      "src": "il14-respuesta-silencio.jpg",
+      "startFrame": 1513,
+      "endFrame": 1644,
+      "start": 50.4333,
+      "end": 54.8,
+      "plan": "aberto de costas (silêncio)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.675
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 137,
+      "punch": false
+    }
+  ],
+  "shakes": [
+    {
+      "at": 17.08,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero no ver no significa que estés cerrado.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 21.66,
+      "end": 24.27,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Respira, pregunta\ny anota la primera idea.",
+      "highlight": "primera idea"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "label": "REGISTROS AKÁSHICOS",
+      "color": "white"
+    },
+    {
+      "start": 3.9,
+      "end": 7.4333,
+      "label": "NO VISTE NADA",
+      "color": "white"
+    },
+    {
+      "start": 7.4333,
+      "end": 11.2667,
+      "label": "UNA VISIÓN ENORME",
+      "color": "white"
+    },
+    {
+      "start": 11.2667,
+      "end": 15.0667,
+      "label": "LA MENTE ANALIZA",
+      "color": "red"
+    },
+    {
+      "start": 15.0667,
+      "end": 19.5333,
+      "label": "NO ESTÁS CERRADO",
+      "color": "white"
+    },
+    {
+      "start": 19.5333,
+      "end": 21.6333,
+      "label": "BUSCAS CON PRISA",
+      "color": "red"
+    },
+    {
+      "start": 21.6333,
+      "end": 24.2,
+      "label": "EMPIEZA CON CALMA",
+      "color": "white"
+    },
+    {
+      "start": 24.2,
+      "end": 27.0,
+      "label": "RESPIRA HONDO",
+      "color": "white"
+    },
+    {
+      "start": 27.0,
+      "end": 30.4,
+      "label": "DEJA PASAR",
+      "color": "white"
+    },
+    {
+      "start": 30.4,
+      "end": 34.4333,
+      "label": "UNA SOLA PREGUNTA",
+      "color": "white"
+    },
+    {
+      "start": 34.4333,
+      "end": 38.3,
+      "label": "ANOTA LA PRIMERA IDEA",
+      "color": "white"
+    },
+    {
+      "start": 38.3,
+      "end": 41.7667,
+      "label": "ALGO SUTIL",
+      "color": "white"
+    },
+    {
+      "start": 41.7667,
+      "end": 44.3333,
+      "label": "NO FUE ESPECTACULAR",
+      "color": "red"
+    },
+    {
+      "start": 44.3333,
+      "end": 47.1333,
+      "label": "LA CLARIDAD",
+      "color": "white"
+    },
+    {
+      "start": 47.1333,
+      "end": 50.4333,
+      "label": "CERTEZA TRANQUILA",
+      "color": "white"
+    },
+    {
+      "start": 50.4333,
+      "end": 54.8,
+      "label": "ESPERANDO EN SILENCIO",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "visión",
+    "sutil",
+    "mente",
+    "calma",
+    "prisa",
+    "respira",
+    "pregunta",
+    "idea",
+    "claridad",
+    "certeza",
+    "silencio",
+    "respuesta"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}
