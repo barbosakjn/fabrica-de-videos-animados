@@ -1,0 +1,574 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1597,
+  "durationSeconds": 53.2333,
+  "audioSeconds": 53.208,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-sala.jpg",
+      "startFrame": 0,
+      "endFrame": 155,
+      "start": 0.0,
+      "end": 5.1667,
+      "plan": "plano aberto (sala iluminada, sentada à mesa)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-sincera.jpg",
+      "startFrame": 155,
+      "endFrame": 235,
+      "start": 5.1667,
+      "end": 7.8333,
+      "plan": "médio (sentada, olhos fechados, serena)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 19,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-visiones.jpg",
+      "startFrame": 235,
+      "endFrame": 369,
+      "start": 7.8333,
+      "end": 12.3,
+      "plan": "close de perfil (olhos fechados)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": 310,
+        "yTo": 560
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 26,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-nada.jpg",
+      "startFrame": 369,
+      "endFrame": 462,
+      "start": 12.3,
+      "end": 15.4,
+      "plan": "corpo inteiro (de pé, olhando a luz)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 35,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-silencio.jpg",
+      "startFrame": 462,
+      "endFrame": 563,
+      "start": 15.4,
+      "end": 18.7667,
+      "plan": "ângulo baixo (de pé, mão no peito, receptiva)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 45,
+      "punch": true
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-corazon.jpg",
+      "startFrame": 563,
+      "endFrame": 679,
+      "start": 18.7667,
+      "end": 22.6333,
+      "plan": "médio (mão no peito, olhos fechados)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": 470,
+        "yTo": 250
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.68,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 56,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-descanso.jpg",
+      "startFrame": 679,
+      "endFrame": 814,
+      "start": 22.6333,
+      "end": 27.1333,
+      "plan": "médio lateral (mãos abertas no colo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 69,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-oracion.jpg",
+      "startFrame": 814,
+      "endFrame": 901,
+      "start": 27.1333,
+      "end": 30.0333,
+      "plan": "corpo inteiro no corredor (quieta)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 79,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-forzar.jpg",
+      "startFrame": 901,
+      "endFrame": 971,
+      "start": 30.0333,
+      "end": 32.3667,
+      "plan": "perfil próximo (olhar sereno para a luz)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": 340,
+        "yTo": 580
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 88,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-aquieta.jpg",
+      "startFrame": 971,
+      "endFrame": 1072,
+      "start": 32.3667,
+      "end": 35.7333,
+      "plan": "de pé junto à janela",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 94,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-imagen.jpg",
+      "startFrame": 1072,
+      "endFrame": 1156,
+      "start": 35.7333,
+      "end": 38.5333,
+      "plan": "close sereno (olhos fechados)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 460,
+        "yTo": 750
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 105,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-respuesta.jpg",
+      "startFrame": 1156,
+      "endFrame": 1251,
+      "start": 38.5333,
+      "end": 41.7,
+      "plan": "mesa com vela (olhar tranquilo)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 112,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-miden.jpg",
+      "startFrame": 1251,
+      "endFrame": 1343,
+      "start": 41.7,
+      "end": 44.7667,
+      "plan": "plongée (mesa e papéis, cabeça visível)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.82,
+        "y": 0.48
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 122,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-siente.jpg",
+      "startFrame": 1343,
+      "endFrame": 1427,
+      "start": 44.7667,
+      "end": 47.5667,
+      "plan": "por trás do ombro (diante da vela)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 134,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-ahi.jpg",
+      "startFrame": 1427,
+      "endFrame": 1597,
+      "start": 47.5667,
+      "end": 53.2333,
+      "plan": "plano aberto (porta iluminada)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 144,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 15.52,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero no ver nada no significa que el silencio esté vacío.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 38.54,
+      "end": 40.71,
+      "top": 1372,
+      "height": 246,
+      "title": "LA PAZ",
+      "body": "también puede ser\nuna respuesta.",
+      "highlight": "respuesta"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 5.1667,
+      "label": "BUSCAS PAZ",
+      "color": "white"
+    },
+    {
+      "start": 5.1667,
+      "end": 7.8333,
+      "label": "PREGUNTA SINCERA",
+      "color": "white"
+    },
+    {
+      "start": 7.8333,
+      "end": 12.3,
+      "label": "ESPERANDO VISIONES",
+      "color": "white"
+    },
+    {
+      "start": 12.3,
+      "end": 15.4,
+      "label": "NO PASÓ NADA",
+      "color": "red"
+    },
+    {
+      "start": 15.4,
+      "end": 18.7667,
+      "label": "EL SILENCIO HABLA",
+      "color": "red"
+    },
+    {
+      "start": 18.7667,
+      "end": 22.6333,
+      "label": "PAZ SERENA",
+      "color": "white"
+    },
+    {
+      "start": 22.6333,
+      "end": 27.1333,
+      "label": "DESCANSO INTERIOR",
+      "color": "white"
+    },
+    {
+      "start": 27.1333,
+      "end": 30.0333,
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white"
+    },
+    {
+      "start": 30.0333,
+      "end": 32.3667,
+      "label": "SIN FORZAR",
+      "color": "white"
+    },
+    {
+      "start": 32.3667,
+      "end": 35.7333,
+      "label": "TODO SE AQUIETA",
+      "color": "white"
+    },
+    {
+      "start": 35.7333,
+      "end": 38.5333,
+      "label": "RECÍBELA CON CALMA",
+      "color": "white"
+    },
+    {
+      "start": 38.5333,
+      "end": 41.7,
+      "label": "LA PAZ RESPONDE",
+      "color": "white"
+    },
+    {
+      "start": 41.7,
+      "end": 44.7667,
+      "label": "NO SOLO VER",
+      "color": "white"
+    },
+    {
+      "start": 44.7667,
+      "end": 47.5667,
+      "label": "LO QUE SE SIENTE",
+      "color": "white"
+    },
+    {
+      "start": 47.5667,
+      "end": 53.2333,
+      "label": "YA ESTABA AHÍ",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "paz",
+    "oración",
+    "registros",
+    "akáshicos",
+    "silencio",
+    "corazón",
+    "quietud",
+    "respuesta",
+    "serena",
+    "calma"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

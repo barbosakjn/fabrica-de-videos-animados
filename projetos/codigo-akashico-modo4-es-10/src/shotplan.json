@@ -1,0 +1,246 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shakes": [
+    {
+      "atWord": 45,
+      "note": "virada: 'Pero no ver nada no significa que el silencio esté vacío.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 112,
+      "toWord": 121,
+      "top": 1372,
+      "height": 246,
+      "title": "LA PAZ",
+      "body": "también puede ser\nuna respuesta.",
+      "highlight": "respuesta"
+    }
+  ],
+  "captionKeywordsGold": [
+    "paz",
+    "oración",
+    "registros",
+    "akáshicos",
+    "silencio",
+    "corazón",
+    "quietud",
+    "respuesta",
+    "serena",
+    "calma"
+  ],
+  "shots": [
+    {
+      "src": "il01-sala.jpg",
+      "fromWord": 0,
+      "plan": "plano aberto (sala iluminada, sentada à mesa)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "BUSCAS PAZ",
+      "color": "white"
+    },
+    {
+      "src": "il02-sincera.jpg",
+      "fromWord": 19,
+      "plan": "médio (sentada, olhos fechados, serena)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "PREGUNTA SINCERA",
+      "color": "white"
+    },
+    {
+      "src": "il03-visiones.jpg",
+      "fromWord": 26,
+      "plan": "close de perfil (olhos fechados)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "ESPERANDO VISIONES",
+      "color": "white",
+      "reframe": {
+        "yFrom": 310,
+        "yTo": 560
+      }
+    },
+    {
+      "src": "il04-nada.jpg",
+      "fromWord": 35,
+      "plan": "corpo inteiro (de pé, olhando a luz)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "NO PASÓ NADA",
+      "color": "red"
+    },
+    {
+      "src": "il05-silencio.jpg",
+      "fromWord": 45,
+      "plan": "ângulo baixo (de pé, mão no peito, receptiva)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "EL SILENCIO HABLA",
+      "color": "red",
+      "punch": true
+    },
+    {
+      "src": "il06-corazon.jpg",
+      "fromWord": 56,
+      "plan": "médio (mão no peito, olhos fechados)",
+      "candle": null,
+      "rays": {
+        "x": 0.68,
+        "y": 0
+      },
+      "label": "PAZ SERENA",
+      "color": "white",
+      "reframe": {
+        "yFrom": 470,
+        "yTo": 250
+      }
+    },
+    {
+      "src": "il07-descanso.jpg",
+      "fromWord": 69,
+      "plan": "médio lateral (mãos abertas no colo)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "DESCANSO INTERIOR",
+      "color": "white"
+    },
+    {
+      "src": "il08-oracion.jpg",
+      "fromWord": 79,
+      "plan": "corpo inteiro no corredor (quieta)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il09-forzar.jpg",
+      "fromWord": 88,
+      "plan": "perfil próximo (olhar sereno para a luz)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "SIN FORZAR",
+      "color": "white",
+      "reframe": {
+        "yFrom": 340,
+        "yTo": 580
+      }
+    },
+    {
+      "src": "il10-aquieta.jpg",
+      "fromWord": 94,
+      "plan": "de pé junto à janela",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "TODO SE AQUIETA",
+      "color": "white"
+    },
+    {
+      "src": "il11-imagen.jpg",
+      "fromWord": 105,
+      "plan": "close sereno (olhos fechados)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "RECÍBELA CON CALMA",
+      "color": "white",
+      "reframe": {
+        "yFrom": 460,
+        "yTo": 750
+      }
+    },
+    {
+      "src": "il12-respuesta.jpg",
+      "fromWord": 112,
+      "plan": "mesa com vela (olhar tranquilo)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "LA PAZ RESPONDE",
+      "color": "white"
+    },
+    {
+      "src": "il13-miden.jpg",
+      "fromWord": 122,
+      "plan": "plongée (mesa e papéis, cabeça visível)",
+      "candle": {
+        "x": 0.82,
+        "y": 0.48
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO SOLO VER",
+      "color": "white"
+    },
+    {
+      "src": "il14-siente.jpg",
+      "fromWord": 134,
+      "plan": "por trás do ombro (diante da vela)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "LO QUE SE SIENTE",
+      "color": "white"
+    },
+    {
+      "src": "il15-ahi.jpg",
+      "fromWord": 144,
+      "plan": "plano aberto (porta iluminada)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "YA ESTABA AHÍ",
+      "color": "white",
+      "punch": true
+    }
+  ]
+}
