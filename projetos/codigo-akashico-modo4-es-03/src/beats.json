@@ -1,0 +1,599 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1595,
+  "durationSeconds": 53.1667,
+  "audioSeconds": 53.16,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-mente-o-registros.jpg",
+      "startFrame": 0,
+      "endFrame": 79,
+      "start": 0.0,
+      "end": 2.6333,
+      "plan": "médio (pensativa diante do caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-de-donde-viene.jpg",
+      "startFrame": 79,
+      "endFrame": 186,
+      "start": 2.6333,
+      "end": 6.2,
+      "plan": "close (dúvida)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 8,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-mente-rapido.jpg",
+      "startFrame": 186,
+      "endFrame": 285,
+      "start": 6.2,
+      "end": 9.5,
+      "plan": "médio (mente acelerada)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 21,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-ruido.jpg",
+      "startFrame": 285,
+      "endFrame": 368,
+      "start": 9.5,
+      "end": 12.2667,
+      "plan": "médio (ruído mental)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.635
+      },
+      "rays": null,
+      "transitionIn": "corte seco",
+      "fromWord": 30,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-llega-distinta.jpg",
+      "startFrame": 368,
+      "endFrame": 533,
+      "start": 12.2667,
+      "end": 17.7667,
+      "plan": "médio (clareza serena)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 37,
+      "punch": true
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-tres-senales.jpg",
+      "startFrame": 533,
+      "endFrame": 649,
+      "start": 17.7667,
+      "end": 21.6333,
+      "plan": "médio (observar sinais)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 53,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-apura-inquieta.jpg",
+      "startFrame": 649,
+      "endFrame": 752,
+      "start": 21.6333,
+      "end": 25.0667,
+      "plan": "médio (ideia que apressa)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 59,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-llega-con-calma.jpg",
+      "startFrame": 752,
+      "endFrame": 835,
+      "start": 25.0667,
+      "end": 27.8333,
+      "plan": "médio (chega com calma)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 71,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-mil-caminos.jpg",
+      "startFrame": 835,
+      "endFrame": 957,
+      "start": 27.8333,
+      "end": 31.9,
+      "plan": "aberto (mil caminhos)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 77,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-vuelve-pregunta.jpg",
+      "startFrame": 957,
+      "endFrame": 1078,
+      "start": 31.9,
+      "end": 35.9333,
+      "plan": "médio (volta à pergunta)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.865,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 87,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-anotala.jpg",
+      "startFrame": 1078,
+      "endFrame": 1175,
+      "start": 35.9333,
+      "end": 39.1667,
+      "plan": "médio (anotar e deixar repousar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 96,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-dia-siguiente.jpg",
+      "startFrame": 1175,
+      "endFrame": 1256,
+      "start": 39.1667,
+      "end": 41.8667,
+      "plan": "médio (manhã seguinte)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.835,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 105,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-sin-forzar.jpg",
+      "startFrame": 1256,
+      "endFrame": 1372,
+      "start": 41.8667,
+      "end": 45.7333,
+      "plan": "médio (sem forçar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 113,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-certeza.jpg",
+      "startFrame": 1372,
+      "endFrame": 1450,
+      "start": 45.7333,
+      "end": 48.3333,
+      "plan": "close (certeza tranquila)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 126,
+      "punch": true
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-escuchar-silencio.jpg",
+      "startFrame": 1450,
+      "endFrame": 1595,
+      "start": 48.3333,
+      "end": 53.1667,
+      "plan": "médio (escutar em silêncio)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 132,
+      "punch": false
+    }
+  ],
+  "shakes": [
+    {
+      "at": 12.38,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'La claridad de los Registros Akáshicos llega distinta'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 17.66,
+      "end": 19.91,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES SEÑALES",
+      "body": "El tono, el centro\ny el tiempo.",
+      "highlight": "el tiempo"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 2.6333,
+      "label": "¿MENTE O REGISTROS?",
+      "color": "white"
+    },
+    {
+      "start": 2.6333,
+      "end": 6.2,
+      "label": "¿DE DÓNDE VIENE?",
+      "color": "white"
+    },
+    {
+      "start": 6.2,
+      "end": 9.5,
+      "label": "LA MENTE VA RÁPIDO",
+      "color": "red"
+    },
+    {
+      "start": 9.5,
+      "end": 12.2667,
+      "label": "SE LLENA DE RUIDO",
+      "color": "red"
+    },
+    {
+      "start": 12.2667,
+      "end": 17.7667,
+      "label": "LLEGA DISTINTA",
+      "color": "white"
+    },
+    {
+      "start": 17.7667,
+      "end": 21.6333,
+      "label": "TRES SEÑALES",
+      "color": "white"
+    },
+    {
+      "start": 21.6333,
+      "end": 25.0667,
+      "label": "TE APURA O INQUIETA",
+      "color": "red"
+    },
+    {
+      "start": 25.0667,
+      "end": 27.8333,
+      "label": "SI LLEGA CON CALMA",
+      "color": "white"
+    },
+    {
+      "start": 27.8333,
+      "end": 31.9,
+      "label": "SEGUNDO: EL CENTRO",
+      "color": "white"
+    },
+    {
+      "start": 31.9,
+      "end": 35.9333,
+      "label": "VUELVE A TU PREGUNTA",
+      "color": "white"
+    },
+    {
+      "start": 35.9333,
+      "end": 39.1667,
+      "label": "ANÓTALA Y REPOSA",
+      "color": "white"
+    },
+    {
+      "start": 39.1667,
+      "end": 41.8667,
+      "label": "TE TRAE PAZ",
+      "color": "white"
+    },
+    {
+      "start": 41.8667,
+      "end": 45.7333,
+      "label": "SIN FORZAR",
+      "color": "white"
+    },
+    {
+      "start": 45.7333,
+      "end": 48.3333,
+      "label": "CERTEZA TRANQUILA",
+      "color": "white"
+    },
+    {
+      "start": 48.3333,
+      "end": 53.1667,
+      "label": "ESCUCHAR EN SILENCIO",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "mente",
+    "registros",
+    "akáshicos",
+    "claridad",
+    "serena",
+    "calma",
+    "centro",
+    "pregunta",
+    "tiempo",
+    "paz",
+    "certeza",
+    "tranquila",
+    "silencio",
+    "escuchar"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

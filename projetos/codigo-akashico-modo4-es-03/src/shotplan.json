@@ -1,0 +1,255 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-mente-o-registros.jpg",
+      "fromWord": 0,
+      "plan": "médio (pensativa diante do caderno)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "¿MENTE O REGISTROS?",
+      "color": "white"
+    },
+    {
+      "src": "il02-de-donde-viene.jpg",
+      "fromWord": 8,
+      "plan": "close (dúvida)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "¿DE DÓNDE VIENE?",
+      "color": "white"
+    },
+    {
+      "src": "il03-mente-rapido.jpg",
+      "fromWord": 21,
+      "plan": "médio (mente acelerada)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "LA MENTE VA RÁPIDO",
+      "color": "red"
+    },
+    {
+      "src": "il04-ruido.jpg",
+      "fromWord": 30,
+      "plan": "médio (ruído mental)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.635
+      },
+      "rays": null,
+      "label": "SE LLENA DE RUIDO",
+      "color": "red"
+    },
+    {
+      "src": "il05-llega-distinta.jpg",
+      "fromWord": 37,
+      "plan": "médio (clareza serena)",
+      "candle": {
+        "x": 0.875,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "LLEGA DISTINTA",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il06-tres-senales.jpg",
+      "fromWord": 53,
+      "plan": "médio (observar sinais)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "TRES SEÑALES",
+      "color": "white"
+    },
+    {
+      "src": "il07-apura-inquieta.jpg",
+      "fromWord": 59,
+      "plan": "médio (ideia que apressa)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "TE APURA O INQUIETA",
+      "color": "red"
+    },
+    {
+      "src": "il08-llega-con-calma.jpg",
+      "fromWord": 71,
+      "plan": "médio (chega com calma)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SI LLEGA CON CALMA",
+      "color": "white"
+    },
+    {
+      "src": "il09-mil-caminos.jpg",
+      "fromWord": 77,
+      "plan": "aberto (mil caminhos)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "SEGUNDO: EL CENTRO",
+      "color": "white"
+    },
+    {
+      "src": "il10-vuelve-pregunta.jpg",
+      "fromWord": 87,
+      "plan": "médio (volta à pergunta)",
+      "candle": {
+        "x": 0.865,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "VUELVE A TU PREGUNTA",
+      "color": "white"
+    },
+    {
+      "src": "il11-anotala.jpg",
+      "fromWord": 96,
+      "plan": "médio (anotar e deixar repousar)",
+      "candle": {
+        "x": 0.855,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "ANÓTALA Y REPOSA",
+      "color": "white"
+    },
+    {
+      "src": "il12-dia-siguiente.jpg",
+      "fromWord": 105,
+      "plan": "médio (manhã seguinte)",
+      "candle": {
+        "x": 0.835,
+        "y": 0.635
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "TE TRAE PAZ",
+      "color": "white"
+    },
+    {
+      "src": "il13-sin-forzar.jpg",
+      "fromWord": 113,
+      "plan": "médio (sem forçar)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SIN FORZAR",
+      "color": "white"
+    },
+    {
+      "src": "il14-certeza.jpg",
+      "fromWord": 126,
+      "plan": "close (certeza tranquila)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "CERTEZA TRANQUILA",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il15-escuchar-silencio.jpg",
+      "fromWord": 132,
+      "plan": "médio (escutar em silêncio)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ESCUCHAR EN SILENCIO",
+      "color": "white"
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 37,
+      "note": "virada: 'La claridad de los Registros Akáshicos llega distinta'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 53,
+      "toWord": 56,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES SEÑALES",
+      "body": "El tono, el centro\ny el tiempo.",
+      "highlight": "el tiempo"
+    }
+  ],
+  "captionKeywordsGold": [
+    "mente",
+    "registros",
+    "akáshicos",
+    "claridad",
+    "serena",
+    "calma",
+    "centro",
+    "pregunta",
+    "tiempo",
+    "paz",
+    "certeza",
+    "tranquila",
+    "silencio",
+    "escuchar"
+  ]
+}
