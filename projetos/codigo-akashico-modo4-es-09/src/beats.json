@@ -110,8 +110,8 @@
         "scaleTo": 1.03,
         "xFrom": -50,
         "xTo": 50,
-        "yFrom": 36,
-        "yTo": -36
+        "yFrom": 610,
+        "yTo": 375
       },
       "direction": "zoom-out + pan (-50->50, 36->-36)",
       "candle": {
@@ -136,12 +136,12 @@
       "end": 18.4,
       "plan": "plongée (bolsa e moedas ao lado do caderno)",
       "kenBurns": {
-        "scaleFrom": 1.0,
-        "scaleTo": 1.2,
+        "scaleFrom": 0.82,
+        "scaleTo": 0.98,
         "xFrom": -48,
         "xTo": 50,
-        "yFrom": -36,
-        "yTo": 36
+        "yFrom": 160,
+        "yTo": 280
       },
       "direction": "zoom-in + pan (-48->50, -36->36)",
       "candle": null,
@@ -167,8 +167,8 @@
         "scaleTo": 1.03,
         "xFrom": -52,
         "xTo": 52,
-        "yFrom": -34,
-        "yTo": 36
+        "yFrom": 490,
+        "yTo": 270
       },
       "direction": "zoom-out + pan (-52->52, -34->36)",
       "candle": {
@@ -197,8 +197,8 @@
         "scaleTo": 1.2,
         "xFrom": 50,
         "xTo": -50,
-        "yFrom": 36,
-        "yTo": -36
+        "yFrom": 430,
+        "yTo": 710
       },
       "direction": "zoom-in + pan (50->-50, 36->-36)",
       "candle": null,
@@ -224,8 +224,8 @@
         "scaleTo": 1.03,
         "xFrom": -50,
         "xTo": 50,
-        "yFrom": 38,
-        "yTo": -38
+        "yFrom": 553,
+        "yTo": 477
       },
       "direction": "zoom-out + pan (-50->50, 38->-38)",
       "candle": null,
@@ -251,8 +251,8 @@
         "scaleTo": 1.2,
         "xFrom": 52,
         "xTo": -52,
-        "yFrom": -36,
-        "yTo": 36
+        "yFrom": 394,
+        "yTo": 466
       },
       "direction": "zoom-in + pan (52->-52, -36->36)",
       "candle": null,
@@ -278,8 +278,8 @@
         "scaleTo": 1.03,
         "xFrom": 48,
         "xTo": -50,
-        "yFrom": -34,
-        "yTo": 40
+        "yFrom": 455,
+        "yTo": 230
       },
       "direction": "zoom-out + pan (48->-50, -34->40)",
       "candle": null,
@@ -332,8 +332,8 @@
         "scaleTo": 1.03,
         "xFrom": -48,
         "xTo": 50,
-        "yFrom": -36,
-        "yTo": 36
+        "yFrom": 700,
+        "yTo": 455
       },
       "direction": "zoom-out + pan (-48->50, -36->36)",
       "candle": null,
@@ -359,8 +359,8 @@
         "scaleTo": 1.2,
         "xFrom": -52,
         "xTo": 52,
-        "yFrom": -34,
-        "yTo": 36
+        "yFrom": 391,
+        "yTo": 461
       },
       "direction": "zoom-in + pan (-52->52, -34->36)",
       "candle": null,

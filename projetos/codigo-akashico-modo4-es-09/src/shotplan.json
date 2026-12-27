@@ -87,7 +87,11 @@
       },
       "label": "NO ES UNA FÓRMULA",
       "color": "red",
-      "punch": true
+      "punch": true,
+      "reframe": {
+        "yFrom": 610,
+        "yTo": 375
+      }
     },
     {
       "src": "il05-dinero.jpg",
@@ -99,7 +103,13 @@
         "y": 0
       },
       "label": "SIN DINERO FÁCIL",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "scaleFrom": 0.82,
+        "scaleTo": 0.98,
+        "yFrom": 160,
+        "yTo": 280
+      }
     },
     {
       "src": "il06-oracion.jpg",
@@ -114,7 +124,11 @@
         "y": 0
       },
       "label": "ORACIÓN Y SILENCIO",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "yFrom": 490,
+        "yTo": 270
+      }
     },
     {
       "src": "il07-calma.jpg",
@@ -126,7 +140,11 @@
         "y": 0
       },
       "label": "MIRAR CON CALMA",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "yFrom": 430,
+        "yTo": 710
+      }
     },
     {
       "src": "il08-patrones.jpg",
@@ -138,7 +156,10 @@
         "y": 0
       },
       "label": "PATRONES QUE VUELVEN",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "dy": 515
+      }
     },
     {
       "src": "il09-pasos.jpg",
@@ -150,7 +171,10 @@
         "y": 0
       },
       "label": "PASOS NUEVOS",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "dy": 430
+      }
     },
     {
       "src": "il10-control.jpg",
@@ -162,7 +186,11 @@
         "y": 0
       },
       "label": "SIN CONTROLAR",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "yFrom": 455,
+        "yTo": 230
+      }
     },
     {
       "src": "il11-silencio.jpg",
@@ -186,7 +214,11 @@
         "y": 0
       },
       "label": "PREGUNTA HONESTA",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "yFrom": 700,
+        "yTo": 455
+      }
     },
     {
       "src": "il13-anota.jpg",
@@ -198,7 +230,10 @@
         "y": 0
       },
       "label": "ANOTA Y OBSERVA",
-      "color": "white"
+      "color": "white",
+      "reframe": {
+        "dy": 425
+      }
     },
     {
       "src": "il14-claridad.jpg",

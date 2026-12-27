@@ -40,6 +40,16 @@ for k, s in enumerate(plan["shots"]):
     z = rf.get("zoom", 0)
     kb["scaleFrom"] = round(kb["scaleFrom"] + z, 3)
     kb["scaleTo"] = round(kb["scaleTo"] + z, 3)
+    # Reenquadramento opcional: yFrom/yTo absolutos (px) e scaleFrom/scaleTo absolutos,
+    # para manter rosto/cabeça dentro do quadro ao longo de todo o plano sem expor bordas.
+    if "yFrom" in rf:
+        kb["yFrom"] = rf["yFrom"]
+    if "yTo" in rf:
+        kb["yTo"] = rf["yTo"]
+    if "scaleFrom" in rf:
+        kb["scaleFrom"] = rf["scaleFrom"]
+    if "scaleTo" in rf:
+        kb["scaleTo"] = rf["scaleTo"]
     shot = {"id": k + 1, "type": "illustration", "src": s["src"], "startFrame": sf, "endFrame": ef,
             "start": round(sf / FPS, 4), "end": round(ef / FPS, 4), "plan": s.get("plan", ""),
             "kenBurns": kb, "direction": ("zoom-in" if zin else "zoom-out") + f" + pan ({x0}->{x1}, {y0}->{y1})",
