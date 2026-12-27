@@ -150,7 +150,8 @@ $projetosModo4 = @(
   @{ nome = "codigo-akashico-modo4-es-06";   composicao = "Modo4Documentario" },
   @{ nome = "codigo-akashico-modo4-es-07";   composicao = "Modo4Documentario" },
   @{ nome = "codigo-akashico-modo4-es-08";   composicao = "Modo4Documentario" },
-  @{ nome = "codigo-akashico-modo4-es-09";   composicao = "Modo4Documentario" }
+  @{ nome = "codigo-akashico-modo4-es-09";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-10";   composicao = "Modo4Documentario" }
 )
 
 $raiz = Get-Location
@@ -169,9 +170,9 @@ Write-Host "`nLote do Modo 4 finalizado!" -ForegroundColor Green
 ```
 
 - Caminhos: cada projeto fica em `projetos\<nome>`, com o ponto de entrada em `src/index.ts` e a composição definida em `src/Root.tsx`.
-- IDs conferidos em `src/Root.tsx`: `Modo4DocumentarioPT` no teste em português (`projetos\teste-modo4-akashicos-pt`) e `Modo4Documentario` em `projetos\codigo-akashico-modo4-es-01` a `projetos\codigo-akashico-modo4-es-09`.
+- IDs conferidos em `src/Root.tsx`: `Modo4DocumentarioPT` no teste em português (`projetos\teste-modo4-akashicos-pt`) e `Modo4Documentario` em `projetos\codigo-akashico-modo4-es-01` a `projetos\codigo-akashico-modo4-es-10`.
 - O Modo 4 carrega as ilustrações, a narração (`public\narracao.mp3`) e as fontes serifadas (`public\fonts\`) da pasta `public` de cada projeto. Confira se essa pasta está presente antes de renderizar.
-- Quando um novo vídeo do Modo 4 for commitado (por exemplo `codigo-akashico-modo4-es-10`), acrescente uma linha com o nome da pasta e o ID de composição do `src/Root.tsx` dele.
+- Quando um novo vídeo do Modo 4 for commitado, acrescente uma linha com o nome da pasta e o ID de composição do `src/Root.tsx` dele.
 
 ---
 
