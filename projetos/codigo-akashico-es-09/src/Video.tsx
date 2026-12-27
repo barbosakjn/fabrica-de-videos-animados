@@ -59,10 +59,8 @@ export const Video: React.FC = () => {
       ? 0
       : interpolate(poseSpring, [0, 1], [beat.transition === "zoom-in" ? 55 : -20, 0]);
 
-  const poseOpacity =
-    beat.transition === "none"
-      ? 1
-      : interpolate(poseSpring, [0, 0.3], [0.15, 1], { extrapolateRight: "clamp" });
+  // Apresentadora sempre 100% opaca: a entrada da batida anima só escala e posição (spring).
+  const poseOpacity = 1;
 
   // Continuous lively micro-motion (gentle breathing + subtle sway)
   const breatheY = Math.sin(frame * 0.09) * 5;

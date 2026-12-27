@@ -29,3 +29,6 @@ npx remotion render src/index.ts CodigoAkashicoES renders/codigo-akashico-es-09-
 ffmpeg -i renders/codigo-akashico-es-09-raw.mp4 -c copy -movflags +faststart renders/codigo-akashico-es-09-final.mp4
 ```
 Assets (`public/`) reaproveitados de `projetos/codigo-akashico-es-01/` e `projetos/codigo-akashico-es-03/` (não versionados aqui por tamanho).
+
+## Correção visual (26/12/2026)
+- A apresentadora entrava translúcida nas trocas de batida (`poseOpacity` ia de 0,15 a 1). Agora ela fica sempre com `opacity: 1`; a entrada anima só escala e posição com spring. Sem `<Sequence>` sobreposto. O flash dourado fica atrás da apresentadora.
