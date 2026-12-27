@@ -4,6 +4,19 @@ Manual operacional do bot **Fábrica de Vídeos Animados** do Caio Barbosa. Pron
 
 ---
 
+## 0. Padrão Oficial Aprovado (26/12/2026 — Referência `projetos/teste-codigo-akashico-es/`)
+
+Salvo instrução explícita em contrário do Caio no briefing, todo vídeo novo da fábrica segue obrigatoriamente este padrão:
+- **Duração mínima padrão:** **50 segundos** (alvo de **50 a 60 s** por vídeo).
+- **Backgrounds luminosos, claros e vivos:** evitar fundos escuros ou apagados; usar cenários iluminados, vibrantes e com profundidade real.
+- **Imagens robustas geradas com `GenerateImage`:** gerar cenários ilustrados ricos, apresentadora/mascote em **estilo editorial detalhado** (com contorno branco limpo) e **ilustrações ricas para o explainer** — **evitar SVGs simples**.
+- **Transições dinâmicas com Zoom In e Zoom Out:** cortes ágeis e modernos, alternando Zoom In e Zoom Out entre batidas, com ritmo mais animado, micro-movimento contínuo e animações `spring` enérgicas.
+- **Legenda animada palavra por palavra:** blocos curtos (2–3 palavras) com destaque de cor na palavra falada, sempre dentro da **faixa segura 4:5** (`y = 285` a `1635`).
+- **3 modos de vídeo com motion mantidos:** (1) `Motion + Mascote`, (2) `Motion + Explainer`, (3) `Motion + Explainer + Mascote juntos`.
+- **Backup obrigatório no GitHub:** toda criação, roteiro, mapa de batidas JSON, código Remotion/explainer ou atualização deste guia deve ser commitada em `barbosakjn/fabrica-de-videos-animados`.
+
+---
+
 ## 1. Os 3 modos de produção que a fábrica domina
 
 O bot trabalha em **qualquer cenário, tema, idioma e visual**, sempre em um destes 3 modos escolhidos no briefing:
@@ -89,7 +102,7 @@ Para cada batida:
 
 ### Etapa 7 — Renderização em Código (Remotion)
 - Projeto com `remotion`, `@remotion/cli` e `react 18` em pasta local fora de nuvem sincronizada.
-- Composição `1080×1920`, `30 fps`, duração = fim do áudio + ~20 quadros.
+- Composição `1080×1920`, `30 fps`, duração mínima padrão de **50–60 s** (fim do áudio + ~20 quadros), com transições dinâmicas de **Zoom In e Zoom Out** entre batidas.
 - **Regras obrigatórias de layout:**
   - Enquadramento 4:5 seguro: tudo (título, mascote, elemento, legenda) dentro de `y = 285` a `1635`.
   - **Quadro 0 cheio:** 1ª batida já começa com texto + mascote + elemento visíveis (para thumbnail e 1º segundo sem som).
