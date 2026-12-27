@@ -1,0 +1,264 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-imagenes-extranas.jpg",
+      "fromWord": 0,
+      "plan": "médio (imagens estranhas sobre o caderno)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "IMÁGENES EXTRAÑAS",
+      "color": "white"
+    },
+    {
+      "src": "il02-que-significan.jpg",
+      "fromWord": 8,
+      "plan": "close (dúvida)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "¿QUÉ SIGNIFICAN?",
+      "color": "white"
+    },
+    {
+      "src": "il03-no-es-literal.jpg",
+      "fromWord": 15,
+      "plan": "médio (escuta serena)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO ES UNA FRASE LITERAL",
+      "color": "white"
+    },
+    {
+      "src": "il04-imagen-color.jpg",
+      "fromWord": 24,
+      "plan": "médio (luz em cores)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "IMAGEN, COLOR, SENSACIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il05-parece-sin-sentido.jpg",
+      "fromWord": 38,
+      "plan": "médio (símbolo pouco claro)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "PARECE SIN SENTIDO",
+      "color": "red"
+    },
+    {
+      "src": "il07-pide-tiempo.jpg",
+      "fromWord": 51,
+      "plan": "médio (espera paciente)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "ES MÁS SUTIL",
+      "color": "white"
+    },
+    {
+      "src": "il08-descifrar.jpg",
+      "fromWord": 63,
+      "plan": "médio (tenta decifrar)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SI INTENTAS DESCIFRARLO",
+      "color": "red"
+    },
+    {
+      "src": "il09-no-fuerces.jpg",
+      "fromWord": 78,
+      "plan": "médio (deixa a caneta, sem forçar)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "LO QUE DE VERDAD LLEGÓ",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il10-anota.jpg",
+      "fromWord": 88,
+      "plan": "médio (anota no caderno)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "ANOTA EN TU CUADERNO",
+      "color": "white"
+    },
+    {
+      "src": "il11-sin-corregir.jpg",
+      "fromWord": 99,
+      "plan": "médio (escreve sem corrigir)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "SIN CORREGIRLO",
+      "color": "white"
+    },
+    {
+      "src": "il12-oracion.jpg",
+      "fromWord": 107,
+      "plan": "médio (oração em silêncio)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.56
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il13-se-aclara.jpg",
+      "fromWord": 119,
+      "plan": "médio (relê com calma)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "SE ACLARA DESPUÉS",
+      "color": "white"
+    },
+    {
+      "src": "il06-mas-sutil.jpg",
+      "fromWord": 131,
+      "plan": "médio (acolhe, mão no peito)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO ES UN ERROR",
+      "color": "white"
+    },
+    {
+      "src": "il14-no-es-error.jpg",
+      "fromWord": 144,
+      "plan": "médio (luz suave que ainda não sabe nomear)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.6
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "AÚN NO SABES NOMBRAR",
+      "color": "white"
+    },
+    {
+      "src": "il15-paciencia.jpg",
+      "fromWord": 155,
+      "plan": "médio (revisa com paciência)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "REVISAR CON PACIENCIA",
+      "color": "white",
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 78,
+      "note": "virada: 'lo que de verdad llegó. Mejor no fuerces la interpretación.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 88,
+      "toWord": 95,
+      "top": 1372,
+      "height": 246,
+      "title": "ANÓTALO",
+      "body": "Lo que surgió,\ntal como lo viste.",
+      "highlight": "tal como lo viste"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "imágenes",
+    "claridad",
+    "imagen",
+    "color",
+    "sensación",
+    "símbolo",
+    "sutil",
+    "tiempo",
+    "cuaderno",
+    "silencio",
+    "oración",
+    "calma",
+    "sentido",
+    "paciencia",
+    "error"
+  ]
+}

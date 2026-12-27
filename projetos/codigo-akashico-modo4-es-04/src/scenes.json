@@ -1,0 +1,608 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1681,
+  "durationSeconds": 56.0333,
+  "audioSeconds": 56.016,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-imagenes-extranas.jpg",
+      "startFrame": 0,
+      "endFrame": 100,
+      "start": 0.0,
+      "end": 3.3333,
+      "plan": "médio (imagens estranhas sobre o caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-que-significan.jpg",
+      "startFrame": 100,
+      "endFrame": 193,
+      "start": 3.3333,
+      "end": 6.4333,
+      "plan": "close (dúvida)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 8,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-no-es-literal.jpg",
+      "startFrame": 193,
+      "endFrame": 292,
+      "start": 6.4333,
+      "end": 9.7333,
+      "plan": "médio (escuta serena)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 15,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-imagen-color.jpg",
+      "startFrame": 292,
+      "endFrame": 416,
+      "start": 9.7333,
+      "end": 13.8667,
+      "plan": "médio (luz em cores)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 24,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-parece-sin-sentido.jpg",
+      "startFrame": 416,
+      "endFrame": 539,
+      "start": 13.8667,
+      "end": 17.9667,
+      "plan": "médio (símbolo pouco claro)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 38,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il07-pide-tiempo.jpg",
+      "startFrame": 539,
+      "endFrame": 643,
+      "start": 17.9667,
+      "end": 21.4333,
+      "plan": "médio (espera paciente)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 51,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il08-descifrar.jpg",
+      "startFrame": 643,
+      "endFrame": 759,
+      "start": 21.4333,
+      "end": 25.3,
+      "plan": "médio (tenta decifrar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 63,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il09-no-fuerces.jpg",
+      "startFrame": 759,
+      "endFrame": 868,
+      "start": 25.3,
+      "end": 28.9333,
+      "plan": "médio (deixa a caneta, sem forçar)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 78,
+      "punch": true
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il10-anota.jpg",
+      "startFrame": 868,
+      "endFrame": 964,
+      "start": 28.9333,
+      "end": 32.1333,
+      "plan": "médio (anota no caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 88,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il11-sin-corregir.jpg",
+      "startFrame": 964,
+      "endFrame": 1091,
+      "start": 32.1333,
+      "end": 36.3667,
+      "plan": "médio (escreve sem corrigir)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 99,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il12-oracion.jpg",
+      "startFrame": 1091,
+      "endFrame": 1208,
+      "start": 36.3667,
+      "end": 40.2667,
+      "plan": "médio (oração em silêncio)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.56
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 107,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il13-se-aclara.jpg",
+      "startFrame": 1208,
+      "endFrame": 1328,
+      "start": 40.2667,
+      "end": 44.2667,
+      "plan": "médio (relê com calma)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 119,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il06-mas-sutil.jpg",
+      "startFrame": 1328,
+      "endFrame": 1439,
+      "start": 44.2667,
+      "end": 47.9667,
+      "plan": "médio (acolhe, mão no peito)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 131,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-no-es-error.jpg",
+      "startFrame": 1439,
+      "endFrame": 1564,
+      "start": 47.9667,
+      "end": 52.1333,
+      "plan": "médio (luz suave que ainda não sabe nomear)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.6
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 144,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-paciencia.jpg",
+      "startFrame": 1564,
+      "endFrame": 1681,
+      "start": 52.1333,
+      "end": 56.0333,
+      "plan": "médio (revisa com paciência)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 155,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 25.3,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'lo que de verdad llegó. Mejor no fuerces la interpretación.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 28.96,
+      "end": 30.87,
+      "top": 1372,
+      "height": 246,
+      "title": "ANÓTALO",
+      "body": "Lo que surgió,\ntal como lo viste.",
+      "highlight": "tal como lo viste"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 3.3333,
+      "label": "IMÁGENES EXTRAÑAS",
+      "color": "white"
+    },
+    {
+      "start": 3.3333,
+      "end": 6.4333,
+      "label": "¿QUÉ SIGNIFICAN?",
+      "color": "white"
+    },
+    {
+      "start": 6.4333,
+      "end": 9.7333,
+      "label": "NO ES UNA FRASE LITERAL",
+      "color": "white"
+    },
+    {
+      "start": 9.7333,
+      "end": 13.8667,
+      "label": "IMAGEN, COLOR, SENSACIÓN",
+      "color": "white"
+    },
+    {
+      "start": 13.8667,
+      "end": 17.9667,
+      "label": "PARECE SIN SENTIDO",
+      "color": "red"
+    },
+    {
+      "start": 17.9667,
+      "end": 21.4333,
+      "label": "ES MÁS SUTIL",
+      "color": "white"
+    },
+    {
+      "start": 21.4333,
+      "end": 25.3,
+      "label": "SI INTENTAS DESCIFRARLO",
+      "color": "red"
+    },
+    {
+      "start": 25.3,
+      "end": 28.9333,
+      "label": "LO QUE DE VERDAD LLEGÓ",
+      "color": "white"
+    },
+    {
+      "start": 28.9333,
+      "end": 32.1333,
+      "label": "ANOTA EN TU CUADERNO",
+      "color": "white"
+    },
+    {
+      "start": 32.1333,
+      "end": 36.3667,
+      "label": "SIN CORREGIRLO",
+      "color": "white"
+    },
+    {
+      "start": 36.3667,
+      "end": 40.2667,
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white"
+    },
+    {
+      "start": 40.2667,
+      "end": 44.2667,
+      "label": "SE ACLARA DESPUÉS",
+      "color": "white"
+    },
+    {
+      "start": 44.2667,
+      "end": 47.9667,
+      "label": "NO ES UN ERROR",
+      "color": "white"
+    },
+    {
+      "start": 47.9667,
+      "end": 52.1333,
+      "label": "AÚN NO SABES NOMBRAR",
+      "color": "white"
+    },
+    {
+      "start": 52.1333,
+      "end": 56.0333,
+      "label": "REVISAR CON PACIENCIA",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "imágenes",
+    "claridad",
+    "imagen",
+    "color",
+    "sensación",
+    "símbolo",
+    "sutil",
+    "tiempo",
+    "cuaderno",
+    "silencio",
+    "oración",
+    "calma",
+    "sentido",
+    "paciencia",
+    "error"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

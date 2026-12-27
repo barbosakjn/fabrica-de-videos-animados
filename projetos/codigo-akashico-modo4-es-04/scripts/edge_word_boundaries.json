@@ -1,0 +1,827 @@
+[
+ {
+  "text": "Abres",
+  "start": 0.096291,
+  "end": 0.362499
+ },
+ {
+  "text": "tus",
+  "start": 0.374083,
+  "end": 0.524541
+ },
+ {
+  "text": "Registros",
+  "start": 0.536125,
+  "end": 0.999083
+ },
+ {
+  "text": "Akáshicos",
+  "start": 1.010666,
+  "end": 1.624082
+ },
+ {
+  "text": "ves",
+  "start": 1.913416,
+  "end": 2.110166
+ },
+ {
+  "text": "imágenes",
+  "start": 2.12175,
+  "end": 2.561583
+ },
+ {
+  "text": "extrañas",
+  "start": 2.573166,
+  "end": 3.186582
+ },
+ {
+  "text": "y",
+  "start": 3.198166,
+  "end": 3.2444569
+ },
+ {
+  "text": "no",
+  "start": 3.256,
+  "end": 3.360166
+ },
+ {
+  "text": "entiendes",
+  "start": 3.37175,
+  "end": 3.8
+ },
+ {
+  "text": "qué",
+  "start": 3.811583,
+  "end": 3.904166
+ },
+ {
+  "text": "significan",
+  "start": 3.91575,
+  "end": 4.587041
+ },
+ {
+  "text": "No",
+  "start": 5.3935,
+  "end": 5.613416
+ },
+ {
+  "text": "te",
+  "start": 5.625,
+  "end": 5.763875
+ },
+ {
+  "text": "preocupes",
+  "start": 5.775458,
+  "end": 6.458333
+ },
+ {
+  "text": "La",
+  "start": 7.2685,
+  "end": 7.395833
+ },
+ {
+  "text": "claridad",
+  "start": 7.407416,
+  "end": 7.893541
+ },
+ {
+  "text": "casi",
+  "start": 7.905083,
+  "end": 8.205999
+ },
+ {
+  "text": "nunca",
+  "start": 8.217583,
+  "end": 8.530083
+ },
+ {
+  "text": "llega",
+  "start": 8.541666,
+  "end": 8.819457
+ },
+ {
+  "text": "como",
+  "start": 8.831,
+  "end": 9.050916
+ },
+ {
+  "text": "una",
+  "start": 9.0625,
+  "end": 9.305541
+ },
+ {
+  "text": "frase",
+  "start": 9.317125,
+  "end": 9.641208
+ },
+ {
+  "text": "literal",
+  "start": 9.652791,
+  "end": 10.127332
+ },
+ {
+  "text": "A",
+  "start": 10.9375,
+  "end": 11.030083
+ },
+ {
+  "text": "veces",
+  "start": 11.041666,
+  "end": 11.354166
+ },
+ {
+  "text": "aparece",
+  "start": 11.36575,
+  "end": 11.782416
+ },
+ {
+  "text": "como",
+  "start": 11.794,
+  "end": 12.013916
+ },
+ {
+  "text": "una",
+  "start": 12.025458,
+  "end": 12.210624
+ },
+ {
+  "text": "imagen",
+  "start": 12.222208,
+  "end": 12.627291
+ },
+ {
+  "text": "un",
+  "start": 12.916666,
+  "end": 12.997666
+ },
+ {
+  "text": "color",
+  "start": 13.00925,
+  "end": 13.287041
+ },
+ {
+  "text": "una",
+  "start": 13.564833,
+  "end": 13.680583
+ },
+ {
+  "text": "sensación",
+  "start": 13.692125,
+  "end": 14.224541
+ },
+ {
+  "text": "o",
+  "start": 14.236125,
+  "end": 14.2824159
+ },
+ {
+  "text": "un",
+  "start": 14.294,
+  "end": 14.479166
+ },
+ {
+  "text": "símbolo",
+  "start": 14.49075,
+  "end": 14.872708
+ },
+ {
+  "text": "que",
+  "start": 14.88425,
+  "end": 14.988416
+ },
+ {
+  "text": "parece",
+  "start": 15.0,
+  "end": 15.3935
+ },
+ {
+  "text": "no",
+  "start": 15.405083,
+  "end": 15.555541
+ },
+ {
+  "text": "tener",
+  "start": 15.567125,
+  "end": 15.856458
+ },
+ {
+  "text": "sentido",
+  "start": 15.868041,
+  "end": 16.377291
+ },
+ {
+  "text": "Eso",
+  "start": 17.1875,
+  "end": 17.442125
+ },
+ {
+  "text": "no",
+  "start": 17.453708,
+  "end": 17.581041
+ },
+ {
+  "text": "quiere",
+  "start": 17.592583,
+  "end": 17.777749
+ },
+ {
+  "text": "decir",
+  "start": 17.789333,
+  "end": 18.124999
+ },
+ {
+  "text": "que",
+  "start": 18.136583,
+  "end": 18.240749
+ },
+ {
+  "text": "lo",
+  "start": 18.252333,
+  "end": 18.310208
+ },
+ {
+  "text": "estés",
+  "start": 18.32175,
+  "end": 18.587958
+ },
+ {
+  "text": "haciendo",
+  "start": 18.599541,
+  "end": 18.946749
+ },
+ {
+  "text": "mal",
+  "start": 18.958333,
+  "end": 19.212958
+ },
+ {
+  "text": "Quiere",
+  "start": 20.023166,
+  "end": 20.196791
+ },
+ {
+  "text": "decir",
+  "start": 20.208333,
+  "end": 20.543999
+ },
+ {
+  "text": "que",
+  "start": 20.555541,
+  "end": 20.648124
+ },
+ {
+  "text": "lo",
+  "start": 20.659708,
+  "end": 20.752291
+ },
+ {
+  "text": "que",
+  "start": 20.763875,
+  "end": 20.868041
+ },
+ {
+  "text": "recibes",
+  "start": 20.879625,
+  "end": 21.342583
+ },
+ {
+  "text": "es",
+  "start": 21.354166,
+  "end": 21.469916
+ },
+ {
+  "text": "más",
+  "start": 21.4815,
+  "end": 21.631958
+ },
+ {
+  "text": "sutil",
+  "start": 21.6435,
+  "end": 21.956
+ },
+ {
+  "text": "y",
+  "start": 22.245375,
+  "end": 22.2916659
+ },
+ {
+  "text": "pide",
+  "start": 22.30325,
+  "end": 22.638916
+ },
+ {
+  "text": "tiempo",
+  "start": 22.650458,
+  "end": 23.043958
+ },
+ {
+  "text": "Si",
+  "start": 23.854166,
+  "end": 23.981499
+ },
+ {
+  "text": "intentas",
+  "start": 23.993041,
+  "end": 24.340249
+ },
+ {
+  "text": "descifrarlo",
+  "start": 24.351833,
+  "end": 24.895833
+ },
+ {
+  "text": "en",
+  "start": 24.907416,
+  "end": 24.965291
+ },
+ {
+  "text": "el",
+  "start": 24.976833,
+  "end": 25.080999
+ },
+ {
+  "text": "momento",
+  "start": 25.092583,
+  "end": 25.532416
+ },
+ {
+  "text": "la",
+  "start": 25.844916,
+  "end": 25.925916
+ },
+ {
+  "text": "mente",
+  "start": 25.9375,
+  "end": 26.203708
+ },
+ {
+  "text": "se",
+  "start": 26.215291,
+  "end": 26.342624
+ },
+ {
+  "text": "pone",
+  "start": 26.354166,
+  "end": 26.597207
+ },
+ {
+  "text": "a",
+  "start": 26.608791,
+  "end": 26.643499
+ },
+ {
+  "text": "inventar",
+  "start": 26.655083,
+  "end": 27.060166
+ },
+ {
+  "text": "y",
+  "start": 27.07175,
+  "end": 27.106458
+ },
+ {
+  "text": "se",
+  "start": 27.118041,
+  "end": 27.245374
+ },
+ {
+  "text": "pierde",
+  "start": 27.256958,
+  "end": 27.581041
+ },
+ {
+  "text": "lo",
+  "start": 27.592583,
+  "end": 27.685166
+ },
+ {
+  "text": "que",
+  "start": 27.69675,
+  "end": 27.800916
+ },
+ {
+  "text": "de",
+  "start": 27.8125,
+  "end": 27.905083
+ },
+ {
+  "text": "verdad",
+  "start": 27.916666,
+  "end": 28.252332
+ },
+ {
+  "text": "llegó",
+  "start": 28.263875,
+  "end": 28.576375
+ },
+ {
+  "text": "Mejor",
+  "start": 29.386583,
+  "end": 29.756958
+ },
+ {
+  "text": "no",
+  "start": 29.7685,
+  "end": 29.895833
+ },
+ {
+  "text": "fuerces",
+  "start": 29.907416,
+  "end": 30.347249
+ },
+ {
+  "text": "la",
+  "start": 30.358791,
+  "end": 30.439791
+ },
+ {
+  "text": "interpretación",
+  "start": 30.451375,
+  "end": 31.25
+ },
+ {
+  "text": "Anota",
+  "start": 32.048625,
+  "end": 32.384291
+ },
+ {
+  "text": "en",
+  "start": 32.395833,
+  "end": 32.465291
+ },
+ {
+  "text": "tu",
+  "start": 32.476833,
+  "end": 32.569416
+ },
+ {
+  "text": "cuaderno",
+  "start": 32.581,
+  "end": 33.020833
+ },
+ {
+  "text": "lo",
+  "start": 33.032416,
+  "end": 33.136582
+ },
+ {
+  "text": "que",
+  "start": 33.148166,
+  "end": 33.240749
+ },
+ {
+  "text": "surgió",
+  "start": 33.252333,
+  "end": 33.645833
+ },
+ {
+  "text": "tal",
+  "start": 33.912041,
+  "end": 34.097207
+ },
+ {
+  "text": "como",
+  "start": 34.108791,
+  "end": 34.317124
+ },
+ {
+  "text": "lo",
+  "start": 34.328708,
+  "end": 34.432874
+ },
+ {
+  "text": "viste",
+  "start": 34.444458,
+  "end": 34.826416
+ },
+ {
+  "text": "Sin",
+  "start": 35.625,
+  "end": 35.833333
+ },
+ {
+  "text": "corregirlo",
+  "start": 35.844916,
+  "end": 36.481499
+ },
+ {
+  "text": "sin",
+  "start": 36.75925,
+  "end": 36.921291
+ },
+ {
+  "text": "buscarle",
+  "start": 36.932875,
+  "end": 37.407416
+ },
+ {
+  "text": "un",
+  "start": 37.419,
+  "end": 37.546333
+ },
+ {
+  "text": "significado",
+  "start": 37.557875,
+  "end": 38.206041
+ },
+ {
+  "text": "inmediato",
+  "start": 38.217583,
+  "end": 38.761583
+ },
+ {
+  "text": "Luego",
+  "start": 39.560166,
+  "end": 39.942124
+ },
+ {
+  "text": "en",
+  "start": 40.185166,
+  "end": 40.335624
+ },
+ {
+  "text": "silencio",
+  "start": 40.347208,
+  "end": 40.856458
+ },
+ {
+  "text": "y",
+  "start": 40.868041,
+  "end": 40.960624
+ },
+ {
+  "text": "en",
+  "start": 40.972208,
+  "end": 41.064791
+ },
+ {
+  "text": "oración",
+  "start": 41.076375,
+  "end": 41.469875
+ },
+ {
+  "text": "vuelve",
+  "start": 41.782416,
+  "end": 42.060207
+ },
+ {
+  "text": "a",
+  "start": 42.07175,
+  "end": 42.1180409
+ },
+ {
+  "text": "leerlo",
+  "start": 42.129625,
+  "end": 42.534708
+ },
+ {
+  "text": "con",
+  "start": 42.546291,
+  "end": 42.708332
+ },
+ {
+  "text": "calma",
+  "start": 42.719916,
+  "end": 43.090291
+ },
+ {
+  "text": "Muchas",
+  "start": 43.900458,
+  "end": 44.212958
+ },
+ {
+  "text": "veces",
+  "start": 44.224541,
+  "end": 44.502332
+ },
+ {
+  "text": "el",
+  "start": 44.513875,
+  "end": 44.606458
+ },
+ {
+  "text": "sentido",
+  "start": 44.618041,
+  "end": 45.011541
+ },
+ {
+  "text": "se",
+  "start": 45.023166,
+  "end": 45.127332
+ },
+ {
+  "text": "aclara",
+  "start": 45.138875,
+  "end": 45.439791
+ },
+ {
+  "text": "después",
+  "start": 45.451375,
+  "end": 45.925916
+ },
+ {
+  "text": "cuando",
+  "start": 46.238416,
+  "end": 46.469916
+ },
+ {
+  "text": "ya",
+  "start": 46.4815,
+  "end": 46.620375
+ },
+ {
+  "text": "no",
+  "start": 46.631958,
+  "end": 46.701416
+ },
+ {
+  "text": "estás",
+  "start": 46.712958,
+  "end": 46.967583
+ },
+ {
+  "text": "tratando",
+  "start": 46.979166,
+  "end": 47.384249
+ },
+ {
+  "text": "de",
+  "start": 47.395833,
+  "end": 47.488416
+ },
+ {
+  "text": "controlarlo",
+  "start": 47.5,
+  "end": 48.090291
+ },
+ {
+  "text": "Una",
+  "start": 48.900458,
+  "end": 49.039333
+ },
+ {
+  "text": "imagen",
+  "start": 49.050916,
+  "end": 49.398124
+ },
+ {
+  "text": "extraña",
+  "start": 49.409708,
+  "end": 49.918958
+ },
+ {
+  "text": "no",
+  "start": 49.930541,
+  "end": 50.150457
+ },
+ {
+  "text": "es",
+  "start": 50.162041,
+  "end": 50.312499
+ },
+ {
+  "text": "un",
+  "start": 50.324083,
+  "end": 50.428249
+ },
+ {
+  "text": "error",
+  "start": 50.439833,
+  "end": 50.810208
+ },
+ {
+  "text": "Puede",
+  "start": 51.620375,
+  "end": 51.805541
+ },
+ {
+  "text": "ser",
+  "start": 51.817125,
+  "end": 51.979166
+ },
+ {
+  "text": "una",
+  "start": 51.99075,
+  "end": 52.152791
+ },
+ {
+  "text": "forma",
+  "start": 52.164333,
+  "end": 52.430541
+ },
+ {
+  "text": "suave",
+  "start": 52.442125,
+  "end": 52.766208
+ },
+ {
+  "text": "de",
+  "start": 52.777791,
+  "end": 52.858791
+ },
+ {
+  "text": "mostrarte",
+  "start": 52.870375,
+  "end": 53.425916
+ },
+ {
+  "text": "algo",
+  "start": 53.4375,
+  "end": 53.738416
+ },
+ {
+  "text": "que",
+  "start": 53.75,
+  "end": 53.888875
+ },
+ {
+  "text": "todavía",
+  "start": 53.900458,
+  "end": 54.351833
+ },
+ {
+  "text": "no",
+  "start": 54.363416,
+  "end": 54.525457
+ },
+ {
+  "text": "sabes",
+  "start": 54.537041,
+  "end": 54.861124
+ },
+ {
+  "text": "nombrar",
+  "start": 54.872666,
+  "end": 55.277749
+ },
+ {
+  "text": "Y",
+  "start": 56.087958,
+  "end": 56.203708
+ },
+ {
+  "text": "quizá",
+  "start": 56.215291,
+  "end": 56.574082
+ },
+ {
+  "text": "al",
+  "start": 56.817125,
+  "end": 56.956
+ },
+ {
+  "text": "revisarlo",
+  "start": 56.967583,
+  "end": 57.430541
+ },
+ {
+  "text": "con",
+  "start": 57.442125,
+  "end": 57.569458
+ },
+ {
+  "text": "paciencia",
+  "start": 57.581,
+  "end": 58.078666
+ },
+ {
+  "text": "descubras",
+  "start": 58.402791,
+  "end": 58.877332
+ },
+ {
+  "text": "que",
+  "start": 58.888875,
+  "end": 58.969875
+ },
+ {
+  "text": "entendiste",
+  "start": 58.981458,
+  "end": 59.525458
+ },
+ {
+  "text": "más",
+  "start": 59.537041,
+  "end": 59.826374
+ },
+ {
+  "text": "de",
+  "start": 59.837958,
+  "end": 59.907416
+ },
+ {
+  "text": "lo",
+  "start": 59.918958,
+  "end": 60.011541
+ },
+ {
+  "text": "que",
+  "start": 60.023125,
+  "end": 60.138875
+ },
+ {
+  "text": "creías",
+  "start": 60.150458,
+  "end": 60.752291
+ }
+]
