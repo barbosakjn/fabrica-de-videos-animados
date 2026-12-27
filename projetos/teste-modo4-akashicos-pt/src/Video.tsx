@@ -1,375 +1,389 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CINZEL, CORMORANT, GARAMOND } from "./fonts";
 import scenesData from "./scenes.json";
 import tsData from "./timestamps.json";
 
 type KB = { scaleFrom: number; scaleTo: number; xFrom: number; xTo: number; yFrom: number; yTo: number };
+type Pt = { x: number; y: number } | null;
 type Shot = {
   id: number;
-  type: string;
-  src?: string;
-  start: number;
-  end: number;
-  kenBurns?: KB;
+  src: string;
+  startFrame: number;
+  endFrame: number;
+  kenBurns: KB;
+  candle: Pt;
+  rays: Pt;
+  punch?: boolean;
 };
 type Label = { start: number; end: number; label: string | null; color?: string };
 type Word = { index: number; word: string; start: number; end: number };
 
-const SHOTS = scenesData.shots as Shot[];
+const SHOTS = scenesData.shots as unknown as Shot[];
 const LABELS = scenesData.captionLabels as Label[];
 const WORDS = (tsData as { words: Word[] }).words;
-const DISSOLVE = 0.5;
+const OVERSCAN = 1.5;
+const W = 1080;
+const H = 1920;
+
+const PARCHMENT = { start: 10.95, end: 13.35, top: 1372, height: 246 };
+const SHAKE_AT = 8.62;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const ease = (v: number) => {
   const x = clamp01(v);
   return x * x * (3 - 2 * x);
 };
+const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
 
-const KenBurns: React.FC<{ shot: Shot; t: number }> = ({ shot, t }) => {
-  const kb = shot.kenBurns!;
-  // movimento contínuo: progride do início do plano até o fim da dissolvência de saída
-  const p = clamp01((t - shot.start) / Math.max(0.1, shot.end + DISSOLVE - shot.start));
-  const scale = kb.scaleFrom + (kb.scaleTo - kb.scaleFrom) * p;
-  const x = kb.xFrom + (kb.xTo - kb.xFrom) * p;
-  const y = kb.yFrom + (kb.yTo - kb.yFrom) * p;
+const noise1 = (x: number, seed = 0) => {
+  const i = Math.floor(x);
+  const f = x - i;
+  const h = (n: number) => {
+    const s = Math.sin(n * 127.1 + seed * 311.7) * 43758.5453;
+    return s - Math.floor(s);
+  };
+  const u = f * f * (3 - 2 * f);
+  return lerp(h(i), h(i + 1), u);
+};
+
+type Cam = { scale: number; x: number; y: number; punch: number };
+
+const cameraFor = (shot: Shot, frame: number): Cam => {
+  const len = Math.max(1, shot.endFrame - shot.startFrame);
+  const local = frame - shot.startFrame;
+  const p = clamp01(local / len);
+  const kb = shot.kenBurns;
+  const punch = shot.punch && local < 3 ? 1 + 0.04 * (1 - local / 3) : 1;
+  return {
+    scale: lerp(kb.scaleFrom, kb.scaleTo, p),
+    x: lerp(kb.xFrom, kb.xTo, p),
+    y: lerp(kb.yFrom, kb.yTo, p),
+    punch,
+  };
+};
+
+const mapPoint = (pt: { x: number; y: number }, cam: Cam, shakeX: number, shakeY: number) => {
+  const s = cam.scale * cam.punch;
+  const ix = (pt.x - 0.5) * W * OVERSCAN;
+  const iy = (pt.y - 0.5) * H * OVERSCAN;
+  return {
+    x: W / 2 + ix * s + cam.x + shakeX,
+    y: H / 2 + iy * s + cam.y + shakeY,
+  };
+};
+
+const Illustration: React.FC<{ shot: Shot; cam: Cam; shakeX: number; shakeY: number }> = ({ shot, cam, shakeX, shakeY }) => {
+  const s = cam.scale * cam.punch;
   return (
-    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#1a120a" }}>
+    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#2a1c0c" }}>
       <Img
-        src={staticFile(shot.src!)}
+        src={staticFile(shot.src)}
         style={{
-          width: "100%",
-          height: "100%",
+          position: "absolute",
+          left: `${((1 - OVERSCAN) / 2) * 100}%`,
+          top: `${((1 - OVERSCAN) / 2) * 100}%`,
+          width: `${OVERSCAN * 100}%`,
+          height: `${OVERSCAN * 100}%`,
           objectFit: "cover",
-          transform: `scale(${scale}) translate(${x}px, ${y}px)`,
-        }}
-      />
-      {/* vinheta suave para leitura da legenda, sem escurecer o quadro inteiro */}
-      <AbsoluteFill
-        style={{
-          background:
-            "radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 55%, rgba(20,12,4,0.28) 100%), linear-gradient(to bottom, rgba(0,0,0,0.18) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 50%, rgba(10,6,2,0.42) 72%, rgba(10,6,2,0.30) 100%)",
+          transform: `translate(${cam.x + shakeX}px, ${cam.y + shakeY}px) scale(${s})`,
+          transformOrigin: "center center",
         }}
       />
     </AbsoluteFill>
   );
 };
 
-const ParchmentBase: React.FC<{ children: React.ReactNode; t: number; start: number }> = ({ children, t, start }) => {
-  const p = clamp01((t - start) / 4.2);
-  const scale = 1.0 + 0.025 * p;
+const CandleFlicker: React.FC<{ shot: Shot; cam: Cam; frame: number; shakeX: number; shakeY: number }> = ({
+  shot,
+  cam,
+  frame,
+  shakeX,
+  shakeY,
+}) => {
+  if (!shot.candle) return null;
+  const t = frame / 30;
+  const fl =
+    0.5 +
+    0.2 * Math.sin(t * 2 * Math.PI * 2.3 + shot.id) +
+    0.13 * Math.sin(t * 2 * Math.PI * 5.7 + 1.3 * shot.id) +
+    0.09 * Math.sin(t * 2 * Math.PI * 11.1 + 0.7) +
+    0.16 * (noise1(t * 9, shot.id) - 0.5) * 2;
+  const f = clamp01(fl);
+  const p = mapPoint(shot.candle, cam, shakeX, shakeY);
+  const r = 330 + 90 * f;
+  const sway = Math.sin(t * 2 * Math.PI * 3.1 + shot.id) * 6;
   return (
-    <AbsoluteFill
-      style={{
-        background:
-          "radial-gradient(ellipse at 50% 40%, #f3e6c4 0%, #ead9ae 55%, #dcc794 100%)",
-        transform: `scale(${scale})`,
-      }}
-    >
-      <AbsoluteFill
+    <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "screen" }}>
+      <div
         style={{
-          background:
-            "repeating-linear-gradient(0deg, rgba(120,90,40,0.025) 0px, rgba(120,90,40,0.025) 1px, rgba(0,0,0,0) 1px, rgba(0,0,0,0) 4px)",
+          position: "absolute",
+          left: p.x - r + sway,
+          top: p.y - r * 1.05,
+          width: r * 2,
+          height: r * 2.1,
+          borderRadius: "50%",
+          background: `radial-gradient(circle, rgba(255,196,96,${0.3 + 0.32 * f}) 0%, rgba(255,160,60,${0.16 + 0.2 * f}) 32%, rgba(255,130,40,0) 70%)`,
         }}
       />
       <div
         style={{
           position: "absolute",
-          left: 54,
-          right: 54,
-          top: 300,
-          bottom: 300,
-          border: "3px solid rgba(168,132,62,0.85)",
-          boxShadow: "inset 0 0 0 10px rgba(243,230,196,0.0), inset 0 0 0 13px rgba(168,132,62,0.45)",
+          left: p.x - 70 + sway,
+          top: p.y - 110,
+          width: 140,
+          height: 190,
+          borderRadius: "50%",
+          background: `radial-gradient(ellipse, rgba(255,240,190,${0.35 + 0.4 * f}) 0%, rgba(255,190,80,${0.2 + 0.25 * f}) 45%, rgba(255,150,40,0) 75%)`,
+          transform: `scale(${0.9 + 0.2 * f}, ${0.92 + 0.26 * f})`,
         }}
       />
-      {[
-        { left: 40, top: 286 },
-        { right: 40, top: 286 },
-        { left: 40, bottom: 286 },
-        { right: 40, bottom: 286 },
-      ].map((pos, i) => (
-        <div
-          key={i}
-          style={{
-            position: "absolute",
-            ...pos,
-            width: 28,
-            height: 28,
-            transform: "rotate(45deg)",
-            background: "#b8923f",
-            border: "3px solid #e9d7a6",
-          }}
-        />
-      ))}
-      {children}
     </AbsoluteFill>
   );
 };
 
-const reveal = (t: number, at: number, dur = 0.45) => ease((t - at) / dur);
-
-const DefinitionCard: React.FC<{ t: number; start: number }> = ({ t, start }) => {
-  const h = reveal(t, start + 0.15);
-  const w = reveal(t, start + 0.45, 0.6);
-  const d = reveal(t, start + 0.95, 0.6);
-  const line = reveal(t, start + 0.7, 0.6);
+const GodRays: React.FC<{ shot: Shot; cam: Cam; frame: number; shakeX: number; shakeY: number }> = ({
+  shot,
+  cam,
+  frame,
+  shakeX,
+  shakeY,
+}) => {
+  if (!shot.rays) return null;
+  const local = frame - shot.startFrame;
+  const len = shot.endFrame - shot.startFrame;
+  const prog = local / len;
+  const t = frame / 30;
+  const origin = mapPoint(shot.rays, cam, shakeX, shakeY);
+  const beams = [
+    { off: -120, w: 150, a: 0.2, ph: 0 },
+    { off: 90, w: 90, a: 0.26, ph: 1.7 },
+    { off: 260, w: 210, a: 0.16, ph: 3.1 },
+    { off: 470, w: 70, a: 0.24, ph: 4.4 },
+    { off: 620, w: 160, a: 0.14, ph: 2.2 },
+  ];
+  const slide = prog * 260 - 130;
   return (
-    <ParchmentBase t={t} start={start}>
-      <div style={{ position: "absolute", left: 110, right: 110, top: 400, textAlign: "center" }}>
-        <div
-          style={{
-            fontFamily: CINZEL,
-            fontWeight: 700,
-            fontSize: 40,
-            letterSpacing: 10,
-            color: "#9e1f1a",
-            opacity: h,
-            transform: `translateY(${(1 - h) * 14}px)`,
-          }}
-        >
-          SUBSTANTIVO · O LIMIAR DA ESCUTA
-        </div>
-        <div
-          style={{
-            marginTop: 46,
-            fontFamily: CINZEL,
-            fontWeight: 700,
-            fontSize: 168,
-            letterSpacing: 6,
-            color: "#2a1d10",
-            opacity: w,
-            transform: `translateY(${(1 - w) * 18}px)`,
-          }}
-        >
-          SILÊNCIO
-        </div>
-        <div
-          style={{
-            margin: "34px auto 0",
-            width: `${line * 420}px`,
-            height: 3,
-            background: "linear-gradient(90deg, rgba(168,132,62,0), #a8843e, rgba(168,132,62,0))",
-          }}
-        />
-        <div
-          style={{
-            marginTop: 44,
-            fontFamily: CORMORANT,
-            fontStyle: "italic",
-            fontWeight: 600,
-            fontSize: 76,
-            lineHeight: 1.22,
-            color: "#3b2a18",
-            opacity: d,
-            transform: `translateY(${(1 - d) * 16}px)`,
-          }}
-        >
-          O limiar onde cessa o ruído da mente
-          <br />e começa a <span style={{ color: "#9e1f1a", fontWeight: 700 }}>escuta interior</span>.
-        </div>
-      </div>
-    </ParchmentBase>
-  );
-};
-
-const CompareCard: React.FC<{ t: number; start: number }> = ({ t, start }) => {
-  const h = reveal(t, start + 0.1);
-  const l = reveal(t, start + 0.45, 0.55);
-  const r = reveal(t, start + 1.05, 0.55);
-  const xl = reveal(t, start + 0.8, 0.35);
-  const ck = reveal(t, start + 1.45, 0.35);
-  const col = (opacity: number): React.CSSProperties => ({
-    width: 400,
-    textAlign: "center",
-    opacity,
-    transform: `translateY(${(1 - opacity) * 20}px)`,
-  });
-  return (
-    <ParchmentBase t={t} start={start}>
-      <div style={{ position: "absolute", left: 100, right: 100, top: 380, textAlign: "center" }}>
-        <div
-          style={{
-            fontFamily: CINZEL,
-            fontWeight: 700,
-            fontSize: 50,
-            letterSpacing: 8,
-            color: "#9e1f1a",
-            opacity: h,
-          }}
-        >
-          O QUE DESTRAVA A ESCUTA
-        </div>
-        <div style={{ display: "flex", justifyContent: "center", gap: 40, marginTop: 90 }}>
-          <div style={col(l)}>
-            <div
-              style={{
-                margin: "0 auto",
-                width: 250,
-                height: 250,
-                borderRadius: "50%",
-                border: "8px solid #a8843e",
-                background: "radial-gradient(circle at 40% 35%, #8d8a86, #4d4a48)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                boxShadow: "0 10px 24px rgba(60,40,10,0.25)",
-              }}
-            >
-              <span style={{ fontFamily: CINZEL, fontSize: 130, color: "#f4ead2", opacity: xl, lineHeight: 1 }}>✗</span>
-            </div>
-            <div style={{ marginTop: 36, fontFamily: CINZEL, fontWeight: 700, fontSize: 58, color: "#4d4a48", lineHeight: 1.15 }}>
-              FORÇAR
-              <br />
-              IMAGENS
-            </div>
-          </div>
-          <div style={{ ...col(Math.min(l, r)), width: 60, display: "flex", alignItems: "flex-start", justifyContent: "center", paddingTop: 95 }}>
-            <div
-              style={{
-                width: 64,
-                height: 64,
-                borderRadius: "50%",
-                background: "#9e1f1a",
-                color: "#f4ead2",
-                fontFamily: CINZEL,
-                fontWeight: 700,
-                fontSize: 26,
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-              }}
-            >
-              VS
-            </div>
-          </div>
-          <div style={col(r)}>
-            <div
-              style={{
-                margin: "0 auto",
-                width: 250,
-                height: 250,
-                borderRadius: "50%",
-                border: "8px solid #a8843e",
-                background: "radial-gradient(circle at 40% 35%, #d9b25a, #9c7426)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                boxShadow: "0 10px 24px rgba(60,40,10,0.25)",
-              }}
-            >
-              <span style={{ fontFamily: CINZEL, fontSize: 140, color: "#fff8e6", opacity: ck, lineHeight: 1 }}>✓</span>
-            </div>
-            <div style={{ marginTop: 36, fontFamily: CINZEL, fontWeight: 700, fontSize: 50, color: "#7a1a16", lineHeight: 1.18 }}>
-              CALMA, ORAÇÃO
-              <br />E ATENÇÃO
-              <br />
-              INTERIOR
-            </div>
-          </div>
-        </div>
-      </div>
-    </ParchmentBase>
-  );
-};
-
-const BlackTurnCard: React.FC<{ t: number; start: number }> = ({ t, start }) => {
-  const a = reveal(t, start + 0.25, 0.5);
-  const b = reveal(t, start + 0.7, 0.5);
-  const line = reveal(t, start + 0.55, 0.6);
-  return (
-    <AbsoluteFill style={{ backgroundColor: "#050404" }}>
-      <AbsoluteFill
+    <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "screen", overflow: "hidden" }}>
+      <div
         style={{
-          background: "radial-gradient(ellipse at 50% 48%, rgba(120,30,20,0.16) 0%, rgba(0,0,0,0) 60%)",
+          position: "absolute",
+          left: origin.x - 900 + slide,
+          top: origin.y - 300,
+          width: 1800,
+          height: 2600,
+          transform: "rotate(24deg)",
+          transformOrigin: "50% 0%",
         }}
-      />
-      <div style={{ position: "absolute", left: 80, right: 80, top: 760, textAlign: "center" }}>
-        <div
-          style={{
-            fontFamily: CINZEL,
-            fontWeight: 600,
-            fontSize: 92,
-            letterSpacing: 10,
-            color: "#f1e6cf",
-            opacity: a,
-            transform: `translateY(${(1 - a) * 14}px)`,
-          }}
-        >
-          O SILÊNCIO
-        </div>
-        <div
-          style={{
-            margin: "30px auto",
-            width: `${line * 360}px`,
-            height: 2,
-            background: "linear-gradient(90deg, rgba(190,150,70,0), #c8a24e, rgba(190,150,70,0))",
-          }}
-        />
-        <div
-          style={{
-            fontFamily: CINZEL,
-            fontWeight: 700,
-            fontSize: 70,
-            letterSpacing: 4,
-            whiteSpace: "nowrap",
-            color: "#d8231d",
-            opacity: b,
-            transform: `translateY(${(1 - b) * 14}px)`,
-            textShadow: "0 0 26px rgba(216,35,29,0.35)",
-          }}
-        >
-          NÃO É UM FRACASSO
-        </div>
+      >
+        {beams.map((b, i) => {
+          const breathe = 0.7 + 0.3 * Math.sin(t * 1.3 + b.ph);
+          const drift = Math.sin(t * 0.9 + b.ph) * 30;
+          return (
+            <div
+              key={i}
+              style={{
+                position: "absolute",
+                left: 900 + b.off + drift,
+                top: 0,
+                width: b.w,
+                height: 2600,
+                background: `linear-gradient(90deg, rgba(255,226,150,0) 0%, rgba(255,226,150,${b.a * breathe}) 50%, rgba(255,226,150,0) 100%)`,
+                filter: "blur(6px)",
+                maskImage: "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.75) 45%, rgba(0,0,0,0) 100%)",
+                WebkitMaskImage: "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.75) 45%, rgba(0,0,0,0) 100%)",
+              }}
+            />
+          );
+        })}
       </div>
     </AbsoluteFill>
   );
 };
 
-const ShotLayer: React.FC<{ shot: Shot; t: number }> = ({ shot, t }) => {
-  if (shot.type === "illustration") return <KenBurns shot={shot} t={t} />;
-  if (shot.type === "black-turn-card") return <BlackTurnCard t={t} start={shot.start} />;
-  if (shot.type === "parchment-definition") return <DefinitionCard t={t} start={shot.start} />;
-  if (shot.type === "parchment-comparative") return <CompareCard t={t} start={shot.start} />;
-  return null;
+const rnd = (i: number, n: number) => {
+  const s = Math.sin(i * 127.1 + n * 311.7) * 43758.5453;
+  return s - Math.floor(s);
 };
 
-const Captions: React.FC<{ t: number; shot: Shot }> = ({ t, shot }) => {
-  let label = LABELS.find((l) => t >= l.start && t < l.end) ?? LABELS[LABELS.length - 1];
-  if (!label.label) {
-    const li = LABELS.indexOf(label);
-    if (li > 0 && t < label.start + 0.35) label = LABELS[li - 1];
-  }
+const PARTICLES = Array.from({ length: 58 }, (_, i) => {
+  const depth = i % 3;
+  return {
+    x: rnd(i, 1) * W,
+    y: rnd(i, 2) * (H + 200),
+    depth,
+    size: depth === 0 ? 2.4 + rnd(i, 3) * 1.6 : depth === 1 ? 4 + rnd(i, 3) * 1.8 : 5.5 + rnd(i, 3) * 2,
+    speed: (depth === 0 ? 22 : depth === 1 ? 36 : 52) + rnd(i, 4) * 14,
+    drift: 14 + rnd(i, 5) * 26,
+    freq: 0.35 + rnd(i, 6) * 0.6,
+    phase: rnd(i, 7) * Math.PI * 2,
+    opacity: depth === 0 ? 0.6 + rnd(i, 8) * 0.25 : depth === 1 ? 0.75 + rnd(i, 8) * 0.2 : 0.82 + rnd(i, 8) * 0.18,
+    twinkle: 0.8 + rnd(i, 9) * 1.6,
+  };
+});
+
+const Particles: React.FC<{ frame: number }> = ({ frame }) => {
+  const t = frame / 30;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "screen" }}>
+      {PARTICLES.map((p, i) => {
+        const span = H + 200;
+        let y = p.y - p.speed * t;
+        y = ((y % span) + span) % span - 100;
+        const x = p.x + Math.sin(t * p.freq * Math.PI * 2 + p.phase) * p.drift + t * (p.depth - 1) * 4;
+        const tw = 0.65 + 0.35 * Math.sin(t * p.twinkle * Math.PI * 2 + p.phase);
+        const blur = p.depth === 2 ? 1.2 : p.depth === 0 ? 0.4 : 0.6;
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              left: x - p.size / 2,
+              top: y - p.size / 2,
+              width: p.size,
+              height: p.size,
+              borderRadius: "50%",
+              background: "rgba(255, 232, 170, 1)",
+              opacity: p.opacity * tw,
+              filter: `blur(${blur}px)`,
+              boxShadow: `0 0 ${p.size * 2.2}px ${p.size * 0.9}px rgba(255, 214, 120, ${0.55 * tw}), 0 0 ${p.size * 5}px ${p.size * 1.6}px rgba(255, 190, 80, ${0.22 * tw})`,
+            }}
+          />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+const Vignette: React.FC = () => (
+  <AbsoluteFill
+    style={{
+      pointerEvents: "none",
+      background:
+        "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 52%, rgba(18,10,3,0.34) 82%, rgba(10,6,2,0.58) 100%), linear-gradient(to bottom, rgba(0,0,0,0.16) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 52%, rgba(10,6,2,0.30) 66%, rgba(10,6,2,0.22) 100%)",
+    }}
+  />
+);
+
+const Grain: React.FC<{ frame: number }> = ({ frame }) => (
+  <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "overlay", opacity: 0.32 }}>
+    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 100} stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width={W} height={H} filter="url(#grain)" />
+    </svg>
+  </AbsoluteFill>
+);
+
+const ParchmentOverlay: React.FC<{ t: number }> = ({ t }) => {
+  if (t < PARCHMENT.start || t > PARCHMENT.end) return null;
+  const inP = ease((t - PARCHMENT.start) / 0.35);
+  const outP = ease((PARCHMENT.end - t) / 0.3);
+  const vis = Math.min(inP, outP);
+  const title = ease((t - PARCHMENT.start - 0.08) / 0.3);
+  const body = ease((t - PARCHMENT.start - 0.3) / 0.4);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 90,
+        right: 90,
+        top: PARCHMENT.top,
+        height: PARCHMENT.height,
+        opacity: vis,
+        transform: `translateY(${(1 - inP) * 46 + (1 - outP) * 30}px) scale(${0.94 + 0.06 * vis})`,
+        borderRadius: 18,
+        background: "radial-gradient(ellipse at 50% 35%, rgba(246,236,208,0.97) 0%, rgba(236,221,182,0.97) 60%, rgba(224,204,156,0.97) 100%)",
+        border: "3px solid rgba(168,132,62,0.95)",
+        boxShadow: "0 18px 44px rgba(0,0,0,0.55), 0 4px 10px rgba(0,0,0,0.35), inset 0 0 0 7px rgba(236,221,182,1), inset 0 0 0 9px rgba(168,132,62,0.55)",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "0 40px",
+        textAlign: "center",
+      }}
+    >
+      <div
+        style={{
+          fontFamily: CINZEL,
+          fontWeight: 700,
+          fontSize: 70,
+          letterSpacing: 8,
+          lineHeight: 1,
+          color: "#2a1d10",
+          opacity: title,
+          transform: `translateY(${(1 - title) * 10}px)`,
+        }}
+      >
+        SILÊNCIO
+      </div>
+      <div
+        style={{
+          margin: "12px auto 10px",
+          width: 300,
+          height: 2,
+          background: "linear-gradient(90deg, rgba(168,132,62,0), #a8843e, rgba(168,132,62,0))",
+          opacity: title,
+        }}
+      />
+      <div
+        style={{
+          fontFamily: CORMORANT,
+          fontStyle: "italic",
+          fontWeight: 600,
+          fontSize: 44,
+          lineHeight: 1.12,
+          color: "#3b2a18",
+          opacity: body,
+          transform: `translateY(${(1 - body) * 8}px)`,
+        }}
+      >
+        O limiar onde cessa o ruído da mente
+        <br />e começa a <span style={{ color: "#9e1f1a", fontWeight: 700 }}>escuta interior</span>.
+      </div>
+    </div>
+  );
+};
+
+const KEYWORDS = new Set(["registros", "akáshicos", "silêncio", "limiar", "escuta", "calma", "oração", "atenção", "porta"]);
+const norm = (s: string) => s.replace(/[.,;:!?“”"()]+/g, "").toLowerCase();
+
+const Captions: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
+  const label = LABELS.find((l) => t >= l.start && t < l.end) ?? LABELS[LABELS.length - 1];
   let wi = -1;
-  for (let i = 0; i < WORDS.length; i++) {
-    if (WORDS[i].start <= t + 0.02) wi = i;
-  }
+  for (let i = 0; i < WORDS.length; i++) if (WORDS[i].start <= t + 0.02) wi = i;
   const w = wi >= 0 ? WORDS[wi] : null;
   const next = wi >= 0 && wi + 1 < WORDS.length ? WORDS[wi + 1] : null;
-  const visible = w && (next ? t < next.start + 0.02 : true);
+  const visible = !!w && (next ? t < next.start + 0.02 : true);
   const wordText = w ? w.word.replace(/[.,;:!?]+$/g, "") : "";
-  const since = w ? t - w.start : 0;
-  const pop = interpolate(since, [0, 0.08], [0.94, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const isKey = w ? KEYWORDS.has(norm(w.word)) : false;
 
-  const onParchment = shot.type.startsWith("parchment");
-  const onBlack = shot.type === "black-turn-card";
-  const labelColor = onParchment ? "#9e1f1a" : label.color === "red" ? "#ff3b30" : "#ffffff";
-  const wordColor = onParchment ? "#2a1d10" : onBlack ? "#ffffff" : "#f3cf7a";
-  const shadow = onParchment
-    ? "0 1px 0 rgba(255,250,235,0.6)"
-    : "0 3px 10px rgba(0,0,0,0.85), 0 0 22px rgba(0,0,0,0.65), 0 0 3px rgba(0,0,0,0.9)";
+  const fw = w ? frame - Math.round(w.start * 30) : 99;
+  let pop = 1;
+  if (fw <= 0) pop = 0.82;
+  else if (fw < 2.5) pop = lerp(0.82, 1.08, ease(fw / 2.5));
+  else if (fw < 5) pop = lerp(1.08, 1.0, ease((fw - 2.5) / 2.5));
 
-  // legenda dentro da faixa segura 4:5 (y 285–1635)
-  const top = onBlack ? 1180 : onParchment ? 1330 : 1130;
+  const lf = (t - label.start) * 30;
+  const lin = ease(lf / 6);
+
+  const labelColor = label.color === "red" ? "#E63946" : "#ffffff";
+  const wordColor = isKey ? "#F5C85B" : "#ffffff";
+  const shadow =
+    "0 4px 12px rgba(0,0,0,0.95), 0 0 26px rgba(0,0,0,0.8), 0 0 4px rgba(0,0,0,1), 0 2px 0 rgba(0,0,0,0.9)";
+
+  const top = 1062;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {label.label ? (
         <div
           style={{
             position: "absolute",
-            left: 70,
-            right: 70,
+            left: 60,
+            right: 60,
             top,
             textAlign: "center",
             fontFamily: CINZEL,
@@ -378,7 +392,10 @@ const Captions: React.FC<{ t: number; shot: Shot }> = ({ t, shot }) => {
             letterSpacing: 7,
             color: labelColor,
             textShadow: shadow,
+            WebkitTextStroke: label.color === "red" ? "1.5px rgba(40,0,0,0.55)" : "1.5px rgba(0,0,0,0.45)",
             textTransform: "uppercase",
+            opacity: 1,
+            transform: `translateY(${(1 - lin) * 10}px) scale(${0.96 + 0.04 * lin})`,
           }}
         >
           {label.label}
@@ -388,16 +405,17 @@ const Captions: React.FC<{ t: number; shot: Shot }> = ({ t, shot }) => {
         <div
           style={{
             position: "absolute",
-            left: 60,
-            right: 60,
-            top: top + (label.label ? 92 : 0),
+            left: 50,
+            right: 50,
+            top: top + 90,
             textAlign: "center",
             fontFamily: GARAMOND,
             fontWeight: 700,
-            fontSize: 112,
+            fontSize: 116,
             lineHeight: 1.05,
             color: wordColor,
-            textShadow: shadow,
+            textShadow: isKey ? `${shadow}, 0 0 30px rgba(245,200,91,0.55)` : shadow,
+            WebkitTextStroke: "1.5px rgba(0,0,0,0.4)",
             transform: `scale(${pop})`,
           }}
         >
@@ -410,56 +428,46 @@ const Captions: React.FC<{ t: number; shot: Shot }> = ({ t, shot }) => {
 
 export const Video: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps } = useVideoConfig();
   const t = frame / fps;
-  const total = durationInFrames / fps;
 
-  // plano atual = último cujo início já passou
   let idx = 0;
-  for (let i = 0; i < SHOTS.length; i++) if (t >= SHOTS[i].start) idx = i;
-  const current = SHOTS[idx];
-  const prev = idx > 0 ? SHOTS[idx - 1] : null;
+  for (let i = 0; i < SHOTS.length; i++) if (frame >= SHOTS[i].startFrame) idx = i;
+  const shot = SHOTS[idx];
+  const cam = cameraFor(shot, frame);
 
-  let prevOpacity = 0;
-  let blackVeil = 0;
-  let flash = 0;
-  if (prev) {
-    const intoBlack = current.type === "black-turn-card";
-    const outOfBlack = prev.type === "black-turn-card";
-    const d = intoBlack || outOfBlack ? 0.35 : DISSOLVE;
-    const p = clamp01((t - current.start) / d);
-    prevOpacity = 1 - p;
-    if (intoBlack) blackVeil = 0; // o próprio cartão preto entra por dissolvência
-    if (outOfBlack) {
-      // clarão dourado pontual na saída do cartão preto
-      flash = Math.sin(Math.PI * clamp01((t - current.start) / 0.55)) * 0.55;
-    }
+  const sf = frame - Math.round(SHAKE_AT * fps);
+  let shakeX = 0;
+  let shakeY = 0;
+  let warmFlash = 0;
+  if (sf >= 0 && sf < 9) {
+    const decay = Math.exp(-sf / 3.0);
+    shakeX = Math.sin(sf * 2.6) * 13 * decay;
+    shakeY = Math.cos(sf * 3.4 + 0.8) * 10 * decay;
   }
-
-  const endFade = interpolate(t, [total - 0.3, total], [0, 0.55], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (sf >= 0 && sf < 4) warmFlash = 0.19 * (1 - sf / 4);
 
   return (
-    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+    <AbsoluteFill style={{ backgroundColor: "#2a1c0c" }}>
       <Audio src={staticFile("narracao.mp3")} />
-      {prev && prevOpacity > 0 ? (
-        <AbsoluteFill>
-          <ShotLayer shot={prev} t={t} />
-        </AbsoluteFill>
-      ) : null}
-      <AbsoluteFill style={{ opacity: prev ? 1 - prevOpacity : 1 }}>
-        <ShotLayer shot={current} t={t} />
-      </AbsoluteFill>
-      {blackVeil > 0 ? <AbsoluteFill style={{ backgroundColor: "#000", opacity: blackVeil }} /> : null}
-      <Captions t={t} shot={prev && prevOpacity > 0.5 ? prev : current} />
-      {flash > 0 ? (
+      <Illustration shot={shot} cam={cam} shakeX={shakeX} shakeY={shakeY} />
+      <GodRays shot={shot} cam={cam} frame={frame} shakeX={shakeX} shakeY={shakeY} />
+      <CandleFlicker shot={shot} cam={cam} frame={frame} shakeX={shakeX} shakeY={shakeY} />
+      <Particles frame={frame} />
+      <Vignette />
+      <Grain frame={frame} />
+      {warmFlash > 0 ? (
         <AbsoluteFill
           style={{
-            background: "radial-gradient(ellipse at 50% 45%, #fff4d6 0%, #f2d38a 60%, #e8c06a 100%)",
-            opacity: flash,
+            pointerEvents: "none",
+            mixBlendMode: "screen",
+            background: "radial-gradient(ellipse at 50% 45%, #fff1cc 0%, #f0c878 70%, #e0a850 100%)",
+            opacity: warmFlash,
           }}
         />
       ) : null}
-      {endFade > 0 ? <AbsoluteFill style={{ backgroundColor: "#000", opacity: endFade }} /> : null}
+      <ParchmentOverlay t={t} />
+      <Captions t={t} frame={frame} />
     </AbsoluteFill>
   );
 };

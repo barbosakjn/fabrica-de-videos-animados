@@ -42,3 +42,22 @@ npx remotion render src/index.ts Modo4DocumentarioPT renders/teste-modo4-akashic
 ffmpeg -i renders/teste-modo4-akashicos-pt-raw.mp4 -c copy -movflags +faststart renders/teste-modo4-akashicos-pt-final.mp4
 ```
 node_modules é symlink para `teste-codigo-akashico/node_modules`. Fontes serifadas (Cinzel, Cormorant Garamond, EB Garamond) em `public/fonts/`, carregadas com FontFace + delayRender.
+
+## V2 — ajuste após feedback do Caio (27/12/2026)
+
+Feedback da v1: "quase zero de movimento" e "por que saiu das imagens e veio texto na tela?".
+
+- Reaproveitados: `public/narracao.mp3` (pt-BR-ThalitaMultilingualNeural, feminina documental) e as 7 ilustrações. Código e mapa da v1 guardados em `v1-backup/`.
+- **Ilustrações 100% do tempo** (frames 0–760). Removidos o cartão preto de virada e os 2 pergaminhos em tela cheia, as dissolvências, as passagens pelo preto e o fade final.
+- **7 planos com cortes secos**: 0–3,60 s biblioteca · 3,60–7,20 s oração · 7,20–10,83 s vela · 10,83–14,47 s close · 14,47–18,10 s manuscrito · 18,10–21,73 s vitral · 21,73–25,37 s escuta.
+- **Ken Burns linear e amplo** com overscan de 1,5× (nunca aparece borda): zoom 1,00→1,20 / 1,22→1,03 alternado + pan diagonal de ~100 px em X e ~72–76 px em Y, invertendo a direção a cada plano. Zoom punch 1,04→1,00 em 3 frames nos cortes de 7,20 s, 10,83 s e 21,73 s.
+- **Tremor de impacto** em 8,62 s ("O silêncio não é um fracasso."): 9 frames, ±13 px em X e ±10 px em Y com decaimento exponencial + micro-flash quente (screen, 19%) por 4 frames.
+- **VFX em código**: 58 partículas douradas em 3 profundidades; flicker de vela (halo quente em screen seguindo a vela) nos planos 1, 2, 3, 5 e 7; god rays diagonais deslizando nos planos 1, 4, 5, 6 e 7; vinheta; granulação SVG feTurbulence por frame.
+- **Pergaminho flutuante compacto** "SILÊNCIO" (definição) de 10,95 a 13,35 s, y 1372–1618 (246 px), sobre o close, sem cobrir o rosto.
+- **Legenda em 2 camadas** em y≈1062–1275 (acima do pergaminho, dentro da faixa 4:5): rótulo Cinzel branco/vermelho #E63946 + palavra falada com pop 0,82→1,08→1,00, branca ou dourada #F5C85B nas palavras-chave.
+- Render: `renders/teste-modo4-akashicos-pt-v2.mp4`; grade: `frames/qa-contact-sheet-v2.png`.
+
+```
+npx remotion render src/index.ts Modo4DocumentarioPT renders/teste-modo4-akashicos-pt-v2-raw.mp4 --codec h264 --crf 18 --pixel-format yuv420p --audio-bitrate 192k
+ffmpeg -i renders/teste-modo4-akashicos-pt-v2-raw.mp4 -c copy -movflags +faststart renders/teste-modo4-akashicos-pt-v2.mp4
+```

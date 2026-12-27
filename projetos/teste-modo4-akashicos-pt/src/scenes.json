@@ -1,6 +1,7 @@
 {
-  "mode": "4 — Documentário Ilustrado",
+  "mode": "4 — Documentário Ilustrado (V2)",
   "language": "pt-BR",
+  "voice": "pt-BR-ThalitaMultilingualNeural (feminina documental)",
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -10,21 +11,34 @@
     "yMin": 285,
     "yMax": 1635
   },
+  "note": "V2: ilustrações 100% do tempo (frame 0 ao 760), cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, 1 pergaminho compacto flutuante. Coordenadas de vela/luz em fração da imagem original (720x1280).",
+  "overscan": 1.5,
   "shots": [
     {
       "id": 1,
       "type": "illustration",
       "src": "cena01-biblioteca-aberto.jpg",
+      "startFrame": 0,
+      "endFrame": 108,
       "start": 0,
-      "end": 4.92,
+      "end": 3.6,
       "plan": "aberto",
       "kenBurns": {
         "scaleFrom": 1,
-        "scaleTo": 1.07,
-        "xFrom": 0,
-        "xTo": -14,
-        "yFrom": 0,
-        "yTo": -10
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan direita/cima",
+      "candle": {
+        "x": 0.862,
+        "y": 0.625
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
       },
       "transitionIn": "none (quadro 0 cheio)"
     },
@@ -32,162 +46,253 @@
       "id": 2,
       "type": "illustration",
       "src": "cena02-oracao-medio.jpg",
-      "start": 4.92,
-      "end": 8.42,
+      "startFrame": 108,
+      "endFrame": 216,
+      "start": 3.6,
+      "end": 7.2,
       "plan": "médio",
       "kenBurns": {
-        "scaleFrom": 1.08,
-        "scaleTo": 1,
-        "xFrom": 10,
-        "xTo": -8,
-        "yFrom": -8,
-        "yTo": 6
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
       },
-      "transitionIn": "cross-dissolve 0.5s"
+      "direction": "zoom-out + pan esquerda/baixo",
+      "candle": {
+        "x": 0.9,
+        "y": 0.585
+      },
+      "rays": null,
+      "transitionIn": "corte seco",
+      "punch": false
     },
     {
       "id": 3,
-      "type": "black-turn-card",
-      "start": 8.42,
-      "end": 10.52,
-      "text": [
-        "O SILÊNCIO",
-        "NÃO É UM FRACASSO"
-      ],
-      "transitionIn": "passagem pelo preto 0.35s",
-      "transitionOut": "clarão dourado pontual"
+      "type": "illustration",
+      "src": "cena07-vela.jpg",
+      "startFrame": 216,
+      "endFrame": 325,
+      "start": 7.2,
+      "end": 10.8333,
+      "plan": "detalhe (vela)",
+      "kenBurns": {
+        "scaleFrom": 1.02,
+        "scaleTo": 1.22,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan esquerda/baixo",
+      "candle": {
+        "x": 0.235,
+        "y": 0.36
+      },
+      "rays": null,
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "punch": true,
+      "shake": "tremor de impacto em 8,62s (O silêncio não é um fracasso.)"
     },
     {
       "id": 4,
-      "type": "parchment-definition",
-      "start": 10.52,
-      "end": 13.28,
-      "header": "SILÊNCIO",
-      "sub": "substantivo · o limiar da escuta",
-      "body": "O limiar onde cessa o ruído da mente e começa a escuta interior.",
-      "transitionIn": "clarão dourado + dissolvência"
+      "type": "illustration",
+      "src": "cena03-close-silencio.jpg",
+      "startFrame": 325,
+      "endFrame": 434,
+      "start": 10.8333,
+      "end": 14.4667,
+      "plan": "close",
+      "kenBurns": {
+        "scaleFrom": 1.2,
+        "scaleTo": 1.02,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan direita/cima",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "punch": true,
+      "parchmentOverlay": {
+        "start": 10.95,
+        "end": 13.35,
+        "top": 1372,
+        "height": 246
+      }
     },
     {
       "id": 5,
       "type": "illustration",
-      "src": "cena03-close-silencio.jpg",
-      "start": 13.28,
-      "end": 16.32,
-      "plan": "close",
+      "src": "cena04-manuscrito-luminoso.jpg",
+      "startFrame": 434,
+      "endFrame": 543,
+      "start": 14.4667,
+      "end": 18.1,
+      "plan": "detalhe (manuscrito)",
       "kenBurns": {
         "scaleFrom": 1,
-        "scaleTo": 1.07,
-        "xFrom": 0,
-        "xTo": 12,
-        "yFrom": 6,
-        "yTo": -10
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
       },
-      "transitionIn": "cross-dissolve 0.5s"
+      "direction": "zoom-in + pan direita/baixo",
+      "candle": {
+        "x": 0.845,
+        "y": 0.505
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "punch": false
     },
     {
       "id": 6,
-      "type": "parchment-comparative",
-      "start": 16.32,
-      "end": 19.38,
-      "header": "O QUE DESTRAVA A ESCUTA",
-      "left": {
-        "icon": "✗",
-        "lines": [
-          "Forçar",
-          "imagens"
-        ]
+      "type": "illustration",
+      "src": "cena05-vitral-costas.jpg",
+      "startFrame": 543,
+      "endFrame": 652,
+      "start": 18.1,
+      "end": 21.7333,
+      "plan": "médio-aberto (de costas)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
       },
-      "right": {
-        "icon": "✓",
-        "lines": [
-          "Calma, oração",
-          "e atenção interior"
-        ]
+      "direction": "zoom-out + pan direita/baixo",
+      "candle": null,
+      "rays": {
+        "x": 0.68,
+        "y": 0
       },
-      "transitionIn": "cross-dissolve 0.45s"
+      "transitionIn": "corte seco",
+      "punch": false
     },
     {
       "id": 7,
       "type": "illustration",
-      "src": "cena05-vitral-costas.jpg",
-      "start": 19.38,
-      "end": 22.3,
-      "plan": "médio-aberto (de costas)",
-      "kenBurns": {
-        "scaleFrom": 1.06,
-        "scaleTo": 1,
-        "xFrom": -10,
-        "xTo": 8,
-        "yFrom": 8,
-        "yTo": -6
-      },
-      "transitionIn": "cross-dissolve 0.5s"
-    },
-    {
-      "id": 8,
-      "type": "illustration",
-      "src": "cena04-manuscrito-luminoso.jpg",
-      "start": 22.3,
+      "src": "cena06-escuta-final.jpg",
+      "startFrame": 652,
+      "endFrame": 761,
+      "start": 21.7333,
       "end": 25.3667,
-      "plan": "close detalhe",
+      "plan": "aberto",
       "kenBurns": {
-        "scaleFrom": 1,
-        "scaleTo": 1.08,
-        "xFrom": 0,
-        "xTo": -10,
-        "yFrom": 10,
-        "yTo": -8
+        "scaleFrom": 1.02,
+        "scaleTo": 1.22,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
       },
-      "transitionIn": "cross-dissolve 0.5s"
+      "direction": "zoom-in + pan esquerda/cima",
+      "candle": {
+        "x": 0.862,
+        "y": 0.625
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "punch": true
     }
   ],
+  "shake": {
+    "at": 8.62,
+    "frames": 9,
+    "amplitudePx": [
+      13,
+      10
+    ],
+    "decay": "exponencial",
+    "warmFlash": {
+      "frames": 4,
+      "opacity": 0.19
+    }
+  },
+  "vfx": {
+    "particles": "58 partículas douradas determinísticas, 3 profundidades, 2–7px, subida + oscilação senoidal, glow",
+    "candleFlicker": "halo radial quente (screen) com soma de senoides + ruído determinístico nas cenas 1, 2, 3, 5, 7",
+    "godRays": "feixes diagonais volumétricos (screen) deslizando nas cenas 1, 4, 5, 6, 7",
+    "vignette": "vinheta cinematográfica nas bordas",
+    "grain": "granulação SVG feTurbulence seed=frame, opacidade ~0.06"
+  },
   "captionLabels": [
     {
       "start": 0,
-      "end": 4.92,
+      "end": 3.6,
       "label": "REGISTROS AKÁSHICOS",
       "color": "white"
     },
     {
-      "start": 4.92,
-      "end": 8.42,
+      "start": 3.6,
+      "end": 7.2,
       "label": "O SILÊNCIO INICIAL",
       "color": "white"
     },
     {
-      "start": 8.42,
-      "end": 10.52,
-      "label": null,
-      "note": "cartão preto já traz a frase; só a palavra falada aparece"
+      "start": 7.2,
+      "end": 10.8333,
+      "label": "NÃO É UM FRACASSO",
+      "color": "red"
     },
     {
-      "start": 10.52,
-      "end": 13.28,
+      "start": 10.8333,
+      "end": 14.4667,
       "label": "O LIMIAR DA ESCUTA",
       "color": "red"
     },
     {
-      "start": 13.28,
-      "end": 16.32,
+      "start": 14.4667,
+      "end": 18.1,
       "label": "A ESCUTA REAL",
       "color": "white"
     },
     {
-      "start": 16.32,
-      "end": 19.38,
+      "start": 18.1,
+      "end": 21.7333,
       "label": "CALMA E ORAÇÃO",
       "color": "red"
     },
     {
-      "start": 19.38,
+      "start": 21.7333,
       "end": 25.3667,
       "label": "A PORTA SE ABRE",
       "color": "white"
     }
   ],
-  "captionWord": "palavra falada sincronizada, 1 por vez, logo abaixo do rótulo (dourado sobre ilustração; marrom-escuro sobre pergaminho; branco sobre cartão preto)",
-  "unusedAssets": [
-    "cena06-escuta-final.jpg (reserva, muito parecida com a cena 01)",
-    "cena07-vela.jpg (reserva)"
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "silêncio",
+    "limiar",
+    "escuta",
+    "calma",
+    "oração",
+    "atenção",
+    "porta"
+  ],
+  "removedFromV1": [
+    "cartão preto de virada em tela cheia",
+    "pergaminho dicionário em tela cheia",
+    "pergaminho comparativo em tela cheia",
+    "dissolvências",
+    "passagens pelo preto",
+    "fade final"
   ]
 }
