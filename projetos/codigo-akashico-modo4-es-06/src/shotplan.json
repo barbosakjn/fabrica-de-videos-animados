@@ -1,0 +1,246 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-intimo.jpg",
+      "fromWord": 0,
+      "plan": "médio (momento íntimo e simples)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ÍNTIMO Y SENCILLO",
+      "color": "white"
+    },
+    {
+      "src": "il02-fortuna.jpg",
+      "fromWord": 10,
+      "plan": "médio (questiona os cursos, pilha de livros)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "¿CUESTAN UNA FORTUNA?",
+      "color": "red"
+    },
+    {
+      "src": "il03-serena.jpg",
+      "fromWord": 18,
+      "plan": "médio (mão no peito, resposta serena)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "RESPUESTA SERENA",
+      "color": "white"
+    },
+    {
+      "src": "il04-complica.jpg",
+      "fromWord": 27,
+      "plan": "médio (mesa coberta de papéis)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "SE COMPLICA LO SIMPLE",
+      "color": "red"
+    },
+    {
+      "src": "il05-intermediario.jpg",
+      "fromWord": 41,
+      "plan": "médio (diante de uma porta fechada)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "UN INTERMEDIARIO",
+      "color": "white"
+    },
+    {
+      "src": "il06-sin-guru.jpg",
+      "fromWord": 47,
+      "plan": "médio (escreve sozinha, independente)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SIN DEPENDER DE NADIE",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il07-oracion.jpg",
+      "fromWord": 58,
+      "plan": "médio (oração, silêncio, escuta)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "src": "il08-casa.jpg",
+      "fromWord": 67,
+      "plan": "médio (canto tranquilo em casa)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "EN TU PROPIA CASA",
+      "color": "white"
+    },
+    {
+      "src": "il09-respira.jpg",
+      "fromWord": 81,
+      "plan": "médio (respira com calma)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "RESPIRA CON CALMA",
+      "color": "white"
+    },
+    {
+      "src": "il10-sincera.jpg",
+      "fromWord": 90,
+      "plan": "médio (oração breve e sincera)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ORACIÓN SINCERA",
+      "color": "white"
+    },
+    {
+      "src": "il11-anota.jpg",
+      "fromWord": 101,
+      "plan": "médio (escreve a pergunta e anota)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "ANOTA SIN JUZGAR",
+      "color": "white"
+    },
+    {
+      "src": "il12-poder.jpg",
+      "fromWord": 113,
+      "plan": "médio (serena, mão sobre o caderno)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "TU PODER ES TUYO",
+      "color": "white"
+    },
+    {
+      "src": "il13-constancia.jpg",
+      "fromWord": 122,
+      "plan": "médio (relê o caderno com constância)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "CONSTANCIA, NO PRECIO",
+      "color": "white"
+    },
+    {
+      "src": "il14-pertenece.jpg",
+      "fromWord": 133,
+      "plan": "médio (caderno junto ao peito, pertencimento)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.64
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "YA TE PERTENECE",
+      "color": "white",
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 47,
+      "note": "virada: 'Pero abrir tus Registros Akáshicos no exige depender de un guru.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 73,
+      "toWord": 81,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Rincón tranquilo, oración\ny una pregunta abierta.",
+      "highlight": "pregunta abierta"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "íntimo",
+    "sencillo",
+    "fortuna",
+    "serena",
+    "simple",
+    "intermediario",
+    "guru",
+    "oración",
+    "silencio",
+    "casa",
+    "método",
+    "calma",
+    "sincera",
+    "pregunta",
+    "poder",
+    "claridad",
+    "constancia",
+    "pertenece"
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1556,
+  "durationSeconds": 51.8667,
+  "audioSeconds": 51.84,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-intimo.jpg",
+      "startFrame": 0,
+      "endFrame": 85,
+      "start": 0.0,
+      "end": 2.8333,
+      "plan": "médio (momento íntimo e simples)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-fortuna.jpg",
+      "startFrame": 85,
+      "endFrame": 178,
+      "start": 2.8333,
+      "end": 5.9333,
+      "plan": "médio (questiona os cursos, pilha de livros)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 10,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-serena.jpg",
+      "startFrame": 178,
+      "endFrame": 281,
+      "start": 5.9333,
+      "end": 9.3667,
+      "plan": "médio (mão no peito, resposta serena)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 18,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-complica.jpg",
+      "startFrame": 281,
+      "endFrame": 413,
+      "start": 9.3667,
+      "end": 13.7667,
+      "plan": "médio (mesa coberta de papéis)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 27,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-intermediario.jpg",
+      "startFrame": 413,
+      "endFrame": 488,
+      "start": 13.7667,
+      "end": 16.2667,
+      "plan": "médio (diante de uma porta fechada)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 41,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-sin-guru.jpg",
+      "startFrame": 488,
+      "endFrame": 596,
+      "start": 16.2667,
+      "end": 19.8667,
+      "plan": "médio (escreve sozinha, independente)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 47,
+      "punch": true
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-oracion.jpg",
+      "startFrame": 596,
+      "endFrame": 694,
+      "start": 19.8667,
+      "end": 23.1333,
+      "plan": "médio (oração, silêncio, escuta)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 58,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-casa.jpg",
+      "startFrame": 694,
+      "endFrame": 835,
+      "start": 23.1333,
+      "end": 27.8333,
+      "plan": "médio (canto tranquilo em casa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 67,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-respira.jpg",
+      "startFrame": 835,
+      "endFrame": 943,
+      "start": 27.8333,
+      "end": 31.4333,
+      "plan": "médio (respira com calma)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 81,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-sincera.jpg",
+      "startFrame": 943,
+      "endFrame": 1077,
+      "start": 31.4333,
+      "end": 35.9,
+      "plan": "médio (oração breve e sincera)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 90,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-anota.jpg",
+      "startFrame": 1077,
+      "endFrame": 1217,
+      "start": 35.9,
+      "end": 40.5667,
+      "plan": "médio (escreve a pergunta e anota)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 101,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-poder.jpg",
+      "startFrame": 1217,
+      "endFrame": 1307,
+      "start": 40.5667,
+      "end": 43.5667,
+      "plan": "médio (serena, mão sobre o caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 113,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-constancia.jpg",
+      "startFrame": 1307,
+      "endFrame": 1420,
+      "start": 43.5667,
+      "end": 47.3333,
+      "plan": "médio (relê o caderno com constância)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 122,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-pertenece.jpg",
+      "startFrame": 1420,
+      "endFrame": 1556,
+      "start": 47.3333,
+      "end": 51.8667,
+      "plan": "médio (caderno junto ao peito, pertencimento)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.64
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 133,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 16.4,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero abrir tus Registros Akáshicos no exige depender de un guru.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 24.8,
+      "end": 27.91,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Rincón tranquilo, oración\ny una pregunta abierta.",
+      "highlight": "pregunta abierta"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 2.8333,
+      "label": "ÍNTIMO Y SENCILLO",
+      "color": "white"
+    },
+    {
+      "start": 2.8333,
+      "end": 5.9333,
+      "label": "¿CUESTAN UNA FORTUNA?",
+      "color": "red"
+    },
+    {
+      "start": 5.9333,
+      "end": 9.3667,
+      "label": "RESPUESTA SERENA",
+      "color": "white"
+    },
+    {
+      "start": 9.3667,
+      "end": 13.7667,
+      "label": "SE COMPLICA LO SIMPLE",
+      "color": "red"
+    },
+    {
+      "start": 13.7667,
+      "end": 16.2667,
+      "label": "UN INTERMEDIARIO",
+      "color": "white"
+    },
+    {
+      "start": 16.2667,
+      "end": 19.8667,
+      "label": "SIN DEPENDER DE NADIE",
+      "color": "white"
+    },
+    {
+      "start": 19.8667,
+      "end": 23.1333,
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "start": 23.1333,
+      "end": 27.8333,
+      "label": "EN TU PROPIA CASA",
+      "color": "white"
+    },
+    {
+      "start": 27.8333,
+      "end": 31.4333,
+      "label": "RESPIRA CON CALMA",
+      "color": "white"
+    },
+    {
+      "start": 31.4333,
+      "end": 35.9,
+      "label": "ORACIÓN SINCERA",
+      "color": "white"
+    },
+    {
+      "start": 35.9,
+      "end": 40.5667,
+      "label": "ANOTA SIN JUZGAR",
+      "color": "white"
+    },
+    {
+      "start": 40.5667,
+      "end": 43.5667,
+      "label": "TU PODER ES TUYO",
+      "color": "white"
+    },
+    {
+      "start": 43.5667,
+      "end": 47.3333,
+      "label": "CONSTANCIA, NO PRECIO",
+      "color": "white"
+    },
+    {
+      "start": 47.3333,
+      "end": 51.8667,
+      "label": "YA TE PERTENECE",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "íntimo",
+    "sencillo",
+    "fortuna",
+    "serena",
+    "simple",
+    "intermediario",
+    "guru",
+    "oración",
+    "silencio",
+    "casa",
+    "método",
+    "calma",
+    "sincera",
+    "pregunta",
+    "poder",
+    "claridad",
+    "constancia",
+    "pertenece"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

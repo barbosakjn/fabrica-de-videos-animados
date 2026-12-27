@@ -1,0 +1,737 @@
+[
+ {
+  "text": "Si",
+  "start": 0.096291,
+  "end": 0.235166
+ },
+ {
+  "text": "acceder",
+  "start": 0.24675,
+  "end": 0.605541
+ },
+ {
+  "text": "a",
+  "start": 0.617125,
+  "end": 0.6634159
+ },
+ {
+  "text": "tus",
+  "start": 0.675,
+  "end": 0.837041
+ },
+ {
+  "text": "Registros",
+  "start": 0.848625,
+  "end": 1.323166
+ },
+ {
+  "text": "Akáshicos",
+  "start": 1.334708,
+  "end": 1.867124
+ },
+ {
+  "text": "es",
+  "start": 1.878708,
+  "end": 2.017583
+ },
+ {
+  "text": "algo",
+  "start": 2.029166,
+  "end": 2.260666
+ },
+ {
+  "text": "íntimo",
+  "start": 2.272208,
+  "end": 2.688874
+ },
+ {
+  "text": "y",
+  "start": 2.700458,
+  "end": 2.7467489
+ },
+ {
+  "text": "sencillo",
+  "start": 2.758333,
+  "end": 3.267583
+ },
+ {
+  "text": "por",
+  "start": 3.4875,
+  "end": 3.649541
+ },
+ {
+  "text": "qué",
+  "start": 3.661125,
+  "end": 3.811583
+ },
+ {
+  "text": "tantos",
+  "start": 3.823166,
+  "end": 4.147249
+ },
+ {
+  "text": "cursos",
+  "start": 4.158791,
+  "end": 4.529166
+ },
+ {
+  "text": "cuestan",
+  "start": 4.54075,
+  "end": 4.887958
+ },
+ {
+  "text": "una",
+  "start": 4.899541,
+  "end": 5.061582
+ },
+ {
+  "text": "fortuna",
+  "start": 5.073166,
+  "end": 5.593999
+ },
+ {
+  "text": "Es",
+  "start": 6.388875,
+  "end": 6.539333
+ },
+ {
+  "text": "una",
+  "start": 6.550916,
+  "end": 6.701374
+ },
+ {
+  "text": "pregunta",
+  "start": 6.712958,
+  "end": 7.083333
+ },
+ {
+  "text": "honesta",
+  "start": 7.094916,
+  "end": 7.476874
+ },
+ {
+  "text": "y",
+  "start": 7.7315,
+  "end": 7.8125
+ },
+ {
+  "text": "merece",
+  "start": 7.824083,
+  "end": 8.194458
+ },
+ {
+  "text": "una",
+  "start": 8.206,
+  "end": 8.414333
+ },
+ {
+  "text": "respuesta",
+  "start": 8.425916,
+  "end": 8.923582
+ },
+ {
+  "text": "serena",
+  "start": 8.935166,
+  "end": 9.398124
+ },
+ {
+  "text": "A",
+  "start": 10.19675,
+  "end": 10.289333
+ },
+ {
+  "text": "veces",
+  "start": 10.300916,
+  "end": 10.578707
+ },
+ {
+  "text": "se",
+  "start": 10.590291,
+  "end": 10.671291
+ },
+ {
+  "text": "complica",
+  "start": 10.682875,
+  "end": 11.087958
+ },
+ {
+  "text": "lo",
+  "start": 11.099541,
+  "end": 11.203707
+ },
+ {
+  "text": "que",
+  "start": 11.215291,
+  "end": 11.342624
+ },
+ {
+  "text": "es",
+  "start": 11.354166,
+  "end": 11.446749
+ },
+ {
+  "text": "simple",
+  "start": 11.458333,
+  "end": 11.759249
+ },
+ {
+  "text": "se",
+  "start": 12.060166,
+  "end": 12.187499
+ },
+ {
+  "text": "suman",
+  "start": 12.199083,
+  "end": 12.499999
+ },
+ {
+  "text": "pasos",
+  "start": 12.511583,
+  "end": 12.916666
+ },
+ {
+  "text": "secretos",
+  "start": 13.217583,
+  "end": 13.726833
+ },
+ {
+  "text": "y",
+  "start": 13.738416,
+  "end": 13.773124
+ },
+ {
+  "text": "promesas",
+  "start": 13.784708,
+  "end": 14.374999
+ },
+ {
+  "text": "como",
+  "start": 14.664333,
+  "end": 14.849499
+ },
+ {
+  "text": "si",
+  "start": 14.861125,
+  "end": 14.976875
+ },
+ {
+  "text": "hiciera",
+  "start": 14.988416,
+  "end": 15.312499
+ },
+ {
+  "text": "falta",
+  "start": 15.324083,
+  "end": 15.717583
+ },
+ {
+  "text": "un",
+  "start": 15.729166,
+  "end": 15.891207
+ },
+ {
+  "text": "intermediario",
+  "start": 15.902791,
+  "end": 16.655124
+ },
+ {
+  "text": "Pero",
+  "start": 17.453708,
+  "end": 17.581041
+ },
+ {
+  "text": "abrir",
+  "start": 17.592583,
+  "end": 17.835624
+ },
+ {
+  "text": "tus",
+  "start": 17.847208,
+  "end": 17.997666
+ },
+ {
+  "text": "Registros",
+  "start": 18.00925,
+  "end": 18.449083
+ },
+ {
+  "text": "Akáshicos",
+  "start": 18.460666,
+  "end": 19.016207
+ },
+ {
+  "text": "no",
+  "start": 19.027791,
+  "end": 19.178249
+ },
+ {
+  "text": "exige",
+  "start": 19.189833,
+  "end": 19.571791
+ },
+ {
+  "text": "depender",
+  "start": 19.583333,
+  "end": 20.057874
+ },
+ {
+  "text": "de",
+  "start": 20.069458,
+  "end": 20.173624
+ },
+ {
+  "text": "un",
+  "start": 20.185166,
+  "end": 20.335624
+ },
+ {
+  "text": "guru",
+  "start": 20.347208,
+  "end": 20.648124
+ },
+ {
+  "text": "Es",
+  "start": 21.44675,
+  "end": 21.597208
+ },
+ {
+  "text": "un",
+  "start": 21.608791,
+  "end": 21.689791
+ },
+ {
+  "text": "momento",
+  "start": 21.701375,
+  "end": 22.060166
+ },
+ {
+  "text": "de",
+  "start": 22.07175,
+  "end": 22.141208
+ },
+ {
+  "text": "oración",
+  "start": 22.152791,
+  "end": 22.592624
+ },
+ {
+  "text": "silencio",
+  "start": 22.8935,
+  "end": 23.472208
+ },
+ {
+  "text": "y",
+  "start": 23.483791,
+  "end": 23.564791
+ },
+ {
+  "text": "escucha",
+  "start": 23.576375,
+  "end": 23.935166
+ },
+ {
+  "text": "interior",
+  "start": 23.94675,
+  "end": 24.34025
+ },
+ {
+  "text": "que",
+  "start": 24.594916,
+  "end": 24.699082
+ },
+ {
+  "text": "puedes",
+  "start": 24.710666,
+  "end": 25.034749
+ },
+ {
+  "text": "vivir",
+  "start": 25.046291,
+  "end": 25.312499
+ },
+ {
+  "text": "en",
+  "start": 25.324083,
+  "end": 25.428249
+ },
+ {
+  "text": "tu",
+  "start": 25.439833,
+  "end": 25.532416
+ },
+ {
+  "text": "casa",
+  "start": 25.544,
+  "end": 25.914375
+ },
+ {
+  "text": "Empieza",
+  "start": 26.724541,
+  "end": 27.199082
+ },
+ {
+  "text": "con",
+  "start": 27.210666,
+  "end": 27.384291
+ },
+ {
+  "text": "un",
+  "start": 27.395833,
+  "end": 27.523166
+ },
+ {
+  "text": "método",
+  "start": 27.534708,
+  "end": 27.905083
+ },
+ {
+  "text": "claro",
+  "start": 27.916666,
+  "end": 28.240749
+ },
+ {
+  "text": "en",
+  "start": 28.425916,
+  "end": 28.599541
+ },
+ {
+  "text": "tres",
+  "start": 28.611125,
+  "end": 28.877333
+ },
+ {
+  "text": "pasos",
+  "start": 28.888875,
+  "end": 29.386541
+ },
+ {
+  "text": "Primero",
+  "start": 30.19675,
+  "end": 30.601833
+ },
+ {
+  "text": "busca",
+  "start": 30.902791,
+  "end": 31.180582
+ },
+ {
+  "text": "un",
+  "start": 31.192125,
+  "end": 31.284708
+ },
+ {
+  "text": "rincón",
+  "start": 31.296291,
+  "end": 31.666666
+ },
+ {
+  "text": "tranquilo",
+  "start": 31.67825,
+  "end": 32.245375
+ },
+ {
+  "text": "y",
+  "start": 32.256958,
+  "end": 32.349541
+ },
+ {
+  "text": "respira",
+  "start": 32.361125,
+  "end": 32.777791
+ },
+ {
+  "text": "con",
+  "start": 32.789333,
+  "end": 32.962958
+ },
+ {
+  "text": "calma",
+  "start": 32.974541,
+  "end": 33.333332
+ },
+ {
+  "text": "Segundo",
+  "start": 34.1435,
+  "end": 34.641166
+ },
+ {
+  "text": "haz",
+  "start": 34.919,
+  "end": 35.069458
+ },
+ {
+  "text": "una",
+  "start": 35.081,
+  "end": 35.231458
+ },
+ {
+  "text": "oración",
+  "start": 35.243041,
+  "end": 35.682874
+ },
+ {
+  "text": "breve",
+  "start": 35.694458,
+  "end": 35.995374
+ },
+ {
+  "text": "y",
+  "start": 36.006958,
+  "end": 36.064833
+ },
+ {
+  "text": "sincera",
+  "start": 36.076375,
+  "end": 36.5625
+ },
+ {
+  "text": "con",
+  "start": 36.851833,
+  "end": 36.990708
+ },
+ {
+  "text": "tus",
+  "start": 37.002333,
+  "end": 37.175958
+ },
+ {
+  "text": "propias",
+  "start": 37.1875,
+  "end": 37.569458
+ },
+ {
+  "text": "palabras",
+  "start": 37.581,
+  "end": 38.159708
+ },
+ {
+  "text": "Tercero",
+  "start": 38.969916,
+  "end": 39.398166
+ },
+ {
+  "text": "escribe",
+  "start": 39.699083,
+  "end": 40.069458
+ },
+ {
+  "text": "una",
+  "start": 40.081,
+  "end": 40.254625
+ },
+ {
+  "text": "pregunta",
+  "start": 40.266208,
+  "end": 40.624999
+ },
+ {
+  "text": "abierta",
+  "start": 40.636583,
+  "end": 41.087958
+ },
+ {
+  "text": "y",
+  "start": 41.099541,
+  "end": 41.192124
+ },
+ {
+  "text": "anota",
+  "start": 41.203708,
+  "end": 41.550916
+ },
+ {
+  "text": "lo",
+  "start": 41.5625,
+  "end": 41.666666
+ },
+ {
+  "text": "que",
+  "start": 41.67825,
+  "end": 41.770833
+ },
+ {
+  "text": "llegue",
+  "start": 41.782416,
+  "end": 42.118082
+ },
+ {
+  "text": "sin",
+  "start": 42.395833,
+  "end": 42.569458
+ },
+ {
+  "text": "juzgarlo",
+  "start": 42.581,
+  "end": 43.148125
+ },
+ {
+  "text": "No",
+  "start": 43.958333,
+  "end": 44.085666
+ },
+ {
+  "text": "necesitas",
+  "start": 44.097208,
+  "end": 44.629624
+ },
+ {
+  "text": "entregar",
+  "start": 44.641208,
+  "end": 45.069458
+ },
+ {
+  "text": "tu",
+  "start": 45.081,
+  "end": 45.185166
+ },
+ {
+  "text": "poder",
+  "start": 45.19675,
+  "end": 45.486083
+ },
+ {
+  "text": "a",
+  "start": 45.497666,
+  "end": 45.5439569
+ },
+ {
+  "text": "nadie",
+  "start": 45.555541,
+  "end": 45.914332
+ },
+ {
+  "text": "para",
+  "start": 45.925916,
+  "end": 46.064791
+ },
+ {
+  "text": "empezar",
+  "start": 46.076375,
+  "end": 46.550916
+ },
+ {
+  "text": "La",
+  "start": 47.361125,
+  "end": 47.488458
+ },
+ {
+  "text": "claridad",
+  "start": 47.5,
+  "end": 47.939833
+ },
+ {
+  "text": "se",
+  "start": 47.951375,
+  "end": 48.067125
+ },
+ {
+  "text": "cultiva",
+  "start": 48.078708,
+  "end": 48.483791
+ },
+ {
+  "text": "con",
+  "start": 48.495375,
+  "end": 48.645833
+ },
+ {
+  "text": "constancia",
+  "start": 48.657416,
+  "end": 49.259249
+ },
+ {
+  "text": "no",
+  "start": 49.560166,
+  "end": 49.733791
+ },
+ {
+  "text": "con",
+  "start": 49.745375,
+  "end": 49.895833
+ },
+ {
+  "text": "un",
+  "start": 49.907416,
+  "end": 50.023166
+ },
+ {
+  "text": "precio",
+  "start": 50.034708,
+  "end": 50.393499
+ },
+ {
+  "text": "alto",
+  "start": 50.405083,
+  "end": 50.705999
+ },
+ {
+  "text": "Y",
+  "start": 51.516208,
+  "end": 51.620374
+ },
+ {
+  "text": "quizá",
+  "start": 51.631958,
+  "end": 51.886583
+ },
+ {
+  "text": "lo",
+  "start": 51.898166,
+  "end": 51.979166
+ },
+ {
+  "text": "más",
+  "start": 51.99075,
+  "end": 52.164375
+ },
+ {
+  "text": "valioso",
+  "start": 52.175916,
+  "end": 52.557874
+ },
+ {
+  "text": "sea",
+  "start": 52.569458,
+  "end": 52.754624
+ },
+ {
+  "text": "recordar",
+  "start": 52.766208,
+  "end": 53.229166
+ },
+ {
+  "text": "que",
+  "start": 53.24075,
+  "end": 53.414375
+ },
+ {
+  "text": "ese",
+  "start": 53.425916,
+  "end": 53.599541
+ },
+ {
+  "text": "camino",
+  "start": 53.611125,
+  "end": 54.004625
+ },
+ {
+  "text": "íntimo",
+  "start": 54.016208,
+  "end": 54.432874
+ },
+ {
+  "text": "ya",
+  "start": 54.444458,
+  "end": 54.629624
+ },
+ {
+  "text": "te",
+  "start": 54.641208,
+  "end": 54.745374
+ },
+ {
+  "text": "pertenece",
+  "start": 54.756958,
+  "end": 55.370374
+ }
+]
