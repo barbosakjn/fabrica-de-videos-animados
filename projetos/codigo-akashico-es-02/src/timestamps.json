@@ -1,0 +1,871 @@
+{
+  "duration": 56.976,
+  "language": "es",
+  "wordCount": 144,
+  "words": [
+    {
+      "index": 0,
+      "word": "¿Te",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "index": 1,
+      "word": "da",
+      "start": 0.24,
+      "end": 0.36
+    },
+    {
+      "index": 2,
+      "word": "miedo",
+      "start": 0.36,
+      "end": 0.56
+    },
+    {
+      "index": 3,
+      "word": "abrir",
+      "start": 0.56,
+      "end": 0.86
+    },
+    {
+      "index": 4,
+      "word": "tus",
+      "start": 0.86,
+      "end": 1.06
+    },
+    {
+      "index": 5,
+      "word": "Registros",
+      "start": 1.06,
+      "end": 1.52
+    },
+    {
+      "index": 6,
+      "word": "Akáshicos?",
+      "start": 1.52,
+      "end": 2.04
+    },
+    {
+      "index": 7,
+      "word": "Tal",
+      "start": 3.11,
+      "end": 3.33
+    },
+    {
+      "index": 8,
+      "word": "vez",
+      "start": 3.33,
+      "end": 3.5
+    },
+    {
+      "index": 9,
+      "word": "ni",
+      "start": 3.5,
+      "end": 3.66
+    },
+    {
+      "index": 10,
+      "word": "lo",
+      "start": 3.66,
+      "end": 3.78
+    },
+    {
+      "index": 11,
+      "word": "has",
+      "start": 3.78,
+      "end": 3.92
+    },
+    {
+      "index": 12,
+      "word": "intentado,",
+      "start": 3.92,
+      "end": 4.39
+    },
+    {
+      "index": 13,
+      "word": "porque",
+      "start": 4.48,
+      "end": 4.86
+    },
+    {
+      "index": 14,
+      "word": "ese",
+      "start": 4.86,
+      "end": 5.18
+    },
+    {
+      "index": 15,
+      "word": "temor",
+      "start": 5.18,
+      "end": 5.52
+    },
+    {
+      "index": 16,
+      "word": "te",
+      "start": 5.52,
+      "end": 5.68
+    },
+    {
+      "index": 17,
+      "word": "detiene.",
+      "start": 5.68,
+      "end": 6.1
+    },
+    {
+      "index": 18,
+      "word": "Y",
+      "start": 7.02,
+      "end": 7.14
+    },
+    {
+      "index": 19,
+      "word": "está",
+      "start": 7.14,
+      "end": 7.36
+    },
+    {
+      "index": 20,
+      "word": "bien",
+      "start": 7.36,
+      "end": 7.58
+    },
+    {
+      "index": 21,
+      "word": "sentirlo.",
+      "start": 7.58,
+      "end": 8.18
+    },
+    {
+      "index": 22,
+      "word": "Muchas",
+      "start": 9.0,
+      "end": 9.18
+    },
+    {
+      "index": 23,
+      "word": "veces",
+      "start": 9.18,
+      "end": 9.52
+    },
+    {
+      "index": 24,
+      "word": "el",
+      "start": 9.52,
+      "end": 9.72
+    },
+    {
+      "index": 25,
+      "word": "miedo",
+      "start": 9.72,
+      "end": 9.92
+    },
+    {
+      "index": 26,
+      "word": "nace",
+      "start": 9.92,
+      "end": 10.24
+    },
+    {
+      "index": 27,
+      "word": "de",
+      "start": 10.24,
+      "end": 10.38
+    },
+    {
+      "index": 28,
+      "word": "lo",
+      "start": 10.38,
+      "end": 10.46
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "start": 10.46,
+      "end": 10.82
+    },
+    {
+      "index": 30,
+      "word": "escuchamos,",
+      "start": 10.82,
+      "end": 11.06
+    },
+    {
+      "index": 31,
+      "word": "o",
+      "start": 11.38,
+      "end": 11.44
+    },
+    {
+      "index": 32,
+      "word": "de",
+      "start": 11.44,
+      "end": 11.6
+    },
+    {
+      "index": 33,
+      "word": "no",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "index": 34,
+      "word": "saber",
+      "start": 11.76,
+      "end": 11.92
+    },
+    {
+      "index": 35,
+      "word": "qué",
+      "start": 11.92,
+      "end": 12.06
+    },
+    {
+      "index": 36,
+      "word": "encontrar.",
+      "start": 12.06,
+      "end": 12.36
+    },
+    {
+      "index": 37,
+      "word": "Pero",
+      "start": 13.16,
+      "end": 13.6
+    },
+    {
+      "index": 38,
+      "word": "abrir",
+      "start": 13.6,
+      "end": 13.8
+    },
+    {
+      "index": 39,
+      "word": "tus",
+      "start": 13.8,
+      "end": 13.96
+    },
+    {
+      "index": 40,
+      "word": "Registros",
+      "start": 13.96,
+      "end": 14.36
+    },
+    {
+      "index": 41,
+      "word": "Akáshicos",
+      "start": 14.36,
+      "end": 14.82
+    },
+    {
+      "index": 42,
+      "word": "puede",
+      "start": 14.82,
+      "end": 15.1
+    },
+    {
+      "index": 43,
+      "word": "ser",
+      "start": 15.1,
+      "end": 15.32
+    },
+    {
+      "index": 44,
+      "word": "un",
+      "start": 15.32,
+      "end": 15.42
+    },
+    {
+      "index": 45,
+      "word": "momento",
+      "start": 15.42,
+      "end": 15.7
+    },
+    {
+      "index": 46,
+      "word": "de",
+      "start": 15.7,
+      "end": 15.86
+    },
+    {
+      "index": 47,
+      "word": "oración,",
+      "start": 15.86,
+      "end": 16.18
+    },
+    {
+      "index": 48,
+      "word": "silencio",
+      "start": 16.5,
+      "end": 17.06
+    },
+    {
+      "index": 49,
+      "word": "y",
+      "start": 17.06,
+      "end": 17.3
+    },
+    {
+      "index": 50,
+      "word": "encuentro",
+      "start": 17.3,
+      "end": 17.74
+    },
+    {
+      "index": 51,
+      "word": "con",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "index": 52,
+      "word": "Dios.",
+      "start": 17.88,
+      "end": 18.04
+    },
+    {
+      "index": 53,
+      "word": "Para",
+      "start": 19.0,
+      "end": 19.18
+    },
+    {
+      "index": 54,
+      "word": "superar",
+      "start": 19.18,
+      "end": 19.6
+    },
+    {
+      "index": 55,
+      "word": "el",
+      "start": 19.6,
+      "end": 19.7
+    },
+    {
+      "index": 56,
+      "word": "temor,",
+      "start": 19.7,
+      "end": 20.02
+    },
+    {
+      "index": 57,
+      "word": "prueba",
+      "start": 20.4,
+      "end": 20.58
+    },
+    {
+      "index": 58,
+      "word": "tres",
+      "start": 20.58,
+      "end": 20.9
+    },
+    {
+      "index": 59,
+      "word": "pasos.",
+      "start": 20.9,
+      "end": 21.34
+    },
+    {
+      "index": 60,
+      "word": "Primero,",
+      "start": 22.28,
+      "end": 22.66
+    },
+    {
+      "index": 61,
+      "word": "reconoce",
+      "start": 23.06,
+      "end": 23.48
+    },
+    {
+      "index": 62,
+      "word": "el",
+      "start": 23.48,
+      "end": 23.64
+    },
+    {
+      "index": 63,
+      "word": "miedo",
+      "start": 23.64,
+      "end": 23.88
+    },
+    {
+      "index": 64,
+      "word": "sin",
+      "start": 23.88,
+      "end": 24.1
+    },
+    {
+      "index": 65,
+      "word": "juzgarte:",
+      "start": 24.1,
+      "end": 24.58
+    },
+    {
+      "index": 66,
+      "word": "“tengo",
+      "start": 25.0,
+      "end": 25.16
+    },
+    {
+      "index": 67,
+      "word": "temor,",
+      "start": 25.16,
+      "end": 25.56
+    },
+    {
+      "index": 68,
+      "word": "y",
+      "start": 25.56,
+      "end": 25.9
+    },
+    {
+      "index": 69,
+      "word": "aun",
+      "start": 25.9,
+      "end": 26.1
+    },
+    {
+      "index": 70,
+      "word": "así",
+      "start": 26.1,
+      "end": 26.4
+    },
+    {
+      "index": 71,
+      "word": "quiero",
+      "start": 26.4,
+      "end": 26.66
+    },
+    {
+      "index": 72,
+      "word": "aprender”.",
+      "start": 26.66,
+      "end": 26.96
+    },
+    {
+      "index": 73,
+      "word": "Segundo,",
+      "start": 27.94,
+      "end": 28.4
+    },
+    {
+      "index": 74,
+      "word": "prepara",
+      "start": 28.92,
+      "end": 29.16
+    },
+    {
+      "index": 75,
+      "word": "un",
+      "start": 29.16,
+      "end": 29.3
+    },
+    {
+      "index": 76,
+      "word": "espacio",
+      "start": 29.3,
+      "end": 29.64
+    },
+    {
+      "index": 77,
+      "word": "de",
+      "start": 29.64,
+      "end": 29.84
+    },
+    {
+      "index": 78,
+      "word": "paz.",
+      "start": 29.84,
+      "end": 30.06
+    },
+    {
+      "index": 79,
+      "word": "Enciende",
+      "start": 31.06,
+      "end": 31.4
+    },
+    {
+      "index": 80,
+      "word": "una",
+      "start": 31.4,
+      "end": 31.56
+    },
+    {
+      "index": 81,
+      "word": "vela,",
+      "start": 31.56,
+      "end": 31.88
+    },
+    {
+      "index": 82,
+      "word": "respira",
+      "start": 32.2,
+      "end": 32.52
+    },
+    {
+      "index": 83,
+      "word": "lento",
+      "start": 32.52,
+      "end": 32.84
+    },
+    {
+      "index": 84,
+      "word": "y",
+      "start": 32.84,
+      "end": 33.04
+    },
+    {
+      "index": 85,
+      "word": "ora",
+      "start": 33.04,
+      "end": 33.16
+    },
+    {
+      "index": 86,
+      "word": "pidiendo",
+      "start": 33.16,
+      "end": 33.58
+    },
+    {
+      "index": 87,
+      "word": "protección",
+      "start": 33.58,
+      "end": 34.06
+    },
+    {
+      "index": 88,
+      "word": "y",
+      "start": 34.06,
+      "end": 34.18
+    },
+    {
+      "index": 89,
+      "word": "claridad.",
+      "start": 34.18,
+      "end": 34.62
+    },
+    {
+      "index": 90,
+      "word": "Tercero,",
+      "start": 35.46,
+      "end": 36.1
+    },
+    {
+      "index": 91,
+      "word": "entra",
+      "start": 36.3,
+      "end": 36.4
+    },
+    {
+      "index": 92,
+      "word": "con",
+      "start": 36.4,
+      "end": 36.62
+    },
+    {
+      "index": 93,
+      "word": "una",
+      "start": 36.62,
+      "end": 36.8
+    },
+    {
+      "index": 94,
+      "word": "intención",
+      "start": 36.8,
+      "end": 37.2
+    },
+    {
+      "index": 95,
+      "word": "limpia.",
+      "start": 37.2,
+      "end": 37.6
+    },
+    {
+      "index": 96,
+      "word": "Pide",
+      "start": 38.38,
+      "end": 38.62
+    },
+    {
+      "index": 97,
+      "word": "comprender,",
+      "start": 38.62,
+      "end": 39.08
+    },
+    {
+      "index": 98,
+      "word": "no",
+      "start": 39.42,
+      "end": 39.54
+    },
+    {
+      "index": 99,
+      "word": "controlar.",
+      "start": 39.54,
+      "end": 39.98
+    },
+    {
+      "index": 100,
+      "word": "Y",
+      "start": 40.92,
+      "end": 41.04
+    },
+    {
+      "index": 101,
+      "word": "si",
+      "start": 41.04,
+      "end": 41.12
+    },
+    {
+      "index": 102,
+      "word": "sientes",
+      "start": 41.12,
+      "end": 41.4
+    },
+    {
+      "index": 103,
+      "word": "incomodidad,",
+      "start": 41.4,
+      "end": 42.08
+    },
+    {
+      "index": 104,
+      "word": "abre",
+      "start": 42.38,
+      "end": 42.54
+    },
+    {
+      "index": 105,
+      "word": "los",
+      "start": 42.54,
+      "end": 42.74
+    },
+    {
+      "index": 106,
+      "word": "ojos,",
+      "start": 42.74,
+      "end": 43.02
+    },
+    {
+      "index": 107,
+      "word": "respira",
+      "start": 43.46,
+      "end": 43.9
+    },
+    {
+      "index": 108,
+      "word": "y",
+      "start": 43.9,
+      "end": 44.06
+    },
+    {
+      "index": 109,
+      "word": "vuelve",
+      "start": 44.06,
+      "end": 44.38
+    },
+    {
+      "index": 110,
+      "word": "a",
+      "start": 44.38,
+      "end": 44.44
+    },
+    {
+      "index": 111,
+      "word": "tu",
+      "start": 44.44,
+      "end": 44.54
+    },
+    {
+      "index": 112,
+      "word": "presente.",
+      "start": 44.54,
+      "end": 44.82
+    },
+    {
+      "index": 113,
+      "word": "El",
+      "start": 45.88,
+      "end": 45.98
+    },
+    {
+      "index": 114,
+      "word": "miedo",
+      "start": 45.98,
+      "end": 46.2
+    },
+    {
+      "index": 115,
+      "word": "no",
+      "start": 46.2,
+      "end": 46.48
+    },
+    {
+      "index": 116,
+      "word": "es",
+      "start": 46.48,
+      "end": 46.66
+    },
+    {
+      "index": 117,
+      "word": "una",
+      "start": 46.66,
+      "end": 46.82
+    },
+    {
+      "index": 118,
+      "word": "señal",
+      "start": 46.82,
+      "end": 47.2
+    },
+    {
+      "index": 119,
+      "word": "para",
+      "start": 47.2,
+      "end": 47.36
+    },
+    {
+      "index": 120,
+      "word": "huir.",
+      "start": 47.36,
+      "end": 47.72
+    },
+    {
+      "index": 121,
+      "word": "Es",
+      "start": 48.56,
+      "end": 48.7
+    },
+    {
+      "index": 122,
+      "word": "una",
+      "start": 48.7,
+      "end": 48.82
+    },
+    {
+      "index": 123,
+      "word": "invitación",
+      "start": 48.82,
+      "end": 49.26
+    },
+    {
+      "index": 124,
+      "word": "a",
+      "start": 49.26,
+      "end": 49.42
+    },
+    {
+      "index": 125,
+      "word": "acercarte",
+      "start": 49.42,
+      "end": 49.9
+    },
+    {
+      "index": 126,
+      "word": "despacio,",
+      "start": 49.9,
+      "end": 50.36
+    },
+    {
+      "index": 127,
+      "word": "con",
+      "start": 50.78,
+      "end": 50.84
+    },
+    {
+      "index": 128,
+      "word": "respeto",
+      "start": 50.84,
+      "end": 51.32
+    },
+    {
+      "index": 129,
+      "word": "y",
+      "start": 51.32,
+      "end": 51.46
+    },
+    {
+      "index": 130,
+      "word": "el",
+      "start": 51.46,
+      "end": 51.58
+    },
+    {
+      "index": 131,
+      "word": "corazón",
+      "start": 51.58,
+      "end": 51.94
+    },
+    {
+      "index": 132,
+      "word": "sereno.",
+      "start": 51.94,
+      "end": 52.4
+    },
+    {
+      "index": 133,
+      "word": "Cuando",
+      "start": 53.18,
+      "end": 53.38
+    },
+    {
+      "index": 134,
+      "word": "el",
+      "start": 53.38,
+      "end": 53.54
+    },
+    {
+      "index": 135,
+      "word": "temor",
+      "start": 53.54,
+      "end": 53.76
+    },
+    {
+      "index": 136,
+      "word": "se",
+      "start": 53.76,
+      "end": 53.9
+    },
+    {
+      "index": 137,
+      "word": "aquieta,",
+      "start": 53.9,
+      "end": 54.26
+    },
+    {
+      "index": 138,
+      "word": "queda",
+      "start": 54.54,
+      "end": 54.68
+    },
+    {
+      "index": 139,
+      "word": "espacio",
+      "start": 54.68,
+      "end": 55.12
+    },
+    {
+      "index": 140,
+      "word": "para",
+      "start": 55.12,
+      "end": 55.34
+    },
+    {
+      "index": 141,
+      "word": "escuchar",
+      "start": 55.34,
+      "end": 55.74
+    },
+    {
+      "index": 142,
+      "word": "en",
+      "start": 55.74,
+      "end": 55.86
+    },
+    {
+      "index": 143,
+      "word": "paz.",
+      "start": 55.86,
+      "end": 56.0
+    }
+  ]
+}
