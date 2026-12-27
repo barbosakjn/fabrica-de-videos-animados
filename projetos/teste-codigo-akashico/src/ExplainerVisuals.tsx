@@ -509,41 +509,37 @@ const ThreePillarsVisual: React.FC<{ localFrame: number; fps: number }> = ({ loc
   );
 };
 
-// 8. Closing Radiant Vitral + Open Book Reflective Emblem (NO CTA)
+// 8. Closing Pointed Cathedral Arch + Open Book Reflective Emblem (NO wheel, NO symbols, NO CTA)
 const ClosingVitralVisual: React.FC<{ frame: number }> = ({ frame }) => {
-  const rot = frame * 0.25;
   const pulse = interpolate(Math.sin(frame * 0.09), [-1, 1], [0.92, 1.06]);
   return (
     <svg width="820" height="360" viewBox="0 0 820 360">
       <defs>
         <radialGradient id="closingGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#F8D882" stopOpacity="0.45" />
+          <stop offset="0%" stopColor="#F8D882" stopOpacity="0.48" />
           <stop offset="100%" stopColor="#F8D882" stopOpacity="0" />
         </radialGradient>
       </defs>
-      <circle cx="410" cy="160" r={150 * pulse} fill="url(#closingGlow)" />
-      {/* Rotating Vitral Rose */}
-      <g transform={`translate(410, 160) rotate(${rot})`} opacity="0.7">
-        <circle r="118" fill="none" stroke={GOLD} strokeWidth="2.5" />
-        <circle r="84" fill="none" stroke={GOLD} strokeWidth="1.6" strokeDasharray="6 8" />
-        {Array.from({ length: 8 }).map((_, i) => (
-          <line
-            key={i}
-            x1="0"
-            y1="-84"
-            x2="0"
-            y2="-118"
-            stroke={GOLD}
-            strokeWidth="2.2"
-            transform={`rotate(${i * 45})`}
-          />
-        ))}
-      </g>
+      <circle cx="410" cy="160" r={155 * pulse} fill="url(#closingGlow)" />
+      {/* Pointed Gothic Arch Window silhouette (pure architectural geometry, no spoked wheel) */}
+      <path
+        d="M 290 265 L 290 135 Q 290 52 410 26 Q 530 52 530 135 L 530 265 Z"
+        fill="rgba(244,201,103,0.08)"
+        stroke={GOLD}
+        strokeWidth="2.8"
+      />
+      <path
+        d="M 308 255 L 308 140 Q 308 70 410 46 Q 512 70 512 140 L 512 255"
+        fill="none"
+        stroke={GOLD}
+        strokeWidth="1.4"
+        opacity="0.65"
+      />
       {/* Center Open Book silhouette */}
-      <g transform="translate(410, 168)">
-        <path d="M -68 24 Q -34 10 0 26 L 0 -32 Q -34 -46 -64 -30 Z" fill="#102552" stroke={GOLD} strokeWidth="3" />
-        <path d="M 68 24 Q 34 10 0 26 L 0 -32 Q 34 -46 64 -30 Z" fill="#163066" stroke={GOLD} strokeWidth="3" />
-        <line x1="0" y1="-32" x2="0" y2="26" stroke={GOLD} strokeWidth="3" />
+      <g transform="translate(410, 178)">
+        <path d="M -76 28 Q -38 12 0 30 L 0 -36 Q -38 -52 -72 -34 Z" fill="#102552" stroke={GOLD} strokeWidth="3.2" />
+        <path d="M 76 28 Q 38 12 0 30 L 0 -36 Q 38 -52 72 -34 Z" fill="#163066" stroke={GOLD} strokeWidth="3.2" />
+        <line x1="0" y1="-36" x2="0" y2="30" stroke={GOLD} strokeWidth="3.2" />
       </g>
       <text
         x="410"
