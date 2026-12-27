@@ -1,0 +1,710 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1573,
+  "durationSeconds": 52.4333,
+  "audioSeconds": 52.416,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-miedo-puerta.jpg",
+      "startFrame": 0,
+      "endFrame": 76,
+      "start": 0.0,
+      "end": 2.5333,
+      "plan": "médio (diante da porta fechada)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.685
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-temor-detiene.jpg",
+      "startFrame": 76,
+      "endFrame": 186,
+      "start": 2.5333,
+      "end": 6.2,
+      "plan": "médio (temor que detém)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.665
+      },
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 7,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-bien-sentirlo.jpg",
+      "startFrame": 186,
+      "endFrame": 239,
+      "start": 6.2,
+      "end": 7.9667,
+      "plan": "close (aceitar o sentimento)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.85,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 18,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-escuchamos.jpg",
+      "startFrame": 239,
+      "endFrame": 303,
+      "start": 7.9667,
+      "end": 10.1,
+      "plan": "médio (ouvindo junto à janela)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 22,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-que-encontrar.jpg",
+      "startFrame": 303,
+      "endFrame": 363,
+      "start": 10.1,
+      "end": 12.1,
+      "plan": "médio (diante do desconhecido)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.775,
+        "y": 0.515
+      },
+      "rays": null,
+      "transitionIn": "corte seco",
+      "fromWord": 31,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-oracion.jpg",
+      "startFrame": 363,
+      "endFrame": 453,
+      "start": 12.1,
+      "end": 15.1,
+      "plan": "médio (oração)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 37,
+      "punch": true
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il12-ora-proteccion.jpg",
+      "startFrame": 453,
+      "endFrame": 518,
+      "start": 15.1,
+      "end": 17.2667,
+      "plan": "médio (silêncio e encontro)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 48,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il07-tres-pasos.jpg",
+      "startFrame": 518,
+      "endFrame": 608,
+      "start": 17.2667,
+      "end": 20.2667,
+      "plan": "médio (três velas)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.765,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.45,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 53,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il08-reconoce-miedo.jpg",
+      "startFrame": 608,
+      "endFrame": 691,
+      "start": 20.2667,
+      "end": 23.0333,
+      "plan": "médio (reconhecer o medo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 60,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il09-quiero-aprender.jpg",
+      "startFrame": 691,
+      "endFrame": 772,
+      "start": 23.0333,
+      "end": 25.7333,
+      "plan": "médio (escrever com sinceridade)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.865,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 66,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il10-espacio-paz.jpg",
+      "startFrame": 772,
+      "endFrame": 854,
+      "start": 25.7333,
+      "end": 28.4667,
+      "plan": "médio (preparar espaço de paz)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.575
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 73,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il11-enciende-vela.jpg",
+      "startFrame": 854,
+      "endFrame": 977,
+      "start": 28.4667,
+      "end": 32.5667,
+      "plan": "close (acender a vela)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.815,
+        "y": 0.515
+      },
+      "rays": null,
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 79,
+      "punch": true
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-intencion-limpia.jpg",
+      "startFrame": 977,
+      "endFrame": 1058,
+      "start": 32.5667,
+      "end": 35.2667,
+      "plan": "aberto (entrar com intenção limpa)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.075,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.15,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 90,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-comprender.jpg",
+      "startFrame": 1058,
+      "endFrame": 1167,
+      "start": 35.2667,
+      "end": 38.9,
+      "plan": "close (compreender)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 96,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-presente.jpg",
+      "startFrame": 1167,
+      "endFrame": 1262,
+      "start": 38.9,
+      "end": 42.0667,
+      "plan": "médio (voltar ao presente)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 104,
+      "punch": false
+    },
+    {
+      "id": 16,
+      "type": "illustration",
+      "src": "il16-no-huir.jpg",
+      "startFrame": 1262,
+      "endFrame": 1332,
+      "start": 42.0667,
+      "end": 44.4,
+      "plan": "aberto (permanecer, não fugir)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.775,
+        "y": 0.415
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 113,
+      "punch": true
+    },
+    {
+      "id": 17,
+      "type": "illustration",
+      "src": "il17-acercarte.jpg",
+      "startFrame": 1332,
+      "endFrame": 1464,
+      "start": 44.4,
+      "end": 48.8,
+      "plan": "médio (aproximar-se devagar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.475
+      },
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 121,
+      "punch": false
+    },
+    {
+      "id": 18,
+      "type": "illustration",
+      "src": "il18-escuchar-paz.jpg",
+      "startFrame": 1464,
+      "endFrame": 1573,
+      "start": 48.8,
+      "end": 52.4333,
+      "plan": "médio (escutar em paz)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 133,
+      "punch": false
+    }
+  ],
+  "shakes": [
+    {
+      "at": 12.22,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero abrir tus Registros Akáshicos puede ser un momento de oración...'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 17.3,
+      "end": 20.35,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Reconoce, prepara\ny entra con intención limpia.",
+      "highlight": "intención limpia"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 2.5333,
+      "label": "¿TE DA MIEDO?",
+      "color": "white"
+    },
+    {
+      "start": 2.5333,
+      "end": 6.2,
+      "label": "EL TEMOR DETIENE",
+      "color": "red"
+    },
+    {
+      "start": 6.2,
+      "end": 7.9667,
+      "label": "ESTÁ BIEN SENTIRLO",
+      "color": "white"
+    },
+    {
+      "start": 7.9667,
+      "end": 10.1,
+      "label": "DE DÓNDE NACE",
+      "color": "white"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "label": "QUÉ ENCONTRAR",
+      "color": "white"
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "start": 15.1,
+      "end": 17.2667,
+      "label": "ENCUENTRO CON DIOS",
+      "color": "white"
+    },
+    {
+      "start": 17.2667,
+      "end": 20.2667,
+      "label": "TRES PASOS",
+      "color": "white"
+    },
+    {
+      "start": 20.2667,
+      "end": 23.0333,
+      "label": "RECONOCE EL MIEDO",
+      "color": "white"
+    },
+    {
+      "start": 23.0333,
+      "end": 25.7333,
+      "label": "QUIERO APRENDER",
+      "color": "white"
+    },
+    {
+      "start": 25.7333,
+      "end": 28.4667,
+      "label": "UN ESPACIO DE PAZ",
+      "color": "white"
+    },
+    {
+      "start": 28.4667,
+      "end": 32.5667,
+      "label": "ENCIENDE UNA VELA",
+      "color": "white"
+    },
+    {
+      "start": 32.5667,
+      "end": 35.2667,
+      "label": "INTENCIÓN LIMPIA",
+      "color": "white"
+    },
+    {
+      "start": 35.2667,
+      "end": 38.9,
+      "label": "PIDE COMPRENDER",
+      "color": "white"
+    },
+    {
+      "start": 38.9,
+      "end": 42.0667,
+      "label": "VUELVE AL PRESENTE",
+      "color": "white"
+    },
+    {
+      "start": 42.0667,
+      "end": 44.4,
+      "label": "NO ES PARA HUIR",
+      "color": "red"
+    },
+    {
+      "start": 44.4,
+      "end": 48.8,
+      "label": "ACÉRCATE DESPACIO",
+      "color": "white"
+    },
+    {
+      "start": 48.8,
+      "end": 52.4333,
+      "label": "ESCUCHAR EN PAZ",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "miedo",
+    "registros",
+    "akáshicos",
+    "temor",
+    "oración",
+    "silencio",
+    "dios",
+    "pasos",
+    "paz",
+    "vela",
+    "protección",
+    "claridad",
+    "intención",
+    "comprender",
+    "presente",
+    "corazón",
+    "sereno"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

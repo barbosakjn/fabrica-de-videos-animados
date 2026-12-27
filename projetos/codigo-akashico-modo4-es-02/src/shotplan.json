@@ -1,0 +1,304 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-miedo-puerta.jpg",
+      "fromWord": 0,
+      "plan": "médio (diante da porta fechada)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.685
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "¿TE DA MIEDO?",
+      "color": "white"
+    },
+    {
+      "src": "il02-temor-detiene.jpg",
+      "fromWord": 7,
+      "plan": "médio (temor que detém)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.665
+      },
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "EL TEMOR DETIENE",
+      "color": "red"
+    },
+    {
+      "src": "il03-bien-sentirlo.jpg",
+      "fromWord": 18,
+      "plan": "close (aceitar o sentimento)",
+      "candle": null,
+      "rays": {
+        "x": 0.85,
+        "y": 0
+      },
+      "label": "ESTÁ BIEN SENTIRLO",
+      "color": "white"
+    },
+    {
+      "src": "il04-escuchamos.jpg",
+      "fromWord": 22,
+      "plan": "médio (ouvindo junto à janela)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "DE DÓNDE NACE",
+      "color": "white"
+    },
+    {
+      "src": "il05-que-encontrar.jpg",
+      "fromWord": 31,
+      "plan": "médio (diante do desconhecido)",
+      "candle": {
+        "x": 0.775,
+        "y": 0.515
+      },
+      "rays": null,
+      "label": "QUÉ ENCONTRAR",
+      "color": "white"
+    },
+    {
+      "src": "il06-oracion.jpg",
+      "fromWord": 37,
+      "plan": "médio (oração)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il12-ora-proteccion.jpg",
+      "fromWord": 48,
+      "plan": "médio (silêncio e encontro)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ENCUENTRO CON DIOS",
+      "color": "white"
+    },
+    {
+      "src": "il07-tres-pasos.jpg",
+      "fromWord": 53,
+      "plan": "médio (três velas)",
+      "candle": {
+        "x": 0.765,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.45,
+        "y": 0
+      },
+      "label": "TRES PASOS",
+      "color": "white"
+    },
+    {
+      "src": "il08-reconoce-miedo.jpg",
+      "fromWord": 60,
+      "plan": "médio (reconhecer o medo)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.655
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "RECONOCE EL MIEDO",
+      "color": "white"
+    },
+    {
+      "src": "il09-quiero-aprender.jpg",
+      "fromWord": 66,
+      "plan": "médio (escrever com sinceridade)",
+      "candle": {
+        "x": 0.865,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "QUIERO APRENDER",
+      "color": "white"
+    },
+    {
+      "src": "il10-espacio-paz.jpg",
+      "fromWord": 73,
+      "plan": "médio (preparar espaço de paz)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.575
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "UN ESPACIO DE PAZ",
+      "color": "white"
+    },
+    {
+      "src": "il11-enciende-vela.jpg",
+      "fromWord": 79,
+      "plan": "close (acender a vela)",
+      "candle": {
+        "x": 0.815,
+        "y": 0.515
+      },
+      "rays": null,
+      "label": "ENCIENDE UNA VELA",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il13-intencion-limpia.jpg",
+      "fromWord": 90,
+      "plan": "aberto (entrar com intenção limpa)",
+      "candle": {
+        "x": 0.075,
+        "y": 0.545
+      },
+      "rays": {
+        "x": 0.15,
+        "y": 0
+      },
+      "label": "INTENCIÓN LIMPIA",
+      "color": "white"
+    },
+    {
+      "src": "il14-comprender.jpg",
+      "fromWord": 96,
+      "plan": "close (compreender)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "PIDE COMPRENDER",
+      "color": "white"
+    },
+    {
+      "src": "il15-presente.jpg",
+      "fromWord": 104,
+      "plan": "médio (voltar ao presente)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "VUELVE AL PRESENTE",
+      "color": "white"
+    },
+    {
+      "src": "il16-no-huir.jpg",
+      "fromWord": 113,
+      "plan": "aberto (permanecer, não fugir)",
+      "candle": {
+        "x": 0.775,
+        "y": 0.415
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "NO ES PARA HUIR",
+      "color": "red",
+      "punch": true
+    },
+    {
+      "src": "il17-acercarte.jpg",
+      "fromWord": 121,
+      "plan": "médio (aproximar-se devagar)",
+      "candle": {
+        "x": 0.885,
+        "y": 0.475
+      },
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "ACÉRCATE DESPACIO",
+      "color": "white"
+    },
+    {
+      "src": "il18-escuchar-paz.jpg",
+      "fromWord": 133,
+      "plan": "médio (escutar em paz)",
+      "candle": {
+        "x": 0.905,
+        "y": 0.615
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ESCUCHAR EN PAZ",
+      "color": "white"
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 37,
+      "note": "virada: 'Pero abrir tus Registros Akáshicos puede ser un momento de oración...'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 53,
+      "toWord": 60,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES PASOS",
+      "body": "Reconoce, prepara\ny entra con intención limpia.",
+      "highlight": "intención limpia"
+    }
+  ],
+  "captionKeywordsGold": [
+    "miedo",
+    "registros",
+    "akáshicos",
+    "temor",
+    "oración",
+    "silencio",
+    "dios",
+    "pasos",
+    "paz",
+    "vela",
+    "protección",
+    "claridad",
+    "intención",
+    "comprender",
+    "presente",
+    "corazón",
+    "sereno"
+  ]
+}
