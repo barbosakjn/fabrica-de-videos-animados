@@ -1,0 +1,573 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1593,
+  "durationSeconds": 53.1,
+  "audioSeconds": 53.088,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-bloqueos.jpg",
+      "startFrame": 0,
+      "endFrame": 109,
+      "start": 0.0,
+      "end": 3.6333,
+      "plan": "plano aberto (mesa de trabalho, sensação de bloqueio)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-porque.jpg",
+      "startFrame": 109,
+      "endFrame": 219,
+      "start": 3.6333,
+      "end": 7.3,
+      "plan": "close (rosto intrigado)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 13,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-vuelve.jpg",
+      "startFrame": 219,
+      "endFrame": 355,
+      "start": 7.3,
+      "end": 11.8333,
+      "plan": "corpo inteiro na porta (olha de volta ao mesmo cômodo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 26,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-formula.jpg",
+      "startFrame": 355,
+      "endFrame": 464,
+      "start": 11.8333,
+      "end": 15.4667,
+      "plan": "médio (fecha o livro de contas e o afasta)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 37,
+      "punch": true
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-dinero.jpg",
+      "startFrame": 464,
+      "endFrame": 552,
+      "start": 15.4667,
+      "end": 18.4,
+      "plan": "plongée (bolsa e moedas ao lado do caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 49,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-oracion.jpg",
+      "startFrame": 552,
+      "endFrame": 640,
+      "start": 18.4,
+      "end": 21.3333,
+      "plan": "lateral (sentada em oração)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.12,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 58,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-calma.jpg",
+      "startFrame": 640,
+      "endFrame": 743,
+      "start": 21.3333,
+      "end": 24.7667,
+      "plan": "por trás do ombro (observa as notas com calma)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 64,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-patrones.jpg",
+      "startFrame": 743,
+      "endFrame": 872,
+      "start": 24.7667,
+      "end": 29.0667,
+      "plan": "perfil (queixo na mão, reflete sobre padrões)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.65,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 77,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-pasos.jpg",
+      "startFrame": 872,
+      "endFrame": 965,
+      "start": 29.0667,
+      "end": 32.1667,
+      "plan": "corpo inteiro (caminha por um caminho novo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 93,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-control.jpg",
+      "startFrame": 965,
+      "endFrame": 1068,
+      "start": 32.1667,
+      "end": 35.6,
+      "plan": "médio (mãos abertas, solta o controle)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 101,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-silencio.jpg",
+      "startFrame": 1068,
+      "endFrame": 1177,
+      "start": 35.6,
+      "end": 39.2333,
+      "plan": "ângulo lateral baixo (quieta, percebe a luz)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 114,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-pregunta.jpg",
+      "startFrame": 1177,
+      "endFrame": 1284,
+      "start": 39.2333,
+      "end": 42.8,
+      "plan": "médio (escreve uma pergunta no caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 122,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-anota.jpg",
+      "startFrame": 1284,
+      "endFrame": 1405,
+      "start": 42.8,
+      "end": 46.8333,
+      "plan": "três quartos de cima (observa o que anotou, com paciência)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 134,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-claridad.jpg",
+      "startFrame": 1405,
+      "endFrame": 1493,
+      "start": 46.8333,
+      "end": 49.7667,
+      "plan": "médio-aberto (de pé junto à janela, espera com paciência)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 144,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-camino.jpg",
+      "startFrame": 1493,
+      "endFrame": 1593,
+      "start": 49.7667,
+      "end": 53.1,
+      "plan": "plano aberto (caminho entre muros, nova maneira de olhar)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.68,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 154,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 11.96,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero abrir tus Registros Akáshicos...'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 37.24,
+      "end": 41.97,
+      "top": 1372,
+      "height": 246,
+      "title": "EMPIEZA",
+      "body": "Silencio, oración\ny una pregunta honesta.",
+      "highlight": "honesta"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 3.6333,
+      "label": "LOS MISMOS BLOQUEOS",
+      "color": "white"
+    },
+    {
+      "start": 3.6333,
+      "end": 7.3,
+      "label": "¿POR QUÉ VUELVE?",
+      "color": "white"
+    },
+    {
+      "start": 7.3,
+      "end": 11.8333,
+      "label": "LA MISMA SITUACIÓN",
+      "color": "red"
+    },
+    {
+      "start": 11.8333,
+      "end": 15.4667,
+      "label": "NO ES UNA FÓRMULA",
+      "color": "red"
+    },
+    {
+      "start": 15.4667,
+      "end": 18.4,
+      "label": "SIN DINERO FÁCIL",
+      "color": "white"
+    },
+    {
+      "start": 18.4,
+      "end": 21.3333,
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "start": 21.3333,
+      "end": 24.7667,
+      "label": "MIRAR CON CALMA",
+      "color": "white"
+    },
+    {
+      "start": 24.7667,
+      "end": 29.0667,
+      "label": "PATRONES QUE VUELVEN",
+      "color": "white"
+    },
+    {
+      "start": 29.0667,
+      "end": 32.1667,
+      "label": "PASOS NUEVOS",
+      "color": "white"
+    },
+    {
+      "start": 32.1667,
+      "end": 35.6,
+      "label": "SIN CONTROLAR",
+      "color": "white"
+    },
+    {
+      "start": 35.6,
+      "end": 39.2333,
+      "label": "UN MOMENTO DE SILENCIO",
+      "color": "white"
+    },
+    {
+      "start": 39.2333,
+      "end": 42.8,
+      "label": "PREGUNTA HONESTA",
+      "color": "white"
+    },
+    {
+      "start": 42.8,
+      "end": 46.8333,
+      "label": "ANOTA Y OBSERVA",
+      "color": "white"
+    },
+    {
+      "start": 46.8333,
+      "end": 49.7667,
+      "label": "SIN PRISA",
+      "color": "white"
+    },
+    {
+      "start": 49.7667,
+      "end": 53.1,
+      "label": "UNA NUEVA MIRADA",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "bloqueos",
+    "trabajo",
+    "economía",
+    "registros",
+    "akáshicos",
+    "oración",
+    "silencio",
+    "patrones",
+    "discernimiento",
+    "pasos",
+    "comprender",
+    "pregunta",
+    "paciencia",
+    "claridad",
+    "camino"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

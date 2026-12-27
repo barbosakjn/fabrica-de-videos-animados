@@ -1,0 +1,229 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shakes": [
+    {
+      "atWord": 37,
+      "note": "virada: 'Pero abrir tus Registros Akáshicos...'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 116,
+      "toWord": 133,
+      "top": 1372,
+      "height": 246,
+      "title": "EMPIEZA",
+      "body": "Silencio, oración\ny una pregunta honesta.",
+      "highlight": "honesta"
+    }
+  ],
+  "captionKeywordsGold": [
+    "bloqueos",
+    "trabajo",
+    "economía",
+    "registros",
+    "akáshicos",
+    "oración",
+    "silencio",
+    "patrones",
+    "discernimiento",
+    "pasos",
+    "comprender",
+    "pregunta",
+    "paciencia",
+    "claridad",
+    "camino"
+  ],
+  "shots": [
+    {
+      "src": "il01-bloqueos.jpg",
+      "fromWord": 0,
+      "plan": "plano aberto (mesa de trabalho, sensação de bloqueio)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "LOS MISMOS BLOQUEOS",
+      "color": "white"
+    },
+    {
+      "src": "il02-porque.jpg",
+      "fromWord": 13,
+      "plan": "close (rosto intrigado)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "¿POR QUÉ VUELVE?",
+      "color": "white"
+    },
+    {
+      "src": "il03-vuelve.jpg",
+      "fromWord": 26,
+      "plan": "corpo inteiro na porta (olha de volta ao mesmo cômodo)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "LA MISMA SITUACIÓN",
+      "color": "red"
+    },
+    {
+      "src": "il04-formula.jpg",
+      "fromWord": 37,
+      "plan": "médio (fecha o livro de contas e o afasta)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "NO ES UNA FÓRMULA",
+      "color": "red",
+      "punch": true
+    },
+    {
+      "src": "il05-dinero.jpg",
+      "fromWord": 49,
+      "plan": "plongée (bolsa e moedas ao lado do caderno)",
+      "candle": null,
+      "rays": {
+        "x": 0.8,
+        "y": 0
+      },
+      "label": "SIN DINERO FÁCIL",
+      "color": "white"
+    },
+    {
+      "src": "il06-oracion.jpg",
+      "fromWord": 58,
+      "plan": "lateral (sentada em oração)",
+      "candle": {
+        "x": 0.12,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "src": "il07-calma.jpg",
+      "fromWord": 64,
+      "plan": "por trás do ombro (observa as notas com calma)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "MIRAR CON CALMA",
+      "color": "white"
+    },
+    {
+      "src": "il08-patrones.jpg",
+      "fromWord": 77,
+      "plan": "perfil (queixo na mão, reflete sobre padrões)",
+      "candle": null,
+      "rays": {
+        "x": 0.65,
+        "y": 0
+      },
+      "label": "PATRONES QUE VUELVEN",
+      "color": "white"
+    },
+    {
+      "src": "il09-pasos.jpg",
+      "fromWord": 93,
+      "plan": "corpo inteiro (caminha por um caminho novo)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "PASOS NUEVOS",
+      "color": "white"
+    },
+    {
+      "src": "il10-control.jpg",
+      "fromWord": 101,
+      "plan": "médio (mãos abertas, solta o controle)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "SIN CONTROLAR",
+      "color": "white"
+    },
+    {
+      "src": "il11-silencio.jpg",
+      "fromWord": 114,
+      "plan": "ângulo lateral baixo (quieta, percebe a luz)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "UN MOMENTO DE SILENCIO",
+      "color": "white"
+    },
+    {
+      "src": "il12-pregunta.jpg",
+      "fromWord": 122,
+      "plan": "médio (escreve uma pergunta no caderno)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "PREGUNTA HONESTA",
+      "color": "white"
+    },
+    {
+      "src": "il13-anota.jpg",
+      "fromWord": 134,
+      "plan": "três quartos de cima (observa o que anotou, com paciência)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "ANOTA Y OBSERVA",
+      "color": "white"
+    },
+    {
+      "src": "il14-claridad.jpg",
+      "fromWord": 144,
+      "plan": "médio-aberto (de pé junto à janela, espera com paciência)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "SIN PRISA",
+      "color": "white"
+    },
+    {
+      "src": "il15-camino.jpg",
+      "fromWord": 154,
+      "plan": "plano aberto (caminho entre muros, nova maneira de olhar)",
+      "candle": null,
+      "rays": {
+        "x": 0.68,
+        "y": 0
+      },
+      "label": "UNA NUEVA MIRADA",
+      "color": "white",
+      "punch": true
+    }
+  ]
+}
