@@ -1,0 +1,647 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1643,
+  "durationSeconds": 54.7667,
+  "audioSeconds": 54.744,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-direccion.jpg",
+      "startFrame": 0,
+      "endFrame": 86,
+      "start": 0.0,
+      "end": 2.8667,
+      "plan": "médio (de pé junto à janela, sem direção)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-proposito.jpg",
+      "startFrame": 86,
+      "endFrame": 170,
+      "start": 2.8667,
+      "end": 5.6667,
+      "plan": "médio (queixo na mão, pensa no que perguntar)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 12,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-prediccion.jpg",
+      "startFrame": 170,
+      "endFrame": 269,
+      "start": 5.6667,
+      "end": 8.9667,
+      "plan": "médio (folheia um livro, sem buscar previsão)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 18,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-mapa.jpg",
+      "startFrame": 269,
+      "endFrame": 365,
+      "start": 8.9667,
+      "end": 12.1667,
+      "plan": "médio (caderno fechado sobre a mesa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 27,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-respeto.jpg",
+      "startFrame": 365,
+      "endFrame": 495,
+      "start": 12.1667,
+      "end": 16.5,
+      "plan": "médio (escreve uma pergunta com respeito)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 36,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-dones.jpg",
+      "startFrame": 495,
+      "endFrame": 571,
+      "start": 16.5,
+      "end": 19.0333,
+      "plan": "médio (mão no peito, olha para cima)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 46,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-paz.jpg",
+      "startFrame": 571,
+      "endFrame": 709,
+      "start": 19.0333,
+      "end": 23.6333,
+      "plan": "médio (oferece uma xícara, gesto de serviço)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 54,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-destino.jpg",
+      "startFrame": 709,
+      "endFrame": 797,
+      "start": 23.6333,
+      "end": 26.5667,
+      "plan": "médio (livro fechado, sem buscar o destino)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 70,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-certezas.jpg",
+      "startFrame": 797,
+      "endFrame": 874,
+      "start": 26.5667,
+      "end": 29.1333,
+      "plan": "médio (tensa, mãos sobre o caderno)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 80,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-oracion.jpg",
+      "startFrame": 874,
+      "endFrame": 964,
+      "start": 29.1333,
+      "end": 32.1333,
+      "plan": "médio (oração simples em silêncio)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 86,
+      "punch": true
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-claridad.jpg",
+      "startFrame": 964,
+      "endFrame": 1108,
+      "start": 32.1333,
+      "end": 36.9333,
+      "plan": "médio (anota o que surge)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 95,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-discernimiento.jpg",
+      "startFrame": 1108,
+      "endFrame": 1206,
+      "start": 36.9333,
+      "end": 40.2,
+      "plan": "médio (relê as notas com a mão no peito)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 107,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-pasos.jpg",
+      "startFrame": 1206,
+      "endFrame": 1328,
+      "start": 40.2,
+      "end": 44.2667,
+      "plan": "médio (olhar sincero, conversa)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 116,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-servicio.jpg",
+      "startFrame": 1328,
+      "endFrame": 1409,
+      "start": 44.2667,
+      "end": 46.9667,
+      "plan": "médio (mão sobre o caderno fechado, decisão)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 126,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-luz.jpg",
+      "startFrame": 1409,
+      "endFrame": 1556,
+      "start": 46.9667,
+      "end": 51.8667,
+      "plan": "médio (de pé no corredor, luz do próximo passo; reenquadrado para manter o rosto)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 298,
+        "yTo": 222
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 133,
+      "punch": false
+    },
+    {
+      "id": 16,
+      "type": "illustration",
+      "src": "il16-voz.jpg",
+      "startFrame": 1556,
+      "endFrame": 1643,
+      "start": 51.8667,
+      "end": 54.7667,
+      "plan": "médio (escuta em voz baixa, caderno junto ao peito)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 148,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 29.24,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Mejor entra en silencio y haz una oración sencilla.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 17.5,
+      "end": 21.31,
+      "top": 1372,
+      "height": 246,
+      "title": "PREGUNTAS",
+      "body": "¿Qué dones ya viven en mí?\n¿Qué me da paz al servir?",
+      "highlight": "dones"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 2.8667,
+      "label": "TE FALTA DIRECCIÓN",
+      "color": "white"
+    },
+    {
+      "start": 2.8667,
+      "end": 5.6667,
+      "label": "DESCUBRIR TU PROPÓSITO",
+      "color": "white"
+    },
+    {
+      "start": 5.6667,
+      "end": 8.9667,
+      "label": "SIN PREDICCIÓN LISTA",
+      "color": "red"
+    },
+    {
+      "start": 8.9667,
+      "end": 12.1667,
+      "label": "NO ES UN MAPA CERRADO",
+      "color": "white"
+    },
+    {
+      "start": 12.1667,
+      "end": 16.5,
+      "label": "PREGUNTAS ABIERTAS",
+      "color": "white"
+    },
+    {
+      "start": 16.5,
+      "end": 19.0333,
+      "label": "¿QUÉ DONES VIVEN EN MÍ?",
+      "color": "white"
+    },
+    {
+      "start": 19.0333,
+      "end": 23.6333,
+      "label": "PAZ AL SERVIR",
+      "color": "white"
+    },
+    {
+      "start": 23.6333,
+      "end": 26.5667,
+      "label": "NO BUSQUES EL DESTINO",
+      "color": "red"
+    },
+    {
+      "start": 26.5667,
+      "end": 29.1333,
+      "label": "BUSCAR CERTEZAS",
+      "color": "red"
+    },
+    {
+      "start": 29.1333,
+      "end": 32.1333,
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white"
+    },
+    {
+      "start": 32.1333,
+      "end": 36.9333,
+      "label": "CLARIDAD, NO CONTROL",
+      "color": "white"
+    },
+    {
+      "start": 36.9333,
+      "end": 40.2,
+      "label": "DISCERNIMIENTO",
+      "color": "white"
+    },
+    {
+      "start": 40.2,
+      "end": 44.2667,
+      "label": "PASOS CONCRETOS",
+      "color": "white"
+    },
+    {
+      "start": 44.2667,
+      "end": 46.9667,
+      "label": "SERVICIO Y DECISIÓN",
+      "color": "white"
+    },
+    {
+      "start": 46.9667,
+      "end": 51.8667,
+      "label": "LUZ DEL SIGUIENTE PASO",
+      "color": "white"
+    },
+    {
+      "start": 51.8667,
+      "end": 54.7667,
+      "label": "EN VOZ BAJA",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "dirección",
+    "registros",
+    "akáshicos",
+    "propósito",
+    "predicción",
+    "mapa",
+    "respeto",
+    "preguntas",
+    "dones",
+    "paz",
+    "paso",
+    "destino",
+    "certezas",
+    "silencio",
+    "oración",
+    "claridad",
+    "discernimiento",
+    "servicio",
+    "luz",
+    "baja"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

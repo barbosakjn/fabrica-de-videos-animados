@@ -1,0 +1,285 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-direccion.jpg",
+      "fromWord": 0,
+      "plan": "médio (de pé junto à janela, sem direção)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "TE FALTA DIRECCIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il02-proposito.jpg",
+      "fromWord": 12,
+      "plan": "médio (queixo na mão, pensa no que perguntar)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "DESCUBRIR TU PROPÓSITO",
+      "color": "white"
+    },
+    {
+      "src": "il03-prediccion.jpg",
+      "fromWord": 18,
+      "plan": "médio (folheia um livro, sem buscar previsão)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SIN PREDICCIÓN LISTA",
+      "color": "red"
+    },
+    {
+      "src": "il04-mapa.jpg",
+      "fromWord": 27,
+      "plan": "médio (caderno fechado sobre a mesa)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO ES UN MAPA CERRADO",
+      "color": "white"
+    },
+    {
+      "src": "il05-respeto.jpg",
+      "fromWord": 36,
+      "plan": "médio (escreve uma pergunta com respeito)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "PREGUNTAS ABIERTAS",
+      "color": "white"
+    },
+    {
+      "src": "il06-dones.jpg",
+      "fromWord": 46,
+      "plan": "médio (mão no peito, olha para cima)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "¿QUÉ DONES VIVEN EN MÍ?",
+      "color": "white"
+    },
+    {
+      "src": "il07-paz.jpg",
+      "fromWord": 54,
+      "plan": "médio (oferece uma xícara, gesto de serviço)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "PAZ AL SERVIR",
+      "color": "white"
+    },
+    {
+      "src": "il08-destino.jpg",
+      "fromWord": 70,
+      "plan": "médio (livro fechado, sem buscar o destino)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO BUSQUES EL DESTINO",
+      "color": "red"
+    },
+    {
+      "src": "il09-certezas.jpg",
+      "fromWord": 80,
+      "plan": "médio (tensa, mãos sobre o caderno)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "BUSCAR CERTEZAS",
+      "color": "red"
+    },
+    {
+      "src": "il10-oracion.jpg",
+      "fromWord": 86,
+      "plan": "médio (oração simples em silêncio)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SILENCIO Y ORACIÓN",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il11-claridad.jpg",
+      "fromWord": 95,
+      "plan": "médio (anota o que surge)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "CLARIDAD, NO CONTROL",
+      "color": "white"
+    },
+    {
+      "src": "il12-discernimiento.jpg",
+      "fromWord": 107,
+      "plan": "médio (relê as notas com a mão no peito)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "DISCERNIMIENTO",
+      "color": "white"
+    },
+    {
+      "src": "il13-pasos.jpg",
+      "fromWord": 116,
+      "plan": "médio (olhar sincero, conversa)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "PASOS CONCRETOS",
+      "color": "white"
+    },
+    {
+      "src": "il14-servicio.jpg",
+      "fromWord": 126,
+      "plan": "médio (mão sobre o caderno fechado, decisão)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "SERVICIO Y DECISIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il15-luz.jpg",
+      "fromWord": 133,
+      "plan": "médio (de pé no corredor, luz do próximo passo; reenquadrado para manter o rosto)",
+      "candle": null,
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "LUZ DEL SIGUIENTE PASO",
+      "color": "white",
+      "reframe": {
+        "dy": 260
+      }
+    },
+    {
+      "src": "il16-voz.jpg",
+      "fromWord": 148,
+      "plan": "médio (escuta em voz baixa, caderno junto ao peito)",
+      "candle": {
+        "x": 0.9,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "EN VOZ BAJA",
+      "color": "white",
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 86,
+      "note": "virada: 'Mejor entra en silencio y haz una oración sencilla.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 48,
+      "toWord": 62,
+      "top": 1372,
+      "height": 246,
+      "title": "PREGUNTAS",
+      "body": "¿Qué dones ya viven en mí?\n¿Qué me da paz al servir?",
+      "highlight": "dones"
+    }
+  ],
+  "captionKeywordsGold": [
+    "dirección",
+    "registros",
+    "akáshicos",
+    "propósito",
+    "predicción",
+    "mapa",
+    "respeto",
+    "preguntas",
+    "dones",
+    "paz",
+    "paso",
+    "destino",
+    "certezas",
+    "silencio",
+    "oración",
+    "claridad",
+    "discernimiento",
+    "servicio",
+    "luz",
+    "baja"
+  ]
+}
