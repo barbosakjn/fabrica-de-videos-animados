@@ -411,26 +411,29 @@
     {
       "id": 15,
       "type": "illustration",
-      "src": "il05-ruido-calma.jpg",
+      "src": "il15-certeza-serena.jpg",
       "startFrame": 1414,
       "endFrame": 1513,
       "start": 47.1333,
       "end": 50.4333,
-      "plan": "médio (certeza) — reenquadrada",
+      "plan": "médio (certeza serena) — ilustração própria",
       "kenBurns": {
-        "scaleFrom": 1.05,
-        "scaleTo": 1.25,
-        "xFrom": -120,
-        "xTo": -20,
-        "yFrom": 58,
-        "yTo": -18
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
       },
       "direction": "zoom-in + pan (-50->50, 38->-38)",
       "candle": {
-        "x": 0.905,
-        "y": 0.615
+        "x": 0.938,
+        "y": 0.545
       },
-      "rays": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0.0
+      },
       "transitionIn": "corte seco",
       "fromWord": 129,
       "punch": false
@@ -521,8 +524,8 @@
     {
       "start": 15.0667,
       "end": 19.5333,
-      "label": "NO ESTÁS CERRADO",
-      "color": "white"
+      "label": "EL RUIDO INTERIOR",
+      "color": "red"
     },
     {
       "start": 19.5333,

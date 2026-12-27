@@ -66,8 +66,8 @@
         "y": 0.615
       },
       "rays": null,
-      "label": "NO ESTÁS CERRADO",
-      "color": "white"
+      "label": "EL RUIDO INTERIOR",
+      "color": "red"
     },
     {
       "src": "il07-prisa.jpg",
@@ -199,21 +199,19 @@
       "punch": true
     },
     {
-      "src": "il05-ruido-calma.jpg",
+      "src": "il15-certeza-serena.jpg",
       "fromWord": 129,
-      "plan": "médio (certeza) — reenquadrada",
+      "plan": "médio (certeza serena) — ilustração própria",
       "candle": {
-        "x": 0.905,
-        "y": 0.615
+        "x": 0.938,
+        "y": 0.545
       },
-      "rays": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0.0
+      },
       "label": "CERTEZA TRANQUILA",
-      "color": "white",
-      "reframe": {
-        "dx": -70,
-        "dy": 20,
-        "zoom": 0.05
-      }
+      "color": "white"
     },
     {
       "src": "il14-respuesta-silencio.jpg",
