@@ -13,6 +13,8 @@ Salvo instrução explícita em contrário do Caio no briefing, todo vídeo novo
 - **Transições dinâmicas com Zoom In e Zoom Out:** cortes ágeis e modernos, alternando Zoom In e Zoom Out entre batidas, com ritmo mais animado, micro-movimento contínuo e animações `spring` enérgicas.
 - **Legenda animada palavra por palavra:** blocos curtos (2–3 palavras) com destaque de cor na palavra falada, sempre dentro da **faixa segura 4:5** (`y = 285` a `1635`).
 - **3 modos de vídeo com motion mantidos:** (1) `Motion + Mascote`, (2) `Motion + Explainer`, (3) `Motion + Explainer + Mascote juntos`.
+- **Regra obrigatória de porcentagem de andamento:** sempre informar a porcentagem exata do projeto a cada atualização de marco e sempre que o Caio perguntar (ex.: `Vídeo 1/10 — 15% (roteiro pronto)`, `35% (narração + timestamps)`, `55% (cenas Remotion)`, `85% (renderização MP4)`, `95% (QA + GitHub)`, `100% (entregue)`).
+- **Execução local no Windows (GPU NVIDIA):** consultar `setup-windows.md` na raiz do repositório para clonar, instalar dependências e rodar renders em lote localmente.
 - **Backup obrigatório no GitHub:** toda criação, roteiro, mapa de batidas JSON, código Remotion/explainer ou atualização deste guia deve ser commitada em `barbosakjn/fabrica-de-videos-animados`.
 
 ---
