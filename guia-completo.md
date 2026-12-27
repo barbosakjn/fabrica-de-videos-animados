@@ -49,17 +49,20 @@ O bot trabalha em **qualquer cenário, tema, idioma e visual**, sempre em um des
 - **Legenda:** palavra por palavra em blocos curtos (2–3 palavras) com destaque na palavra falada, dentro da faixa segura 4:5 (`y = 285` a `1635`).
 
 ### B) Documentário Ilustrado (Modo 4 — Remotion + GenerateImage)
+- **Padrão aprovado (v2, 27/12/2026 — referência `projetos/teste-modo4-akashicos-pt/`, commit `2b6f203`):** o Caio aprovou a v2 ("Gostei, fixou bom!"). A v1 (Ken Burns lento, dissolvências, passagens pelo preto e cartões em tela cheia) foi descartada. Código reutilizável do padrão: `projetos/codigo-akashico-modo4-es-01/` (`src/Video.tsx` lê tudo de `src/scenes.json`; `scripts/build_scenes.py` monta o `scenes.json` a partir de `src/shotplan.json`).
 - **Escopo:** 100% agnóstico de tema — funciona para qualquer assunto, nicho ou oferta que peça tom narrativo, documental ou dramático.
-- **Visual:** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena via imagem de referência no `GenerateImage` (**sem** mascote recortado com contorno branco). Ritmo de **~1 plano novo a cada 4–5 s** (ou ~12–15 ilustrações em 60 s e ~25–30 ilustrações em 2 min).
-- **Movimento e transições:** **Ken Burns lento e contínuo** (zoom/pan suave) com dissolvências, passagens pelo preto e clarão pontual de impacto (no lugar do zoom elástico rápido).
-- **Legenda em 2 camadas:**
-  1. Rótulo curto em caixa alta (2–4 palavras, branco ou vermelho de impacto).
-  2. Palavra falada sincronizada **1 por vez** logo abaixo (branco/dourado).
-- **Cartões em código (Remotion puro com fontes serifadas):**
-  - Cartões de pergaminho/papel antigo: dicionário/definição, infográfico/duelo com medalhões, citação datilografada com destaque vermelho e selo, comparativo com ícones `✓`/`✗`.
-  - Cartões pretos de virada com texto vermelho.
-  - Micro-overlays animados: bandeiras, partículas/palavras subindo, título de abertura e gancho de continuação.
-- **Áudio:** narração documental/sóbria (**~170 palavras/min**) via `edge-tts`, Tynk Voice ou ElevenLabs + `faster-whisper`.
+- **Visual:** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena via imagem de referência no `GenerateImage` (**sem** mascote/avatar recortado com contorno branco e sem SVGs simples). Cerca de 1 plano novo a cada **3–4 s** (cortes secos): ~7 planos em 25 s e ~14–16 planos em 50–60 s, com ~12–15 ilustrações por vídeo de 50–60 s (uma ilustração pode voltar mais tarde com outro enquadramento, nunca em planos consecutivos). Inspecionar cada imagem e regenerar as que tiverem defeitos ou elementos proibidos.
+- **As ilustrações ficam 100% do tempo na tela.** **Nunca** sair da imagem para tela cheia de texto ou tela preta: sem cartões em tela cheia, sem cartão preto de virada, sem dissolvências, sem passagens pelo preto e sem fade para preto no final. Quadro 0 já cheio.
+- **Movimento contínuo e perceptível (nunca parar):**
+  - **Ken Burns amplo e linear** em todos os planos, com overscan de 1,5× para nunca mostrar bordas: zoom-in `1.00 → 1.20` alternado com zoom-out `1.22 → 1.03`, combinado com pan diagonal de ~100 px em X e ~72–76 px em Y, invertendo a direção a cada plano.
+  - **Cortes secos (hard cuts)** a cada ~3–4 s, alguns com zoom punch rápido (`1.04 → 1.00` em 3 frames).
+  - **Tremor de impacto** breve na virada dramática (9 frames, ±13 px em X e ±10 px em Y com decaimento exponencial + micro-flash quente de 4 frames), no lugar de fade ou passagem pelo preto.
+- **VFX overlays animados em código (Remotion) por cima de todas as cenas:** partículas douradas/poeira luminosa em 3 profundidades; flicker orgânico de vela/luz quente (halo radial pulsando) posicionado sobre as fontes de luz reais de cada imagem e acompanhando a câmera; feixes de luz volumétricos diagonais deslizando, saindo das janelas/fontes de luz reais; vinheta cinematográfica e granulação de filme.
+- **Cartão de pergaminho (opcional):** somente como **overlay flutuante compacto** no terço inferior, **por cima da ilustração**, sem cobrir o rosto nem a legenda (ex.: y 1372–1618, dentro da faixa segura 4:5). Fontes serifadas (Cinzel no título, Cormorant Garamond itálico no texto, destaque vermelho).
+- **Legenda cinética em 2 camadas** (dentro da faixa segura 4:5, `y = 285` a `1635`; na v2 em y≈1062–1275, acima do pergaminho):
+  1. Rótulo curto em caixa alta (2–4 palavras, Cinzel, branco ou vermelho de impacto `#E63946`).
+  2. Palavra falada sincronizada **1 por vez** logo abaixo (EB Garamond), com "pop" elástico (`scale 0.82 → 1.08 → 1.00`), branca ou dourada `#F5C85B` nas palavras-chave.
+- **Áudio:** narração documental/sóbria (**~170 palavras/min**) com voz feminina documental quando o briefing pedir (PT-BR: `pt-BR-ThalitaMultilingualNeural`; espanhol: `es-MX-DaliaNeural`), via `edge-tts`, Tynk Voice ou ElevenLabs; pausas longas entre frases podem ser encurtadas (~0,5 s) sem acelerar a voz para caber na minutagem. Timestamps com `faster-whisper` (`language` do idioma) + `difflib`.
 - **Duração:** flexível conforme a minutagem que o Caio pedir no briefing.
 
 ### C) Historinha Animada em Qualquer Cenário & Narrativa em 2ª Pessoa com Placar/HUD
@@ -88,18 +91,18 @@ O bot trabalha em **qualquer cenário, tema, idioma e visual**, sempre em um des
 
 ### Etapa 2 — Roteiro (com scoreboard 0–20 até nota 18+)
 - **Modos 1–3 (50–60 s padrão):** ~16 batidas de 2 a 4 s (~140–170 palavras, ~2,7 palavras/s).
-- **Modo 4 (Documentário Ilustrado):** narração documental/sóbria em ~170 palavras/min proporcional à minutagem pedida pelo Caio, marcando momentos de cartões serifados (pergaminho, citação, comparativo, virada preta) e trocas de plano a cada 4–5 s.
+- **Modo 4 (Documentário Ilustrado):** narração documental/sóbria em ~170 palavras/min proporcional à minutagem pedida pelo Caio, marcando a virada dramática (tremor de impacto), eventual pergaminho flutuante compacto e trocas de plano por corte seco a cada 3–4 s.
 - **Regras:** sem depoimento/garantia inventados; em anúncios Meta, sem "você" ligado a atributo pessoal sensível e sem isca de engajamento.
 - **Scoreboard de roteiro (0 a 2 por critério, máx. 20 — só avança com 18+, máx. 3 rodadas):**
   1. Clareza em 5 s · 2. Gancho nos 3 s · 3. Um nível de consciência só · 4. Palavras do público · 5. Para quem é · 6. Vilão/mecanismo · 7. Fecho/CTA bate com objetivo · 8. Cena visual coerente com o modo · 9. Estrutura/ritmo sólido · 10. Limites duros (0 reprova: nada falso, só número real, sem promessa garantida).
 
 ### Etapa 3 — Assets Visuais Robustos (`GenerateImage`)
 - **Modos 1–3:** 3 backgrounds luminosos claros, poses PNG transparentes com contorno branco em estilo editorial detalhado (conferidas com Pillow/`rembg`) e ilustrações editoriais ricas para os cards de explainer (evitar SVGs simples).
-- **Modo 4 (`Documentário Ilustrado`):** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena usando imagem de referência no `GenerateImage` (sem mascote recortado com contorno branco), ~1 plano novo a cada 4–5 s (~12–15 ilustrações em 60 s; ~25–30 em 2 min).
+- **Modo 4 (`Documentário Ilustrado`):** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena usando imagem de referência no `GenerateImage` (sem mascote recortado com contorno branco), ~1 plano novo a cada 3–4 s (~14–16 planos e ~12–15 ilustrações em 50–60 s).
 
 ### Etapa 4 — Mapa de Batidas / Cenas (JSON)
 - **Modos 1–3:** para cada batida, definir texto do card, ilustração à direita, pose (sem repetir em batidas seguidas), fundo luminoso e transição alternada (`Zoom In` / `Zoom Out`).
-- **Modo 4:** para cada cena, definir ilustração ou cartão em código serifado (pergaminho/definição, infográfico/medalhões, citação datilografada com destaque vermelho e selo, comparativo `✓`/`✗`, cartão preto de virada com texto vermelho), direção do Ken Burns, tipo de transição (dissolvência, passagem pelo preto, clarão pontual de impacto), micro-overlays e rótulo superior em caixa alta (2–4 palavras).
+- **Modo 4 (padrão v2 aprovado):** para cada plano, definir a ilustração (sempre em tela, 100% do tempo), a direção do Ken Burns amplo (zoom-in/zoom-out alternado + pan diagonal), corte seco de entrada (com ou sem zoom punch), posição das velas/fontes de luz para o flicker e os feixes, tremor de impacto na virada, eventual pergaminho flutuante compacto sobre a ilustração e rótulo em caixa alta (2–4 palavras, branco ou vermelho). Nunca usar tela cheia de texto, tela preta, dissolvência ou passagem pelo preto.
 
 ### Etapa 5 — Narração
 - Ler o roteiro para checar naturalidade e pronúncia.
@@ -111,7 +114,7 @@ O bot trabalha em **qualquer cenário, tema, idioma e visual**, sempre em um des
 
 ### Etapa 7 — Renderização em Código (Remotion)
 - Projeto com `remotion`, `@remotion/cli` e `react 18`.
-- Composição `1080×1920` (ou `16:9` quando pedido), `30 fps`, quadro 0 já cheio, faixa segura 4:5 (`y = 285` a `1635`), fontes carregadas via `delayRender` + `FontFace` (sem serifa nos Modos 1–3; serifadas nos cartões do Modo 4).
+- Composição `1080×1920` (ou `16:9` quando pedido), `30 fps`, quadro 0 já cheio, faixa segura 4:5 (`y = 285` a `1635`), fontes carregadas via `delayRender` + `FontFace` (sem serifa nos Modos 1–3; serifadas na legenda em 2 camadas e no pergaminho flutuante do Modo 4).
 - Render final: `npx remotion render ... --codec=h264 --crf=18` (`yuv420p`, `faststart`, AAC ~192k).
 
 ### Etapa 8 — Conferência por Quadros (`ffmpeg`), `videoReview` e Entrega
