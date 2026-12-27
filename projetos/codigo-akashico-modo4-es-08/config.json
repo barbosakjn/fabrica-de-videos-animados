@@ -1,0 +1,7 @@
+{
+  "voice": "es-MX-DaliaNeural",
+  "rate": "+8%",
+  "pitch": "-2Hz",
+  "language": "es",
+  "pauseKeep": 0.5
+}

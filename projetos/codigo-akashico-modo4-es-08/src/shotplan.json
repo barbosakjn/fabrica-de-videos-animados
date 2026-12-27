@@ -1,0 +1,241 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shakes": [
+    {
+      "atWord": 85,
+      "note": "virada: 'Pero la oración también es silencio...'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 46,
+      "toWord": 54,
+      "top": 1372,
+      "height": 246,
+      "title": "ORACIÓN",
+      "body": "Silencio y\nescucha interior.",
+      "highlight": "escucha"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "dios",
+    "fe",
+    "respeto",
+    "oración",
+    "silencio",
+    "escucha",
+    "camino",
+    "paz",
+    "claridad",
+    "sagrado",
+    "corazón",
+    "juntas"
+  ],
+  "shots": [
+    {
+      "src": "il01-duda.jpg",
+      "fromWord": 0,
+      "plan": "plano aberto (entra na capela, hesitante)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "label": "¿CONTRA TU FE?",
+      "color": "white"
+    },
+    {
+      "src": "il02-sincera.jpg",
+      "fromWord": 16,
+      "plan": "close (rosto sincero)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "DUDA SINCERA",
+      "color": "white"
+    },
+    {
+      "src": "il03-ritual.jpg",
+      "fromWord": 23,
+      "plan": "plongée (abre o caderno à mesa)",
+      "candle": {
+        "x": 0.82,
+        "y": 0.46
+      },
+      "rays": {
+        "x": 0.86,
+        "y": 0
+      },
+      "label": "NO ES UN RITUAL",
+      "color": "red"
+    },
+    {
+      "src": "il04-sustituir.jpg",
+      "fromWord": 32,
+      "plan": "perfil (diante do vitral)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "SIN SUSTITUIR A DIOS",
+      "color": "white"
+    },
+    {
+      "src": "il05-oracion.jpg",
+      "fromWord": 44,
+      "plan": "lateral (sentada em oração)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.2,
+        "y": 0
+      },
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il06-camino.jpg",
+      "fromWord": 55,
+      "plan": "corpo inteiro de costas (caminha no claustro)",
+      "candle": null,
+      "rays": {
+        "x": 0.45,
+        "y": 0
+      },
+      "label": "TU CAMINO SIGUE",
+      "color": "white"
+    },
+    {
+      "src": "il07-fe.jpg",
+      "fromWord": 67,
+      "plan": "médio (livro junto ao peito)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.82,
+        "y": 0
+      },
+      "label": "DESDE TU PROPIA FE",
+      "color": "white"
+    },
+    {
+      "src": "il08-temen.jpg",
+      "fromWord": 75,
+      "plan": "médio (preocupada junto à janela)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "TEMEN ALEJARSE",
+      "color": "red"
+    },
+    {
+      "src": "il09-temor.jpg",
+      "fromWord": 81,
+      "plan": "close três quartos (mão no peito, compreensiva)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "label": "ESE TEMOR",
+      "color": "white"
+    },
+    {
+      "src": "il10-quieto.jpg",
+      "fromWord": 91,
+      "plan": "ângulo baixo (sentada no chão, quieta)",
+      "candle": {
+        "x": 0.84,
+        "y": 0.8
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "QUEDARSE QUIETO",
+      "color": "white"
+    },
+    {
+      "src": "il11-llevarla.jpg",
+      "fromWord": 103,
+      "plan": "lateral na porta (leva o livro consigo)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "NO DEJARLA ATRÁS",
+      "color": "white"
+    },
+    {
+      "src": "il12-claridad.jpg",
+      "fromWord": 111,
+      "plan": "médio (olhos fechados, rosto para a luz)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "PEDIR CLARIDAD",
+      "color": "white"
+    },
+    {
+      "src": "il13-sagrado.jpg",
+      "fromWord": 125,
+      "plan": "por trás do ombro, perfil visível (olha o altar e a cruz)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.5
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "LO SAGRADO",
+      "color": "white",
+      "reframe": {
+        "dx": -110,
+        "dy": 370
+      }
+    },
+    {
+      "src": "il14-corazon.jpg",
+      "fromWord": 139,
+      "plan": "médio-aberto (gesto aberto, escuta respeitosa)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "label": "SIN ATACAR",
+      "color": "white"
+    },
+    {
+      "src": "il15-juntas.jpg",
+      "fromWord": 151,
+      "plan": "plano aberto (caminho do jardim junto à capela)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "label": "CAMINAR JUNTAS",
+      "color": "white",
+      "punch": true
+    }
+  ]
+}

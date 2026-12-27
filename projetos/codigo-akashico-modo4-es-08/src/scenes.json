@@ -1,0 +1,581 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1591,
+  "durationSeconds": 53.0333,
+  "audioSeconds": 53.016,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-duda.jpg",
+      "startFrame": 0,
+      "endFrame": 123,
+      "start": 0.0,
+      "end": 4.1,
+      "plan": "plano aberto (entra na capela, hesitante)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.72,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-sincera.jpg",
+      "startFrame": 123,
+      "endFrame": 200,
+      "start": 4.1,
+      "end": 6.6667,
+      "plan": "close (rosto sincero)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 16,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-ritual.jpg",
+      "startFrame": 200,
+      "endFrame": 287,
+      "start": 6.6667,
+      "end": 9.5667,
+      "plan": "plongée (abre o caderno à mesa)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.82,
+        "y": 0.46
+      },
+      "rays": {
+        "x": 0.86,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 23,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-sustituir.jpg",
+      "startFrame": 287,
+      "endFrame": 379,
+      "start": 9.5667,
+      "end": 12.6333,
+      "plan": "perfil (diante do vitral)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 32,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-oracion.jpg",
+      "startFrame": 379,
+      "endFrame": 491,
+      "start": 12.6333,
+      "end": 16.3667,
+      "plan": "lateral (sentada em oração)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.2,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 44,
+      "punch": true
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-camino.jpg",
+      "startFrame": 491,
+      "endFrame": 604,
+      "start": 16.3667,
+      "end": 20.1333,
+      "plan": "corpo inteiro de costas (caminha no claustro)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.45,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 55,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-fe.jpg",
+      "startFrame": 604,
+      "endFrame": 698,
+      "start": 20.1333,
+      "end": 23.2667,
+      "plan": "médio (livro junto ao peito)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.55
+      },
+      "rays": {
+        "x": 0.82,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 67,
+      "punch": false
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-temen.jpg",
+      "startFrame": 698,
+      "endFrame": 774,
+      "start": 23.2667,
+      "end": 25.8,
+      "plan": "médio (preocupada junto à janela)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 75,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-temor.jpg",
+      "startFrame": 774,
+      "endFrame": 878,
+      "start": 25.8,
+      "end": 29.2667,
+      "plan": "close três quartos (mão no peito, compreensiva)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.75,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 81,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-quieto.jpg",
+      "startFrame": 878,
+      "endFrame": 996,
+      "start": 29.2667,
+      "end": 33.2,
+      "plan": "ângulo baixo (sentada no chão, quieta)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.84,
+        "y": 0.8
+      },
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 91,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-llevarla.jpg",
+      "startFrame": 996,
+      "endFrame": 1097,
+      "start": 33.2,
+      "end": 36.5667,
+      "plan": "lateral na porta (leva o livro consigo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 103,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-claridad.jpg",
+      "startFrame": 1097,
+      "endFrame": 1220,
+      "start": 36.5667,
+      "end": 40.6667,
+      "plan": "médio (olhos fechados, rosto para a luz)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 111,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-sagrado.jpg",
+      "startFrame": 1220,
+      "endFrame": 1352,
+      "start": 40.6667,
+      "end": 45.0667,
+      "plan": "por trás do ombro, perfil visível (olha o altar e a cruz)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -162,
+        "xTo": -58,
+        "yFrom": 336,
+        "yTo": 406
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.7,
+        "y": 0.5
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 125,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-corazon.jpg",
+      "startFrame": 1352,
+      "endFrame": 1475,
+      "start": 45.0667,
+      "end": 49.1667,
+      "plan": "médio-aberto (gesto aberto, escuta respeitosa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": null,
+      "rays": {
+        "x": 0.78,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 139,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-juntas.jpg",
+      "startFrame": 1475,
+      "endFrame": 1591,
+      "start": 49.1667,
+      "end": 53.0333,
+      "plan": "plano aberto (caminho do jardim junto à capela)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": null,
+      "rays": {
+        "x": 0.7,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 151,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 27.66,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Pero la oración también es silencio...'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 12.94,
+      "end": 15.57,
+      "top": 1372,
+      "height": 246,
+      "title": "ORACIÓN",
+      "body": "Silencio y\nescucha interior.",
+      "highlight": "escucha"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "label": "¿CONTRA TU FE?",
+      "color": "white"
+    },
+    {
+      "start": 4.1,
+      "end": 6.6667,
+      "label": "DUDA SINCERA",
+      "color": "white"
+    },
+    {
+      "start": 6.6667,
+      "end": 9.5667,
+      "label": "NO ES UN RITUAL",
+      "color": "red"
+    },
+    {
+      "start": 9.5667,
+      "end": 12.6333,
+      "label": "SIN SUSTITUIR A DIOS",
+      "color": "white"
+    },
+    {
+      "start": 12.6333,
+      "end": 16.3667,
+      "label": "ORACIÓN Y SILENCIO",
+      "color": "white"
+    },
+    {
+      "start": 16.3667,
+      "end": 20.1333,
+      "label": "TU CAMINO SIGUE",
+      "color": "white"
+    },
+    {
+      "start": 20.1333,
+      "end": 23.2667,
+      "label": "DESDE TU PROPIA FE",
+      "color": "white"
+    },
+    {
+      "start": 23.2667,
+      "end": 25.8,
+      "label": "TEMEN ALEJARSE",
+      "color": "red"
+    },
+    {
+      "start": 25.8,
+      "end": 29.2667,
+      "label": "ESE TEMOR",
+      "color": "white"
+    },
+    {
+      "start": 29.2667,
+      "end": 33.2,
+      "label": "QUEDARSE QUIETO",
+      "color": "white"
+    },
+    {
+      "start": 33.2,
+      "end": 36.5667,
+      "label": "NO DEJARLA ATRÁS",
+      "color": "white"
+    },
+    {
+      "start": 36.5667,
+      "end": 40.6667,
+      "label": "PEDIR CLARIDAD",
+      "color": "white"
+    },
+    {
+      "start": 40.6667,
+      "end": 45.0667,
+      "label": "LO SAGRADO",
+      "color": "white"
+    },
+    {
+      "start": 45.0667,
+      "end": 49.1667,
+      "label": "SIN ATACAR",
+      "color": "white"
+    },
+    {
+      "start": 49.1667,
+      "end": 53.0333,
+      "label": "CAMINAR JUNTAS",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "dios",
+    "fe",
+    "respeto",
+    "oración",
+    "silencio",
+    "escucha",
+    "camino",
+    "paz",
+    "claridad",
+    "sagrado",
+    "corazón",
+    "juntas"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}
