@@ -1,0 +1,997 @@
+{
+  "duration": 53.876,
+  "language": "es",
+  "wordCount": 165,
+  "words": [
+    {
+      "index": 0,
+      "word": "¿Abres",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "index": 1,
+      "word": "tus",
+      "start": 0.38,
+      "end": 0.5
+    },
+    {
+      "index": 2,
+      "word": "Registros",
+      "start": 0.5,
+      "end": 0.96
+    },
+    {
+      "index": 3,
+      "word": "Akáshicos,",
+      "start": 0.96,
+      "end": 1.5
+    },
+    {
+      "index": 4,
+      "word": "ves",
+      "start": 1.5,
+      "end": 2.06
+    },
+    {
+      "index": 5,
+      "word": "imágenes",
+      "start": 2.06,
+      "end": 2.42
+    },
+    {
+      "index": 6,
+      "word": "extrañas",
+      "start": 2.42,
+      "end": 3.08
+    },
+    {
+      "index": 7,
+      "word": "y",
+      "start": 3.08,
+      "end": 3.26
+    },
+    {
+      "index": 8,
+      "word": "no",
+      "start": 3.26,
+      "end": 3.36
+    },
+    {
+      "index": 9,
+      "word": "entiendes",
+      "start": 3.36,
+      "end": 3.76
+    },
+    {
+      "index": 10,
+      "word": "qué",
+      "start": 3.76,
+      "end": 3.86
+    },
+    {
+      "index": 11,
+      "word": "significan?",
+      "start": 3.86,
+      "end": 4.5
+    },
+    {
+      "index": 12,
+      "word": "No",
+      "start": 4.5,
+      "end": 5.12
+    },
+    {
+      "index": 13,
+      "word": "te",
+      "start": 5.12,
+      "end": 5.26
+    },
+    {
+      "index": 14,
+      "word": "preocupes.",
+      "start": 5.26,
+      "end": 5.9
+    },
+    {
+      "index": 15,
+      "word": "La",
+      "start": 5.9,
+      "end": 6.42
+    },
+    {
+      "index": 16,
+      "word": "claridad",
+      "start": 6.42,
+      "end": 6.82
+    },
+    {
+      "index": 17,
+      "word": "casi",
+      "start": 6.82,
+      "end": 7.2
+    },
+    {
+      "index": 18,
+      "word": "nunca",
+      "start": 7.2,
+      "end": 7.38
+    },
+    {
+      "index": 19,
+      "word": "llega",
+      "start": 7.38,
+      "end": 7.72
+    },
+    {
+      "index": 20,
+      "word": "como",
+      "start": 7.72,
+      "end": 8.02
+    },
+    {
+      "index": 21,
+      "word": "una",
+      "start": 8.02,
+      "end": 8.28
+    },
+    {
+      "index": 22,
+      "word": "frase",
+      "start": 8.28,
+      "end": 8.56
+    },
+    {
+      "index": 23,
+      "word": "literal.",
+      "start": 8.56,
+      "end": 8.96
+    },
+    {
+      "index": 24,
+      "word": "A",
+      "start": 8.96,
+      "end": 9.54
+    },
+    {
+      "index": 25,
+      "word": "veces",
+      "start": 9.54,
+      "end": 9.74
+    },
+    {
+      "index": 26,
+      "word": "aparece",
+      "start": 9.74,
+      "end": 10.06
+    },
+    {
+      "index": 27,
+      "word": "como",
+      "start": 10.06,
+      "end": 10.46
+    },
+    {
+      "index": 28,
+      "word": "una",
+      "start": 10.46,
+      "end": 10.68
+    },
+    {
+      "index": 29,
+      "word": "imagen,",
+      "start": 10.68,
+      "end": 11.04
+    },
+    {
+      "index": 30,
+      "word": "un",
+      "start": 11.04,
+      "end": 11.44
+    },
+    {
+      "index": 31,
+      "word": "color,",
+      "start": 11.44,
+      "end": 11.72
+    },
+    {
+      "index": 32,
+      "word": "una",
+      "start": 11.72,
+      "end": 12.12
+    },
+    {
+      "index": 33,
+      "word": "sensación",
+      "start": 12.12,
+      "end": 12.58
+    },
+    {
+      "index": 34,
+      "word": "o",
+      "start": 12.58,
+      "end": 12.78
+    },
+    {
+      "index": 35,
+      "word": "un",
+      "start": 12.78,
+      "end": 12.92
+    },
+    {
+      "index": 36,
+      "word": "símbolo",
+      "start": 12.92,
+      "end": 13.3
+    },
+    {
+      "index": 37,
+      "word": "que",
+      "start": 13.3,
+      "end": 13.4
+    },
+    {
+      "index": 38,
+      "word": "parece",
+      "start": 13.4,
+      "end": 13.72
+    },
+    {
+      "index": 39,
+      "word": "no",
+      "start": 13.72,
+      "end": 13.96
+    },
+    {
+      "index": 40,
+      "word": "tener",
+      "start": 13.96,
+      "end": 14.22
+    },
+    {
+      "index": 41,
+      "word": "sentido.",
+      "start": 14.22,
+      "end": 14.64
+    },
+    {
+      "index": 42,
+      "word": "Eso",
+      "start": 14.64,
+      "end": 15.3
+    },
+    {
+      "index": 43,
+      "word": "no",
+      "start": 15.3,
+      "end": 15.48
+    },
+    {
+      "index": 44,
+      "word": "quiere",
+      "start": 15.48,
+      "end": 15.64
+    },
+    {
+      "index": 45,
+      "word": "decir",
+      "start": 15.64,
+      "end": 15.98
+    },
+    {
+      "index": 46,
+      "word": "que",
+      "start": 15.98,
+      "end": 16.12
+    },
+    {
+      "index": 47,
+      "word": "lo",
+      "start": 16.12,
+      "end": 16.24
+    },
+    {
+      "index": 48,
+      "word": "estés",
+      "start": 16.24,
+      "end": 16.44
+    },
+    {
+      "index": 49,
+      "word": "haciendo",
+      "start": 16.44,
+      "end": 16.76
+    },
+    {
+      "index": 50,
+      "word": "mal.",
+      "start": 16.76,
+      "end": 17.12
+    },
+    {
+      "index": 51,
+      "word": "Quiere",
+      "start": 17.12,
+      "end": 17.56
+    },
+    {
+      "index": 52,
+      "word": "decir",
+      "start": 17.56,
+      "end": 17.9
+    },
+    {
+      "index": 53,
+      "word": "que",
+      "start": 17.9,
+      "end": 18.04
+    },
+    {
+      "index": 54,
+      "word": "lo",
+      "start": 18.04,
+      "end": 18.16
+    },
+    {
+      "index": 55,
+      "word": "que",
+      "start": 18.16,
+      "end": 18.24
+    },
+    {
+      "index": 56,
+      "word": "recibes",
+      "start": 18.24,
+      "end": 18.64
+    },
+    {
+      "index": 57,
+      "word": "es",
+      "start": 18.64,
+      "end": 18.84
+    },
+    {
+      "index": 58,
+      "word": "más",
+      "start": 18.84,
+      "end": 19.0
+    },
+    {
+      "index": 59,
+      "word": "sutil,",
+      "start": 19.0,
+      "end": 19.3
+    },
+    {
+      "index": 60,
+      "word": "y",
+      "start": 19.3,
+      "end": 19.68
+    },
+    {
+      "index": 61,
+      "word": "pide",
+      "start": 19.68,
+      "end": 19.94
+    },
+    {
+      "index": 62,
+      "word": "tiempo.",
+      "start": 19.94,
+      "end": 20.3
+    },
+    {
+      "index": 63,
+      "word": "Si",
+      "start": 20.3,
+      "end": 20.92
+    },
+    {
+      "index": 64,
+      "word": "intentas",
+      "start": 20.92,
+      "end": 21.26
+    },
+    {
+      "index": 65,
+      "word": "descifrarlo",
+      "start": 21.26,
+      "end": 21.78
+    },
+    {
+      "index": 66,
+      "word": "en",
+      "start": 21.78,
+      "end": 21.88
+    },
+    {
+      "index": 67,
+      "word": "el",
+      "start": 21.88,
+      "end": 21.96
+    },
+    {
+      "index": 68,
+      "word": "momento,",
+      "start": 21.96,
+      "end": 22.28
+    },
+    {
+      "index": 69,
+      "word": "la",
+      "start": 22.28,
+      "end": 22.82
+    },
+    {
+      "index": 70,
+      "word": "mente",
+      "start": 22.82,
+      "end": 23.0
+    },
+    {
+      "index": 71,
+      "word": "se",
+      "start": 23.0,
+      "end": 23.2
+    },
+    {
+      "index": 72,
+      "word": "pone",
+      "start": 23.2,
+      "end": 23.42
+    },
+    {
+      "index": 73,
+      "word": "a",
+      "start": 23.42,
+      "end": 23.54
+    },
+    {
+      "index": 74,
+      "word": "inventar",
+      "start": 23.54,
+      "end": 23.9
+    },
+    {
+      "index": 75,
+      "word": "y",
+      "start": 23.9,
+      "end": 24.0
+    },
+    {
+      "index": 76,
+      "word": "se",
+      "start": 24.0,
+      "end": 24.1
+    },
+    {
+      "index": 77,
+      "word": "pierde",
+      "start": 24.1,
+      "end": 24.38
+    },
+    {
+      "index": 78,
+      "word": "lo",
+      "start": 24.38,
+      "end": 24.52
+    },
+    {
+      "index": 79,
+      "word": "que",
+      "start": 24.52,
+      "end": 24.64
+    },
+    {
+      "index": 80,
+      "word": "de",
+      "start": 24.64,
+      "end": 24.74
+    },
+    {
+      "index": 81,
+      "word": "verdad",
+      "start": 24.74,
+      "end": 25.0
+    },
+    {
+      "index": 82,
+      "word": "llegó.",
+      "start": 25.0,
+      "end": 25.32
+    },
+    {
+      "index": 83,
+      "word": "Mejor",
+      "start": 25.32,
+      "end": 26.04
+    },
+    {
+      "index": 84,
+      "word": "no",
+      "start": 26.04,
+      "end": 26.24
+    },
+    {
+      "index": 85,
+      "word": "fuerces",
+      "start": 26.24,
+      "end": 26.64
+    },
+    {
+      "index": 86,
+      "word": "la",
+      "start": 26.64,
+      "end": 26.82
+    },
+    {
+      "index": 87,
+      "word": "interpretación.",
+      "start": 26.82,
+      "end": 27.5
+    },
+    {
+      "index": 88,
+      "word": "Anota",
+      "start": 27.5,
+      "end": 28.22
+    },
+    {
+      "index": 89,
+      "word": "en",
+      "start": 28.22,
+      "end": 28.36
+    },
+    {
+      "index": 90,
+      "word": "tu",
+      "start": 28.36,
+      "end": 28.44
+    },
+    {
+      "index": 91,
+      "word": "cuaderno",
+      "start": 28.44,
+      "end": 28.88
+    },
+    {
+      "index": 92,
+      "word": "lo",
+      "start": 28.88,
+      "end": 29.0
+    },
+    {
+      "index": 93,
+      "word": "que",
+      "start": 29.0,
+      "end": 29.1
+    },
+    {
+      "index": 94,
+      "word": "surgió,",
+      "start": 29.1,
+      "end": 29.48
+    },
+    {
+      "index": 95,
+      "word": "tal",
+      "start": 29.48,
+      "end": 29.86
+    },
+    {
+      "index": 96,
+      "word": "como",
+      "start": 29.86,
+      "end": 30.12
+    },
+    {
+      "index": 97,
+      "word": "lo",
+      "start": 30.12,
+      "end": 30.24
+    },
+    {
+      "index": 98,
+      "word": "viste.",
+      "start": 30.24,
+      "end": 30.58
+    },
+    {
+      "index": 99,
+      "word": "Sin",
+      "start": 30.58,
+      "end": 31.18
+    },
+    {
+      "index": 100,
+      "word": "corregirlo,",
+      "start": 31.18,
+      "end": 31.84
+    },
+    {
+      "index": 101,
+      "word": "sin",
+      "start": 31.84,
+      "end": 32.24
+    },
+    {
+      "index": 102,
+      "word": "buscarle",
+      "start": 32.24,
+      "end": 32.74
+    },
+    {
+      "index": 103,
+      "word": "un",
+      "start": 32.74,
+      "end": 32.88
+    },
+    {
+      "index": 104,
+      "word": "significado",
+      "start": 32.88,
+      "end": 33.52
+    },
+    {
+      "index": 105,
+      "word": "inmediato.",
+      "start": 33.52,
+      "end": 34.04
+    },
+    {
+      "index": 106,
+      "word": "Luego,",
+      "start": 34.04,
+      "end": 34.72
+    },
+    {
+      "index": 107,
+      "word": "en",
+      "start": 34.72,
+      "end": 35.2
+    },
+    {
+      "index": 108,
+      "word": "silencio",
+      "start": 35.2,
+      "end": 35.7
+    },
+    {
+      "index": 109,
+      "word": "y",
+      "start": 35.7,
+      "end": 35.86
+    },
+    {
+      "index": 110,
+      "word": "en",
+      "start": 35.86,
+      "end": 35.94
+    },
+    {
+      "index": 111,
+      "word": "oración,",
+      "start": 35.94,
+      "end": 36.3
+    },
+    {
+      "index": 112,
+      "word": "vuelve",
+      "start": 36.3,
+      "end": 36.92
+    },
+    {
+      "index": 113,
+      "word": "a",
+      "start": 36.92,
+      "end": 37.0
+    },
+    {
+      "index": 114,
+      "word": "leerlo",
+      "start": 37.0,
+      "end": 37.38
+    },
+    {
+      "index": 115,
+      "word": "con",
+      "start": 37.38,
+      "end": 37.52
+    },
+    {
+      "index": 116,
+      "word": "calma.",
+      "start": 37.52,
+      "end": 37.96
+    },
+    {
+      "index": 117,
+      "word": "Muchas",
+      "start": 37.96,
+      "end": 38.46
+    },
+    {
+      "index": 118,
+      "word": "veces",
+      "start": 38.46,
+      "end": 38.8
+    },
+    {
+      "index": 119,
+      "word": "el",
+      "start": 38.8,
+      "end": 38.96
+    },
+    {
+      "index": 120,
+      "word": "sentido",
+      "start": 38.96,
+      "end": 39.26
+    },
+    {
+      "index": 121,
+      "word": "se",
+      "start": 39.26,
+      "end": 39.5
+    },
+    {
+      "index": 122,
+      "word": "aclara",
+      "start": 39.5,
+      "end": 39.72
+    },
+    {
+      "index": 123,
+      "word": "después,",
+      "start": 39.72,
+      "end": 40.06
+    },
+    {
+      "index": 124,
+      "word": "cuando",
+      "start": 40.06,
+      "end": 40.74
+    },
+    {
+      "index": 125,
+      "word": "ya",
+      "start": 40.74,
+      "end": 40.94
+    },
+    {
+      "index": 126,
+      "word": "no",
+      "start": 40.94,
+      "end": 41.04
+    },
+    {
+      "index": 127,
+      "word": "estás",
+      "start": 41.04,
+      "end": 41.22
+    },
+    {
+      "index": 128,
+      "word": "tratando",
+      "start": 41.22,
+      "end": 41.68
+    },
+    {
+      "index": 129,
+      "word": "de",
+      "start": 41.68,
+      "end": 41.8
+    },
+    {
+      "index": 130,
+      "word": "controlarlo.",
+      "start": 41.8,
+      "end": 42.36
+    },
+    {
+      "index": 131,
+      "word": "Una",
+      "start": 42.36,
+      "end": 42.88
+    },
+    {
+      "index": 132,
+      "word": "imagen",
+      "start": 42.88,
+      "end": 43.18
+    },
+    {
+      "index": 133,
+      "word": "extraña",
+      "start": 43.18,
+      "end": 43.72
+    },
+    {
+      "index": 134,
+      "word": "no",
+      "start": 43.72,
+      "end": 43.96
+    },
+    {
+      "index": 135,
+      "word": "es",
+      "start": 43.96,
+      "end": 44.14
+    },
+    {
+      "index": 136,
+      "word": "un",
+      "start": 44.14,
+      "end": 44.26
+    },
+    {
+      "index": 137,
+      "word": "error.",
+      "start": 44.26,
+      "end": 44.48
+    },
+    {
+      "index": 138,
+      "word": "Puede",
+      "start": 44.48,
+      "end": 45.12
+    },
+    {
+      "index": 139,
+      "word": "ser",
+      "start": 45.12,
+      "end": 45.32
+    },
+    {
+      "index": 140,
+      "word": "una",
+      "start": 45.32,
+      "end": 45.48
+    },
+    {
+      "index": 141,
+      "word": "forma",
+      "start": 45.48,
+      "end": 45.7
+    },
+    {
+      "index": 142,
+      "word": "suave",
+      "start": 45.7,
+      "end": 46.08
+    },
+    {
+      "index": 143,
+      "word": "de",
+      "start": 46.08,
+      "end": 46.4
+    },
+    {
+      "index": 144,
+      "word": "mostrarte",
+      "start": 46.4,
+      "end": 46.72
+    },
+    {
+      "index": 145,
+      "word": "algo",
+      "start": 46.72,
+      "end": 47.0
+    },
+    {
+      "index": 146,
+      "word": "que",
+      "start": 47.0,
+      "end": 47.18
+    },
+    {
+      "index": 147,
+      "word": "todavía",
+      "start": 47.18,
+      "end": 47.54
+    },
+    {
+      "index": 148,
+      "word": "no",
+      "start": 47.54,
+      "end": 47.82
+    },
+    {
+      "index": 149,
+      "word": "sabes",
+      "start": 47.82,
+      "end": 48.1
+    },
+    {
+      "index": 150,
+      "word": "nombrar.",
+      "start": 48.1,
+      "end": 48.52
+    },
+    {
+      "index": 151,
+      "word": "Y",
+      "start": 48.52,
+      "end": 49.04
+    },
+    {
+      "index": 152,
+      "word": "quizá,",
+      "start": 49.04,
+      "end": 49.44
+    },
+    {
+      "index": 153,
+      "word": "al",
+      "start": 49.44,
+      "end": 49.76
+    },
+    {
+      "index": 154,
+      "word": "revisarlo",
+      "start": 49.76,
+      "end": 50.2
+    },
+    {
+      "index": 155,
+      "word": "con",
+      "start": 50.2,
+      "end": 50.38
+    },
+    {
+      "index": 156,
+      "word": "paciencia,",
+      "start": 50.38,
+      "end": 50.84
+    },
+    {
+      "index": 157,
+      "word": "descubras",
+      "start": 50.84,
+      "end": 51.62
+    },
+    {
+      "index": 158,
+      "word": "que",
+      "start": 51.62,
+      "end": 51.76
+    },
+    {
+      "index": 159,
+      "word": "entendiste",
+      "start": 51.76,
+      "end": 52.24
+    },
+    {
+      "index": 160,
+      "word": "más",
+      "start": 52.24,
+      "end": 52.54
+    },
+    {
+      "index": 161,
+      "word": "de",
+      "start": 52.54,
+      "end": 52.7
+    },
+    {
+      "index": 162,
+      "word": "lo",
+      "start": 52.7,
+      "end": 52.78
+    },
+    {
+      "index": 163,
+      "word": "que",
+      "start": 52.78,
+      "end": 52.9
+    },
+    {
+      "index": 164,
+      "word": "creías.",
+      "start": 52.9,
+      "end": 53.28
+    }
+  ]
+}
