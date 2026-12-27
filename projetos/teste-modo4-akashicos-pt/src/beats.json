@@ -1,0 +1,193 @@
+{
+  "mode": "4 — Documentário Ilustrado",
+  "language": "pt-BR",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 761,
+  "durationSeconds": 25.3667,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "cena01-biblioteca-aberto.jpg",
+      "start": 0,
+      "end": 4.92,
+      "plan": "aberto",
+      "kenBurns": {
+        "scaleFrom": 1,
+        "scaleTo": 1.07,
+        "xFrom": 0,
+        "xTo": -14,
+        "yFrom": 0,
+        "yTo": -10
+      },
+      "transitionIn": "none (quadro 0 cheio)"
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "cena02-oracao-medio.jpg",
+      "start": 4.92,
+      "end": 8.42,
+      "plan": "médio",
+      "kenBurns": {
+        "scaleFrom": 1.08,
+        "scaleTo": 1,
+        "xFrom": 10,
+        "xTo": -8,
+        "yFrom": -8,
+        "yTo": 6
+      },
+      "transitionIn": "cross-dissolve 0.5s"
+    },
+    {
+      "id": 3,
+      "type": "black-turn-card",
+      "start": 8.42,
+      "end": 10.52,
+      "text": [
+        "O SILÊNCIO",
+        "NÃO É UM FRACASSO"
+      ],
+      "transitionIn": "passagem pelo preto 0.35s",
+      "transitionOut": "clarão dourado pontual"
+    },
+    {
+      "id": 4,
+      "type": "parchment-definition",
+      "start": 10.52,
+      "end": 13.28,
+      "header": "SILÊNCIO",
+      "sub": "substantivo · o limiar da escuta",
+      "body": "O limiar onde cessa o ruído da mente e começa a escuta interior.",
+      "transitionIn": "clarão dourado + dissolvência"
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "cena03-close-silencio.jpg",
+      "start": 13.28,
+      "end": 16.32,
+      "plan": "close",
+      "kenBurns": {
+        "scaleFrom": 1,
+        "scaleTo": 1.07,
+        "xFrom": 0,
+        "xTo": 12,
+        "yFrom": 6,
+        "yTo": -10
+      },
+      "transitionIn": "cross-dissolve 0.5s"
+    },
+    {
+      "id": 6,
+      "type": "parchment-comparative",
+      "start": 16.32,
+      "end": 19.38,
+      "header": "O QUE DESTRAVA A ESCUTA",
+      "left": {
+        "icon": "✗",
+        "lines": [
+          "Forçar",
+          "imagens"
+        ]
+      },
+      "right": {
+        "icon": "✓",
+        "lines": [
+          "Calma, oração",
+          "e atenção interior"
+        ]
+      },
+      "transitionIn": "cross-dissolve 0.45s"
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "cena05-vitral-costas.jpg",
+      "start": 19.38,
+      "end": 22.3,
+      "plan": "médio-aberto (de costas)",
+      "kenBurns": {
+        "scaleFrom": 1.06,
+        "scaleTo": 1,
+        "xFrom": -10,
+        "xTo": 8,
+        "yFrom": 8,
+        "yTo": -6
+      },
+      "transitionIn": "cross-dissolve 0.5s"
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "cena04-manuscrito-luminoso.jpg",
+      "start": 22.3,
+      "end": 25.3667,
+      "plan": "close detalhe",
+      "kenBurns": {
+        "scaleFrom": 1,
+        "scaleTo": 1.08,
+        "xFrom": 0,
+        "xTo": -10,
+        "yFrom": 10,
+        "yTo": -8
+      },
+      "transitionIn": "cross-dissolve 0.5s"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0,
+      "end": 4.92,
+      "label": "REGISTROS AKÁSHICOS",
+      "color": "white"
+    },
+    {
+      "start": 4.92,
+      "end": 8.42,
+      "label": "O SILÊNCIO INICIAL",
+      "color": "white"
+    },
+    {
+      "start": 8.42,
+      "end": 10.52,
+      "label": null,
+      "note": "cartão preto já traz a frase; só a palavra falada aparece"
+    },
+    {
+      "start": 10.52,
+      "end": 13.28,
+      "label": "O LIMIAR DA ESCUTA",
+      "color": "red"
+    },
+    {
+      "start": 13.28,
+      "end": 16.32,
+      "label": "A ESCUTA REAL",
+      "color": "white"
+    },
+    {
+      "start": 16.32,
+      "end": 19.38,
+      "label": "CALMA E ORAÇÃO",
+      "color": "red"
+    },
+    {
+      "start": 19.38,
+      "end": 25.3667,
+      "label": "A PORTA SE ABRE",
+      "color": "white"
+    }
+  ],
+  "captionWord": "palavra falada sincronizada, 1 por vez, logo abaixo do rótulo (dourado sobre ilustração; marrom-escuro sobre pergaminho; branco sobre cartão preto)",
+  "unusedAssets": [
+    "cena06-escuta-final.jpg (reserva, muito parecida com a cena 01)",
+    "cena07-vela.jpg (reserva)"
+  ]
+}
