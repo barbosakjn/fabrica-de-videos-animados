@@ -370,6 +370,20 @@ const ParchmentOverlay: React.FC<{ t: number; card: Parchment }> = ({ t, card })
 
 const norm = (s: string) => s.replace(/[.,;:!?“”"()]+/g, "").toLowerCase();
 
+
+// Mantém o rótulo em uma linha: se passar da largura útil (960 px), reduz fonte e espaçamento.
+const LABEL_MAX_WIDTH = 960;
+const labelFitFor = (text: string | null) => {
+  const base = { fontSize: 58, letterSpacing: 7 };
+  if (!text) return base;
+  const chars = text.toUpperCase().length;
+  // Cinzel 700 a 58 px com letterSpacing 7: cerca de 41 px por caractere nos rótulos longos.
+  const estimated = chars * 41;
+  if (estimated <= LABEL_MAX_WIDTH) return base;
+  const scale = LABEL_MAX_WIDTH / estimated;
+  return { fontSize: Math.round(58 * scale * 10) / 10, letterSpacing: Math.round(7 * scale * 10) / 10 };
+};
+
 const Captions: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   const label = LABELS.find((l) => t >= l.start && t < l.end) ?? LABELS[LABELS.length - 1];
   let wi = -1;
@@ -390,6 +404,7 @@ const Captions: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   const lin = ease(lf / 6);
 
   const labelColor = label.color === "red" ? "#E63946" : "#ffffff";
+  const labelFit = labelFitFor(label.label);
   const wordColor = isKey ? "#F5C85B" : "#ffffff";
   const shadow =
     "0 4px 12px rgba(0,0,0,0.95), 0 0 26px rgba(0,0,0,0.8), 0 0 4px rgba(0,0,0,1), 0 2px 0 rgba(0,0,0,0.9)";
@@ -407,8 +422,9 @@ const Captions: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
             textAlign: "center",
             fontFamily: CINZEL,
             fontWeight: 700,
-            fontSize: 58,
-            letterSpacing: 7,
+            fontSize: labelFit.fontSize,
+            letterSpacing: labelFit.letterSpacing,
+            whiteSpace: "nowrap",
             color: labelColor,
             textShadow: shadow,
             WebkitTextStroke: label.color === "red" ? "1.5px rgba(40,0,0,0.55)" : "1.5px rgba(0,0,0,0.45)",

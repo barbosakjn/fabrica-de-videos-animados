@@ -1,0 +1,616 @@
+{
+  "mode": "4 — Documentário Ilustrado (padrão v2 aprovado)",
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1622,
+  "durationSeconds": 54.0667,
+  "audioSeconds": 54.048,
+  "safeZone4x5": {
+    "yMin": 285,
+    "yMax": 1635
+  },
+  "captionTop": 1062,
+  "note": "Ilustrações 100% do tempo, cortes secos, Ken Burns amplo com overscan 1.5x, VFX em código, pergaminho apenas como overlay compacto flutuante. Coordenadas de vela/luz em fração da imagem original.",
+  "overscan": 1.5,
+  "shots": [
+    {
+      "id": 1,
+      "type": "illustration",
+      "src": "il01-quedas-dormido.jpg",
+      "startFrame": 0,
+      "endFrame": 130,
+      "start": 0.0,
+      "end": 4.3333,
+      "plan": "médio (quase dormindo na metade)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "none (quadro 0 cheio)",
+      "fromWord": 0
+    },
+    {
+      "id": 2,
+      "type": "illustration",
+      "src": "il02-no-te-culpes.jpg",
+      "startFrame": 130,
+      "endFrame": 211,
+      "start": 4.3333,
+      "end": 7.0333,
+      "plan": "médio (gentil, sem culpa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 14,
+      "punch": false
+    },
+    {
+      "id": 3,
+      "type": "illustration",
+      "src": "il03-no-estas-mal.jpg",
+      "startFrame": 211,
+      "endFrame": 293,
+      "start": 7.0333,
+      "end": 9.7667,
+      "plan": "médio (tranquila)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-in + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 22,
+      "punch": false
+    },
+    {
+      "id": 4,
+      "type": "illustration",
+      "src": "il04-cuerpo-cansado.jpg",
+      "startFrame": 293,
+      "endFrame": 421,
+      "start": 9.7667,
+      "end": 14.0333,
+      "plan": "médio (corpo cansado, atenção se perde)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 30,
+      "punch": false
+    },
+    {
+      "id": 5,
+      "type": "illustration",
+      "src": "il05-conexion.jpg",
+      "startFrame": 421,
+      "endFrame": 504,
+      "start": 14.0333,
+      "end": 16.8,
+      "plan": "médio (olhos fechados, conexão serena)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 46,
+      "punch": false
+    },
+    {
+      "id": 6,
+      "type": "illustration",
+      "src": "il06-tres-cambios.jpg",
+      "startFrame": 504,
+      "endFrame": 635,
+      "start": 16.8,
+      "end": 21.1667,
+      "plan": "médio (pensa em um ajuste)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 53,
+      "punch": false
+    },
+    {
+      "id": 7,
+      "type": "illustration",
+      "src": "il07-espalda-recta.jpg",
+      "startFrame": 635,
+      "endFrame": 751,
+      "start": 21.1667,
+      "end": 25.0333,
+      "plan": "médio (sentada, costas retas)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 63,
+      "punch": true
+    },
+    {
+      "id": 8,
+      "type": "illustration",
+      "src": "il08-despierto.jpg",
+      "startFrame": 751,
+      "endFrame": 863,
+      "start": 25.0333,
+      "end": 28.7667,
+      "plan": "médio (desperta sem tensão)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-out + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 73,
+      "punch": false
+    },
+    {
+      "id": 9,
+      "type": "illustration",
+      "src": "il09-horario.jpg",
+      "startFrame": 863,
+      "endFrame": 979,
+      "start": 28.7667,
+      "end": 32.6333,
+      "plan": "médio (descansada, horário calmo)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": 52,
+        "xTo": -52,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (52->-52, -36->36)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 82,
+      "punch": false
+    },
+    {
+      "id": 10,
+      "type": "illustration",
+      "src": "il10-sueno-gana.jpg",
+      "startFrame": 979,
+      "endFrame": 1082,
+      "start": 32.6333,
+      "end": 36.0667,
+      "plan": "médio (adormece sobre a mesa)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 48,
+        "xTo": -50,
+        "yFrom": -34,
+        "yTo": 40
+      },
+      "direction": "zoom-out + pan (48->-50, -34->40)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 94,
+      "punch": false
+    },
+    {
+      "id": 11,
+      "type": "illustration",
+      "src": "il11-oracion.jpg",
+      "startFrame": 1082,
+      "endFrame": 1198,
+      "start": 36.0667,
+      "end": 39.9333,
+      "plan": "médio (oração breve, caderno ao lado)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-in + pan (-50->50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 104,
+      "punch": false
+    },
+    {
+      "id": 12,
+      "type": "illustration",
+      "src": "il12-anclar-foco.jpg",
+      "startFrame": 1198,
+      "endFrame": 1308,
+      "start": 39.9333,
+      "end": 43.6,
+      "plan": "médio (olha o caderno, ancora o foco)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": -48,
+        "xTo": 50,
+        "yFrom": -36,
+        "yTo": 36
+      },
+      "direction": "zoom-out + pan (-48->50, -36->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 116,
+      "punch": false
+    },
+    {
+      "id": 13,
+      "type": "illustration",
+      "src": "il13-vuelve-suavidad.jpg",
+      "startFrame": 1308,
+      "endFrame": 1424,
+      "start": 43.6,
+      "end": 47.4667,
+      "plan": "médio (volta com suavidade)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -52,
+        "xTo": 52,
+        "yFrom": -34,
+        "yTo": 36
+      },
+      "direction": "zoom-in + pan (-52->52, -34->36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 129,
+      "punch": false
+    },
+    {
+      "id": 14,
+      "type": "illustration",
+      "src": "il14-presencia.jpg",
+      "startFrame": 1424,
+      "endFrame": 1502,
+      "start": 47.4667,
+      "end": 50.0667,
+      "plan": "médio (presença serena)",
+      "kenBurns": {
+        "scaleFrom": 1.22,
+        "scaleTo": 1.03,
+        "xFrom": 50,
+        "xTo": -50,
+        "yFrom": 36,
+        "yTo": -36
+      },
+      "direction": "zoom-out + pan (50->-50, 36->-36)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco",
+      "fromWord": 139,
+      "punch": false
+    },
+    {
+      "id": 15,
+      "type": "illustration",
+      "src": "il15-presente.jpg",
+      "startFrame": 1502,
+      "endFrame": 1622,
+      "start": 50.0667,
+      "end": 54.0667,
+      "plan": "médio (presente, escutando)",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.2,
+        "xFrom": -50,
+        "xTo": 50,
+        "yFrom": 38,
+        "yTo": -38
+      },
+      "direction": "zoom-in + pan (-50->50, 38->-38)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "transitionIn": "corte seco + zoom punch 3 frames",
+      "fromWord": 146,
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "at": 16.905,
+      "frames": 9,
+      "amplitudePx": [
+        13,
+        10
+      ],
+      "decay": "exponencial",
+      "warmFlash": {
+        "frames": 4,
+        "opacity": 0.19
+      },
+      "note": "virada: 'Solo pide un ajuste más amable.'"
+    }
+  ],
+  "parchments": [
+    {
+      "start": 19.08,
+      "end": 21.23,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES CAMBIOS",
+      "body": "Postura, horario\ny una oración breve.",
+      "highlight": "oración breve"
+    }
+  ],
+  "captionLabels": [
+    {
+      "start": 0.0,
+      "end": 4.3333,
+      "label": "TE QUEDAS DORMIDO",
+      "color": "white"
+    },
+    {
+      "start": 4.3333,
+      "end": 7.0333,
+      "label": "NO TE CULPES",
+      "color": "white"
+    },
+    {
+      "start": 7.0333,
+      "end": 9.7667,
+      "label": "NO ESTÁS HACIENDO MAL",
+      "color": "white"
+    },
+    {
+      "start": 9.7667,
+      "end": 14.0333,
+      "label": "CUERPO CANSADO",
+      "color": "red"
+    },
+    {
+      "start": 14.0333,
+      "end": 16.8,
+      "label": "NO CIERRA TU CONEXIÓN",
+      "color": "white"
+    },
+    {
+      "start": 16.8,
+      "end": 21.1667,
+      "label": "TRES CAMBIOS SENCILLOS",
+      "color": "white"
+    },
+    {
+      "start": 21.1667,
+      "end": 25.0333,
+      "label": "ESPALDA RECTA",
+      "color": "white"
+    },
+    {
+      "start": 25.0333,
+      "end": 28.7667,
+      "label": "DESPIERTO SIN TENSIÓN",
+      "color": "white"
+    },
+    {
+      "start": 28.7667,
+      "end": 32.6333,
+      "label": "ELIGE UN HORARIO",
+      "color": "white"
+    },
+    {
+      "start": 32.6333,
+      "end": 36.0667,
+      "label": "EL SUEÑO GANA",
+      "color": "red"
+    },
+    {
+      "start": 36.0667,
+      "end": 39.9333,
+      "label": "ORACIÓN Y CUADERNO",
+      "color": "white"
+    },
+    {
+      "start": 39.9333,
+      "end": 43.6,
+      "label": "ANCLAR EL FOCO",
+      "color": "white"
+    },
+    {
+      "start": 43.6,
+      "end": 47.4667,
+      "label": "VUELVE CON SUAVIDAD",
+      "color": "white"
+    },
+    {
+      "start": 47.4667,
+      "end": 50.0667,
+      "label": "LA PRESENCIA SE CUIDA",
+      "color": "white"
+    },
+    {
+      "start": 50.0667,
+      "end": 54.0667,
+      "label": "QUEDARTE PRESENTE",
+      "color": "white"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "dormido",
+    "culpes",
+    "cansado",
+    "conexión",
+    "amable",
+    "cambios",
+    "recta",
+    "despierto",
+    "horario",
+    "sueño",
+    "oración",
+    "cuaderno",
+    "foco",
+    "suavidad",
+    "presencia",
+    "presente",
+    "escuchar"
+  ],
+  "forbidden": [
+    "tela cheia de texto",
+    "tela preta",
+    "dissolvências",
+    "passagens pelo preto",
+    "cartão preto de virada"
+  ]
+}

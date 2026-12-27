@@ -1,0 +1,272 @@
+{
+  "language": "es",
+  "voice": "es-MX-DaliaNeural (feminina documental)",
+  "captionTop": 1062,
+  "shots": [
+    {
+      "src": "il01-quedas-dormido.jpg",
+      "fromWord": 0,
+      "plan": "médio (quase dormindo na metade)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "TE QUEDAS DORMIDO",
+      "color": "white"
+    },
+    {
+      "src": "il02-no-te-culpes.jpg",
+      "fromWord": 14,
+      "plan": "médio (gentil, sem culpa)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO TE CULPES",
+      "color": "white"
+    },
+    {
+      "src": "il03-no-estas-mal.jpg",
+      "fromWord": 22,
+      "plan": "médio (tranquila)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO ESTÁS HACIENDO MAL",
+      "color": "white"
+    },
+    {
+      "src": "il04-cuerpo-cansado.jpg",
+      "fromWord": 30,
+      "plan": "médio (corpo cansado, atenção se perde)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "CUERPO CANSADO",
+      "color": "red"
+    },
+    {
+      "src": "il05-conexion.jpg",
+      "fromWord": 46,
+      "plan": "médio (olhos fechados, conexão serena)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "NO CIERRA TU CONEXIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il06-tres-cambios.jpg",
+      "fromWord": 53,
+      "plan": "médio (pensa em um ajuste)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "TRES CAMBIOS SENCILLOS",
+      "color": "white"
+    },
+    {
+      "src": "il07-espalda-recta.jpg",
+      "fromWord": 63,
+      "plan": "médio (sentada, costas retas)",
+      "candle": {
+        "x": 0.78,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "ESPALDA RECTA",
+      "color": "white",
+      "punch": true
+    },
+    {
+      "src": "il08-despierto.jpg",
+      "fromWord": 73,
+      "plan": "médio (desperta sem tensão)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "DESPIERTO SIN TENSIÓN",
+      "color": "white"
+    },
+    {
+      "src": "il09-horario.jpg",
+      "fromWord": 82,
+      "plan": "médio (descansada, horário calmo)",
+      "candle": {
+        "x": 0.8,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.62,
+        "y": 0
+      },
+      "label": "ELIGE UN HORARIO",
+      "color": "white"
+    },
+    {
+      "src": "il10-sueno-gana.jpg",
+      "fromWord": 94,
+      "plan": "médio (adormece sobre a mesa)",
+      "candle": {
+        "x": 0.88,
+        "y": 0.58
+      },
+      "rays": {
+        "x": 0.55,
+        "y": 0
+      },
+      "label": "EL SUEÑO GANA",
+      "color": "red"
+    },
+    {
+      "src": "il11-oracion.jpg",
+      "fromWord": 104,
+      "plan": "médio (oração breve, caderno ao lado)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "ORACIÓN Y CUADERNO",
+      "color": "white"
+    },
+    {
+      "src": "il12-anclar-foco.jpg",
+      "fromWord": 116,
+      "plan": "médio (olha o caderno, ancora o foco)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "ANCLAR EL FOCO",
+      "color": "white"
+    },
+    {
+      "src": "il13-vuelve-suavidad.jpg",
+      "fromWord": 129,
+      "plan": "médio (volta com suavidade)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.64,
+        "y": 0
+      },
+      "label": "VUELVE CON SUAVIDAD",
+      "color": "white"
+    },
+    {
+      "src": "il14-presencia.jpg",
+      "fromWord": 139,
+      "plan": "médio (presença serena)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "LA PRESENCIA SE CUIDA",
+      "color": "white"
+    },
+    {
+      "src": "il15-presente.jpg",
+      "fromWord": 146,
+      "plan": "médio (presente, escutando)",
+      "candle": {
+        "x": 0.86,
+        "y": 0.62
+      },
+      "rays": {
+        "x": 0.66,
+        "y": 0
+      },
+      "label": "QUEDARTE PRESENTE",
+      "color": "white",
+      "punch": true
+    }
+  ],
+  "shakes": [
+    {
+      "atWord": 53,
+      "note": "virada: 'Solo pide un ajuste más amable.'"
+    }
+  ],
+  "parchments": [
+    {
+      "fromWord": 59,
+      "toWord": 63,
+      "top": 1372,
+      "height": 246,
+      "title": "TRES CAMBIOS",
+      "body": "Postura, horario\ny una oración breve.",
+      "highlight": "oración breve"
+    }
+  ],
+  "captionKeywordsGold": [
+    "registros",
+    "akáshicos",
+    "dormido",
+    "culpes",
+    "cansado",
+    "conexión",
+    "amable",
+    "cambios",
+    "recta",
+    "despierto",
+    "horario",
+    "sueño",
+    "oración",
+    "cuaderno",
+    "foco",
+    "suavidad",
+    "presencia",
+    "presente",
+    "escuchar"
+  ]
+}

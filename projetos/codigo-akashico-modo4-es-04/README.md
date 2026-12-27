@@ -17,6 +17,9 @@
 - Pergaminho flutuante compacto "ANÓTALO" (28,96–30,87 s), y 1372–1618, sem cobrir o rosto nem a legenda
 - Legenda cinética em 2 camadas em espanhol. Rótulos conferidos contra o trecho falado de cada plano.
 
+## Correção
+- O rótulo "IMAGEN, COLOR, SENSACIÓN" (9,73–13,87 s) quebrava em duas linhas e ficava sobre a palavra falada. Foi trocado por "IMÁGENES SUTILES", em uma linha. O código do rótulo agora usa `whiteSpace: nowrap` e reduz fonte e espaçamento se o texto passar de 960 px.
+
 ## Roteiro (ES, de `codigo-akashico-es-04/narracao.txt`)
 > ¿Abres tus Registros Akáshicos, ves imágenes extrañas y no entiendes qué significan? No te preocupes. La claridad casi nunca llega como una frase literal. A veces aparece como una imagen, un color, una sensación o un símbolo que parece no tener sentido. Eso no quiere decir que lo estés haciendo mal. Quiere decir que lo que recibes es más sutil, y pide tiempo. Si intentas descifrarlo en el momento, la mente se pone a inventar y se pierde lo que de verdad llegó. Mejor no fuerces la interpretación. Anota en tu cuaderno lo que surgió, tal como lo viste. Sin corregirlo, sin buscarle un significado inmediato. Luego, en silencio y en oración, vuelve a leerlo con calma. Muchas veces el sentido se aclara después, cuando ya no estás tratando de controlarlo. Una imagen extraña no es un error. Puede ser una forma suave de mostrarte algo que todavía no sabes nombrar. Y quizá, al revisarlo con paciencia, descubras que entendiste más de lo que creías.
 
