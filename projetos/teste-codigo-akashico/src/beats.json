@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "startSec": 0,
+    "endSec": 3.85,
+    "badge": "REGISTROS AKÁSHICOS",
+    "headline": "Tentou acessar e **não sentiu nada?**",
+    "pose": "poses/apresentadora_03.png",
+    "bg": "A",
+    "visual": "open_book",
+    "enterWordIdx": 0,
+    "enterSec": 0
+  },
+  {
+    "id": 2,
+    "startSec": 3.85,
+    "endSec": 6.75,
+    "badge": "POR QUE TRAVA",
+    "headline": "O erro: **forçar imagens**",
+    "pose": "poses/apresentadora_02.png",
+    "bg": "B",
+    "visual": "mind_calm",
+    "enterWordIdx": 17,
+    "enterSec": 5.12
+  },
+  {
+    "id": 3,
+    "startSec": 6.75,
+    "endSec": 8.55,
+    "badge": "PASSO A PASSO",
+    "headline": "Siga **3 passos** simples",
+    "pose": "poses/apresentadora_05.png",
+    "bg": "C",
+    "visual": "three_steps",
+    "enterWordIdx": 22,
+    "enterSec": 7.26
+  },
+  {
+    "id": 4,
+    "startSec": 8.55,
+    "endSec": 10.95,
+    "badge": "PASSO 1 DE 3",
+    "headline": "**Silêncio** e respiração calma",
+    "pose": "poses/apresentadora_04.png",
+    "bg": "A",
+    "visual": "candle_breath",
+    "enterWordIdx": 26,
+    "enterSec": 9.24
+  },
+  {
+    "id": 5,
+    "startSec": 10.95,
+    "endSec": 14.05,
+    "badge": "PASSO 2 DE 3",
+    "headline": "Faça uma **pergunta clara**",
+    "pose": "poses/apresentadora_02.png",
+    "bg": "B",
+    "visual": "clear_question",
+    "enterWordIdx": 32,
+    "enterSec": 11.88
+  },
+  {
+    "id": 6,
+    "startSec": 14.05,
+    "endSec": 17.08,
+    "badge": "PASSO 3 DE 3",
+    "headline": "**Escuta sutil** e caderno",
+    "pose": "poses/apresentadora_06.png",
+    "bg": "C",
+    "visual": "journal_notes",
+    "enterWordIdx": 38,
+    "enterSec": 14.98
+  },
+  {
+    "id": 7,
+    "startSec": 17.08,
+    "endSec": 20.08,
+    "badge": "OS TRÊS PILARES",
+    "headline": "Silêncio, **intenção** e escuta",
+    "pose": "poses/apresentadora_05.png",
+    "bg": "B",
+    "visual": "three_pillars",
+    "enterWordIdx": 44,
+    "enterSec": 17.2
+  },
+  {
+    "id": 8,
+    "startSec": 20.08,
+    "endSec": 24.3,
+    "badge": "REFLEXÃO",
+    "headline": "A clareza **se revela na calma**",
+    "pose": "poses/apresentadora_01.png",
+    "bg": "A",
+    "visual": "closing_vitral",
+    "enterWordIdx": 52,
+    "enterSec": 20.4
+  }
+]
