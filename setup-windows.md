@@ -135,6 +135,44 @@ Set-Location $raiz
 Write-Host "`nLote finalizado!" -ForegroundColor Green
 ```
 
+### 6.1 Projetos do Modo 4 — Documentário Ilustrado
+
+Os projetos do Modo 4 que já estão no repositório usam outros IDs de composição, então têm um lote próprio. Rode na raiz de `C:\projetos\fabrica-de-videos-animados`:
+
+```powershell
+$projetosModo4 = @(
+  @{ nome = "teste-modo4-akashicos-pt";      composicao = "Modo4DocumentarioPT" },
+  @{ nome = "codigo-akashico-modo4-es-01";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-02";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-03";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-04";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-05";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-06";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-07";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-08";   composicao = "Modo4Documentario" },
+  @{ nome = "codigo-akashico-modo4-es-09";   composicao = "Modo4Documentario" }
+)
+
+$raiz = Get-Location
+foreach ($proj in $projetosModo4) {
+  $nome = $proj.nome
+  $dir = Join-Path $raiz "projetos\$nome"
+  if (-not (Test-Path $dir)) { continue }
+  Write-Host "`n=== Renderizando $nome ($($proj.composicao)) ===" -ForegroundColor Cyan
+  Set-Location $dir
+  if (-not (Test-Path "node_modules")) { npm install }
+  New-Item -ItemType Directory -Force -Path "renders" | Out-Null
+  npx remotion render src/index.ts $proj.composicao "renders\$nome-final.mp4" --codec=h264 --crf=18 --gl=angle --concurrency=4
+}
+Set-Location $raiz
+Write-Host "`nLote do Modo 4 finalizado!" -ForegroundColor Green
+```
+
+- Caminhos: cada projeto fica em `projetos\<nome>`, com o ponto de entrada em `src/index.ts` e a composição definida em `src/Root.tsx`.
+- IDs conferidos em `src/Root.tsx`: `Modo4DocumentarioPT` no teste em português (`projetos\teste-modo4-akashicos-pt`) e `Modo4Documentario` em `projetos\codigo-akashico-modo4-es-01` a `projetos\codigo-akashico-modo4-es-09`.
+- O Modo 4 carrega as ilustrações, a narração (`public\narracao.mp3`) e as fontes serifadas (`public\fonts\`) da pasta `public` de cada projeto. Confira se essa pasta está presente antes de renderizar.
+- Quando um novo vídeo do Modo 4 for commitado (por exemplo `codigo-akashico-modo4-es-10`), acrescente uma linha com o nome da pasta e o ID de composição do `src/Root.tsx` dele.
+
 ---
 
 ## 7. Atualizar o repositório com novidades

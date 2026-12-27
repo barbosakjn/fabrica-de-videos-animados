@@ -28,12 +28,14 @@ Sempre informar a porcentagem exata do projeto a cada atualização de marco e s
 1. **Motion + Mascote (somente):** poses PNG em estilo editorial detalhado com contorno branco, 3 fundos luminosos alternados, cards/ilustrações animadas e legenda palavra por palavra no Remotion.
 2. **Motion + Explainer (somente):** motion graphics e cenas explicativas em código puro com os 133 templates Three.js/WebGL/Canvas do `doorlessai/explainer-video` (9:16 ou 16:9) + ilustrações robustas.
 3. **Motion + Explainer + Mascote juntos:** combina as cenas de explainer com o mascote/apresentadora e motion graphics no mesmo vídeo.
-4. **Documentário Ilustrado (100% agnóstico de tema — aplicável a qualquer assunto, nicho ou oferta):**
-   - **Visual:** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena via imagem de referência no `GenerateImage` (sem mascote recortado com contorno branco; ~1 plano novo a cada 4–5 s, ou ~12–15 ilustrações em 60 s e ~25–30 em 2 min).
-   - **Movimento e transições:** Ken Burns lento e contínuo (zoom/pan suave) com dissolvências, passagens pelo preto e clarão pontual de impacto (no lugar do zoom elástico rápido).
-   - **Legenda em 2 camadas:** rótulo curto em caixa alta (2–4 palavras, branco ou vermelho de impacto) + palavra falada sincronizada 1 por vez logo abaixo (branco/dourado).
-   - **Cartões em código (Remotion puro com fontes serifadas):** cartões de pergaminho/papel antigo (dicionário/definição, infográfico/duelo com medalhões, citação datilografada com destaque vermelho e selo, comparativo com ícones `✓`/`✗`), cartões pretos de virada com texto vermelho e micro-overlays animados (bandeiras, partículas/palavras subindo, título de abertura e gancho de continuação).
-   - **Áudio:** narração documental/sóbria (~170 palavras/min) via `edge-tts`, Tynk Voice ou ElevenLabs + `faster-whisper`.
+4. **Documentário Ilustrado (formato dramático/documental, 100% agnóstico de tema — aplicável a qualquer assunto, nicho ou oferta):** padrão **v2 aprovado** pelo Caio em 27/12/2026 (referência `projetos/teste-modo4-akashicos-pt/`, commit `2b6f203`; detalhes em `guia-completo.md`). A v1 (Ken Burns lento, dissolvências, passagens pelo preto e cartões em tela cheia) foi descartada.
+   - **Visual:** ilustrações pictóricas/cinematográficas com personagens consistentes integrados à cena via imagem de referência no `GenerateImage` (sem mascote/avatar recortado com contorno branco e sem SVGs simples). Cerca de 1 plano novo a cada 3–4 s, com cortes secos: ~14–16 planos e ~12–15 ilustrações em 50–60 s.
+   - **Ilustrações 100% do tempo na tela:** nunca sair da imagem para tela cheia de texto ou tela preta; sem cartões em tela cheia, sem cartão preto de virada, sem dissolvências, sem passagens pelo preto e sem fade para preto no final. Quadro 0 já cheio.
+   - **Movimento contínuo e perceptível:** Ken Burns amplo e linear em todos os planos (zoom-in alternado com zoom-out + pan diagonal, invertendo a direção a cada plano), cortes secos a cada ~3–4 s (alguns com zoom punch rápido) e tremor de impacto breve com micro-flash quente na virada dramática.
+   - **VFX em código (Remotion) por cima de todas as cenas:** partículas douradas/poeira luminosa, luz de vela cintilando sobre as fontes de luz reais de cada imagem, feixes de luz volumétricos, vinheta cinematográfica e granulação de filme.
+   - **Pergaminho (opcional):** somente como overlay flutuante compacto por cima da ilustração, sem cobrir o rosto nem a legenda, com fontes serifadas.
+   - **Legenda cinética em 2 camadas** (dentro da faixa segura 4:5): rótulo curto em caixa alta (2–4 palavras, branco ou vermelho de impacto) + palavra falada sincronizada 1 por vez logo abaixo (branca ou dourada nas palavras-chave).
+   - **Áudio:** narração documental/sóbria (~170 palavras/min), com voz feminina documental quando o briefing pedir, via `edge-tts`, Tynk Voice ou ElevenLabs + `faster-whisper`.
    - **Duração:** flexível conforme a minutagem que o Caio pedir.
 
 ### Backup obrigatório no GitHub
